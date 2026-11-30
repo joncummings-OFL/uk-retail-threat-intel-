@@ -1,28 +1,56 @@
 [
   {
-    "id": "scraped-19",
-    "title": "SAP Security Incident: Stolen Tokens Raise Supply Chain Concerns",
+    "id": "scraped-17",
+    "title": "Hex.pm Attack Exposes a Flaw Dating Back to 2016",
     "source": "Security Affairs",
-    "url": "https://securityaffairs.com/204121/data-breach/sap-security-incident-stolen-tokens-raise-supply-chain-concerns.html",
-    "date": "27 Nov 2026",
-    "_timestamp": 1795779560.0,
-    "is_new": false,
+    "url": "https://securityaffairs.com/204298/uncategorized/hex-pm-attack-exposes-a-flaw-dating-back-to-2016.html",
+    "date": "30 Nov 2026",
+    "_timestamp": 1796021553.0,
+    "is_new": true,
     "is_flash": false,
     "is_peak_trading": false,
     "severity": "CRITICAL",
-    "subsector": "supply",
+    "subsector": "enterprise",
     "actor": null,
     "cves": [],
     "tags": [
-      "Supply chain"
+      "Global 0-Day",
+      "Enterprise"
     ],
-    "mitre": "T1195 (Supply Chain Compromise)",
-    "mitre_id": "T1195",
+    "mitre": "T1190 (Exploit Public-Facing Application)",
+    "mitre_id": "T1190",
     "mitre_tactic": "Initial Access",
-    "mitre_name": "Supply Chain Compromise",
-    "summary": "SAP confirms a security incident as reports point to stolen GitHub tokens and altered source code. Data breach remains unconfirmed. SAP has confirmed a security incident, and most of the details come from the press, not from the company. The global enterprise found suspicious activity in its IT systems. DER SPIEGEL reported that attackers stole […]",
+    "mitre_name": "Exploit Public-Facing Application",
+    "summary": "Hex.pm patched a CVSS 10 RCE dating to 2016 after attackers breached six servers. Data theft remains possible; users must reset passwords. Attackers ran commands on six Hex.pm web servers on November 23. Hex, the package registry for Elixir and Erlang, says it blocked the traffic and deployed a fix within 20 minutes. The attacker […]",
     "indicators": [
-      "https://securityaffairs.com/204121/data-breach/sap-security-incident-stolen-tokens-raise-supply-chain-concerns.html"
+      "https://securityaffairs.com/204298/uncategorized/hex-pm-attack-exposes-a-flaw-dating-back-to-2016.html"
+    ],
+    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
+  },
+  {
+    "id": "scraped-5",
+    "title": "Governing agentic AI, now and in the future",
+    "source": "Computer Weekly Security (UK)",
+    "url": "https://www.computerweekly.com/feature/Governing-agentic-AI-now-and-in-the-future",
+    "date": "30 Nov 2026",
+    "_timestamp": 1796011200.0,
+    "is_new": true,
+    "is_flash": false,
+    "is_peak_trading": false,
+    "severity": "HIGH",
+    "subsector": "loyalty",
+    "actor": null,
+    "cves": [],
+    "tags": [
+      "Next"
+    ],
+    "mitre": "T1110 (Brute Force / Credential Stuffing)",
+    "mitre_id": "T1110",
+    "mitre_tactic": "Credential Access",
+    "mitre_name": "Brute Force / Credential Stuffing",
+    "summary": "The UK government believes artificial intelligence (AI) has the potential to boost the economy by £38bn. However, its benefits will only be realised as and when the technology can be trusted. There are three parts to trust: the trust in AI that needs to be attained today; the trust that needs to be developed as agentic AI becomes more mainstream; a...",
+    "indicators": [
+      "https://www.computerweekly.com/feature/Governing-agentic-AI-now-and-in-the-future"
     ],
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
@@ -41,8 +69,8 @@
     "actor": null,
     "cves": [],
     "tags": [
-      "Next",
       "Ecommerce",
+      "Next",
       "Retailers"
     ],
     "mitre": "T1110 (Brute Force / Credential Stuffing)",
@@ -97,8 +125,8 @@
     "actor": null,
     "cves": [],
     "tags": [
-      "Information commissioner",
-      "Ico"
+      "Ico",
+      "Information commissioner"
     ],
     "mitre": "T1190 (Exploit Public-Facing Application)",
     "mitre_id": "T1190",
@@ -292,7 +320,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-18",
+    "id": "scraped-16",
     "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
@@ -335,8 +363,8 @@
     "cves": [],
     "tags": [
       "Next",
-      "Information commissioner",
-      "Ico"
+      "Ico",
+      "Information commissioner"
     ],
     "mitre": "T1110 (Brute Force / Credential Stuffing)",
     "mitre_id": "T1110",
@@ -389,8 +417,8 @@
     "subsector": "enterprise",
     "actor": null,
     "cves": [
-      "CVE-2026-136716",
-      "CVE-2026-132165"
+      "CVE-2026-132165",
+      "CVE-2026-136716"
     ],
     "tags": [
       "Global 0-Day",
@@ -426,8 +454,8 @@
     "subsector": "enterprise",
     "actor": null,
     "cves": [
-      "CVE-2026-129243",
-      "CVE-2026-120705"
+      "CVE-2026-120705",
+      "CVE-2026-129243"
     ],
     "tags": [
       "Global 0-Day",
@@ -478,89 +506,5 @@
       "raw_score": 0.13979,
       "percentile": "97.2%"
     }
-  },
-  {
-    "id": "scraped-16",
-    "title": "Hackers Exploited CVSS 10.0 Hex.pm RCE Flaw to Compromise 6 Package Registry Servers",
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html",
-    "date": "25 Nov 2026",
-    "_timestamp": 1795597619.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "CRITICAL",
-    "subsector": "enterprise",
-    "actor": null,
-    "cves": [],
-    "tags": [
-      "Global 0-Day",
-      "Enterprise"
-    ],
-    "mitre": "T1190 (Exploit Public-Facing Application)",
-    "mitre_id": "T1190",
-    "mitre_tactic": "Initial Access",
-    "mitre_name": "Exploit Public-Facing Application",
-    "summary": "An attacker ran operating system commands on Monday on six production servers of Hex.pm, the package registry that Elixir and Erlang developers fetch their dependencies from. The flaw used in the attack had been in the registry's code since February 2016, and the team that maintains the service had every server on a patched build within about 15 mi...",
-    "indicators": [
-      "https://thehackernews.com/2026/11/hackers-exploited-cvss-100-hexpm-rce.html"
-    ],
-    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
-  },
-  {
-    "id": "scraped-17",
-    "title": "Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion",
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
-    "date": "25 Nov 2026",
-    "_timestamp": 1795588626.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "CRITICAL",
-    "subsector": "enterprise",
-    "actor": null,
-    "cves": [],
-    "tags": [
-      "Global 0-Day",
-      "Enterprise"
-    ],
-    "mitre": "T1486 (Data Encrypted for Impact)",
-    "mitre_id": "T1486",
-    "mitre_tactic": "Impact",
-    "mitre_name": "Data Encrypted for Impact",
-    "summary": "Palo Alto Networks Unit 42 has disclosed that it's tracking and has responded to \"numerous waves of vishing attacks\" orchestrated by Com-affiliated threat actors since August 2026 that have led to data theft and extortion attempts. The attacks have targeted financial services, healthcare, and legal services located in the U.S., the U.K., and Austra...",
-    "indicators": [
-      "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html"
-    ],
-    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
-  },
-  {
-    "id": "scraped-5",
-    "title": "This could mess with Thanksgiving, says VMware as it drops third critical patch bundle in a week",
-    "source": "The Register Security (UK)",
-    "url": "https://www.theregister.com/virtualization/2026/11/25/this-could-mess-with-thanksgiving-says-vmware-as-it-drops-third-critical-patch-bundle-in-a-week/5312017",
-    "date": "25 Nov 2026",
-    "_timestamp": 1795583708.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "CRITICAL",
-    "subsector": "enterprise",
-    "actor": null,
-    "cves": [],
-    "tags": [
-      "Global 0-Day",
-      "Enterprise"
-    ],
-    "mitre": "T1190 (Exploit Public-Facing Application)",
-    "mitre_id": "T1190",
-    "mitre_tactic": "Initial Access",
-    "mitre_name": "Exploit Public-Facing Application",
-    "summary": "Four more critical vulns, including another unauthorized access flaw in vCenter",
-    "indicators": [
-      "https://www.theregister.com/virtualization/2026/11/25/this-could-mess-with-thanksgiving-says-vmware-as-it-drops-third-critical-patch-bundle-in-a-week/5312017"
-    ],
-    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   }
 ]
