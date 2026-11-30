@@ -1,13 +1,293 @@
 {
   "type": "bundle",
-  "id": "bundle--440f1fe3-3f49-4fad-8bb1-fcc6802e2554",
+  "id": "bundle--cb86e47c-12ad-462c-8c8b-7fe945d7d506",
   "objects": [
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--18f75f39-37fe-4a98-85d0-9bb31ec4e04a",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "indicator--6be3a44b-dcfa-4253-b9ab-36d411e3ef78",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
+      "name": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+      "description": "An attacker automated the exploitation of the critical 'React2Shell' Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-30T23:10:07.823970+00:00",
+      "confidence": 75,
+      "labels": [
+        "Next"
+      ],
+      "external_references": [
+        {
+          "source_name": "Dark Reading",
+          "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--cd2f098f-6f2c-4df3-9d36-c4ddd60dd846",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
+      "name": "Data from Local System / POS",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1005"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--98d5e478-3504-4512-a47e-2b06036029dd",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
+      "name": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+      "description": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-30T23:10:07.823970+00:00",
+      "confidence": 75,
+      "labels": [
+        "Supply chain"
+      ],
+      "external_references": [
+        {
+          "source_name": "Dark Reading",
+          "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a07fab1e-8a67-434a-9b0b-d9d186c02273",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
+      "name": "Data from Local System / POS",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1005"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8fc3fcf7-37e8-45a7-8149-b3f5487e10f0",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
+      "name": "Are defenders prepared for nation-state-level attacks?",
+      "description": "Organisations invest heavily in security tools, threat monitoring and incident response. But how many can demonstrate that their people are ready to defend against a sophisticated, persistent adversary determined to achieve its objective? Having the right technology is not the same as being ready to use it effectively under pressure. Nation-state-l...",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://www.computerweekly.com/opinion/Are-defenders-prepared-for-nation-state-level-attacks']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-30T23:10:07.823970+00:00",
+      "confidence": 90,
+      "labels": [
+        "Next",
+        "Warehouse",
+        "Logistics"
+      ],
+      "external_references": [
+        {
+          "source_name": "Computer Weekly Security (UK)",
+          "url": "https://www.computerweekly.com/opinion/Are-defenders-prepared-for-nation-state-level-attacks"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--afc46856-219c-4706-89f7-496dc395bf6b",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--412f44bd-74e2-46ad-af38-925c2cbec5da",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
+      "name": "Government warns UK may face more disruption as it confirms AI attack on DWP",
+      "description": "The UK\u2019s largest government department, the Department of Work and Pensions (DWP) , was hit by hackers using artificial intelligence (AI) tools, the government confirmed today. The DWP took its services offline on Thursday 26 November, leaving people unable to access websites for claiming pensions, universal credit and personal independence payment...",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://www.computerweekly.com/news/366655376/Government-warns-UK-may-face-more-disruption-as-it-confirms-AI-attack-on-DWP']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-30T23:10:07.823970+00:00",
+      "confidence": 75,
+      "labels": [
+        "Next"
+      ],
+      "external_references": [
+        {
+          "source_name": "Computer Weekly Security (UK)",
+          "url": "https://www.computerweekly.com/news/366655376/Government-warns-UK-may-face-more-disruption-as-it-confirms-AI-attack-on-DWP"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--94680643-e0f8-4878-a0c3-dd2d24b775dc",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--30c3bbf7-5cd5-4ebf-9252-0a9aa1a8fa3f",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
+      "name": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+      "description": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem upload. In local testing, the registry's maintainers chained the flaw with a memory corruption bug in Ruby's regexp compiler and reache...",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-30T23:10:07.823970+00:00",
+      "confidence": 90,
+      "labels": [
+        "Global 0-Day",
+        "Enterprise"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--d4bbce3b-20e9-4f5c-8b2d-23f0fb00c4dd",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a2e899af-62e5-4165-9274-06a1043a6c06",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
+      "name": "CISA KEV Alert: CVE-2026-125160 in TYPO3 TYPO3 CMS Under Active Exploitation",
+      "description": "TYPO3 TYPO3 CMS is affected by CVE-2026-125160. TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configu...",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125160']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-30T23:10:07.823970+00:00",
+      "confidence": 90,
+      "labels": [
+        "CISA KEV",
+        "Active Exploit",
+        "CVE-2026-125160"
+      ],
+      "external_references": [
+        {
+          "source_name": "CISA KEV Catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125160"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--346ad9b3-58d1-4dbb-aa68-7a173eac4b62",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0b0238ff-45f3-4d0d-a433-1b7fb54c12c5",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
+      "name": "CISA KEV Alert: CVE-2026-61500 in Rejetto HTTP File Server (HFS) Under Active Exploitation",
+      "description": "Rejetto HTTP File Server (HFS) is affected by CVE-2026-61500. Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie,...",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-61500']",
+      "pattern_type": "stix",
+      "valid_from": "2026-11-30T23:10:07.823970+00:00",
+      "confidence": 90,
+      "labels": [
+        "CISA KEV",
+        "Active Exploit",
+        "CVE-2026-61500"
+      ],
+      "external_references": [
+        {
+          "source_name": "CISA KEV Catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-61500"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--722e78d7-dcf6-47f9-abb7-4ef74b09b2c1",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
+      "name": "Brute Force / Credential Stuffing",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1110"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b7a8de71-e3f3-413e-90d0-d27562cbe5af",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "Hex.pm Attack Exposes a Flaw Dating Back to 2016",
       "description": "Hex.pm patched a CVSS 10 RCE dating to 2016 after attackers breached six servers. Data theft remains possible; users must reset passwords. Attackers ran commands on six Hex.pm web servers on November 23. Hex, the package registry for Elixir and Erlang, says it blocked the traffic and deployed a fix within 20 minutes. The attacker [\u2026]",
       "indicator_types": [
@@ -15,7 +295,7 @@
       ],
       "pattern": "[url:value = 'https://securityaffairs.com/204298/uncategorized/hex-pm-attack-exposes-a-flaw-dating-back-to-2016.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-11-30T09:56:15.574176+00:00",
+      "valid_from": "2026-11-30T23:10:07.823970+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -31,9 +311,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--f86e5cb2-832d-4643-97a0-57f61219aec6",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "attack-pattern--6cf74f57-27c9-4a8a-999f-96e6baf9758e",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -45,9 +325,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--c02af1a3-7150-453c-843e-7b122ca80b03",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "indicator--51538f8b-0652-48d5-bd4e-5d1da968bad5",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "Governing agentic AI, now and in the future",
       "description": "The UK government believes artificial intelligence (AI) has the potential to boost the economy by \u00a338bn. However, its benefits will only be realised as and when the technology can be trusted. There are three parts to trust: the trust in AI that needs to be attained today; the trust that needs to be developed as agentic AI becomes more mainstream; a...",
       "indicator_types": [
@@ -55,7 +335,7 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/feature/Governing-agentic-AI-now-and-in-the-future']",
       "pattern_type": "stix",
-      "valid_from": "2026-11-30T09:56:15.574176+00:00",
+      "valid_from": "2026-11-30T23:10:07.823970+00:00",
       "confidence": 75,
       "labels": [
         "Next"
@@ -70,9 +350,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--81f3d5a0-9169-4f5a-819e-3ad310dea05f",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "attack-pattern--8fb1bde3-e07a-4718-ba1c-36e6c7f61e24",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -84,9 +364,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--3880c72e-1476-4def-b676-d9e6b32b830e",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "indicator--303327b3-582f-4e4d-9789-6299db6f78e2",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "Resilience takes centre stage as applications move to the edge",
       "description": "Real-time digital services succeed or fail on the basis of the digital experience. As consumers, we all know the frustration that comes with a stalled TV show, a video game that crashes mid-stream, or an ecommerce transaction that fails. For businesses the implications can be even more serious, with entire operations grinding to a halt. In both cas...",
       "indicator_types": [
@@ -94,7 +374,7 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/opinion/Resilience-takes-centre-stage-as-applications-move-to-the-edge']",
       "pattern_type": "stix",
-      "valid_from": "2026-11-30T09:56:15.574176+00:00",
+      "valid_from": "2026-11-30T23:10:07.823970+00:00",
       "confidence": 75,
       "labels": [
         "Ecommerce",
@@ -111,9 +391,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--134ba067-e4f6-4339-a94d-097a520afba0",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "attack-pattern--5981216c-d453-4e2d-a800-17209ff8f845",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -125,9 +405,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--d568951a-aa2a-413b-b4a1-9e2d83c1b87c",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "indicator--4c1e98b8-6e95-4220-af23-2b6a6a763020",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
       "description": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week. Someone pulls them together the week before, cleans them u...",
       "indicator_types": [
@@ -135,7 +415,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-11-30T09:56:15.574176+00:00",
+      "valid_from": "2026-11-30T23:10:07.823970+00:00",
       "confidence": 75,
       "labels": [
         "Next"
@@ -150,9 +430,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--4000d924-dd47-43c8-821b-ac99a206d001",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "attack-pattern--999675d6-7cee-40b5-bfd4-874380fa58c7",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -164,9 +444,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--48c0a4e6-db2e-4d03-990f-f96fbe853dc6",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "indicator--8a80220e-19cb-482a-9b18-4402e490459d",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "Investigation underway into DWP cyber incident as services taken offline",
       "description": "The UK\u2019s largest government department, the Department for Work and Pensions (DWP), has taken services offline following a cyber incident. DWP, which administers disability and health benefits, state pensions and child maintenance payments, said it was working with government cyber security specialists to assess the incident. Downing Street said an...",
       "indicator_types": [
@@ -174,7 +454,7 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/news/366655538/Investigation-underway-into-DWP-cyber-security-incident-as-services-taken-offline']",
       "pattern_type": "stix",
-      "valid_from": "2026-11-30T09:56:15.574176+00:00",
+      "valid_from": "2026-11-30T23:10:07.823970+00:00",
       "confidence": 90,
       "labels": [
         "Ico",
@@ -190,9 +470,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--a01aa9fe-e7b0-46d1-9530-620962d17efd",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "attack-pattern--af401d93-9c21-41ed-a13e-909759a6ca27",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -204,9 +484,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--7e2e2877-3a97-4dd7-9857-4ce51145c9cf",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "indicator--eb2d3dbe-3c1e-468a-a0ad-583be1bcce71",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "Hackers Trojanize Official Q-Dir and DesktopOK Downloads to Deliver Remote Access Malware",
       "description": "Cybersecurity researchers have disclosed details of a software supply chain attack that has tampered with Q-Dir and DesktopOK installation files distributed via the official SoftwareOK website. \"Evidence indicates that malicious files were generated not only when users downloaded the programs directly from the official download page but also during...",
       "indicator_types": [
@@ -214,7 +494,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-11-30T09:56:15.574176+00:00",
+      "valid_from": "2026-11-30T23:10:07.823970+00:00",
       "confidence": 75,
       "labels": [
         "Supply chain"
@@ -229,9 +509,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--e670d8fb-476b-41c4-90e4-a063d4965180",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "attack-pattern--bf148c84-c625-42eb-aa04-18cde5eecbbc",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -243,9 +523,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--5f544966-02fe-4001-9e33-f0445aa2d28a",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "indicator--006a1055-f6aa-43ed-b433-7fc72cab31c3",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "Unpatched Cacti Zero-Day Enables RCE in Just Four HTTP Requests via Guest Access",
       "description": "Details have emerged about a new zero-day vulnerability in Cacti, an open-source network monitoring tool, that could be exploited to achieve remote code execution. The proof-of-concept (PoC) exploit, which has yet to be assigned a CVE identifier, has been tracked as 4HTTP2SHELL and 4HTTP2ROOT. \"I found a path from a fresh, unauthenticated HTTP sess...",
       "indicator_types": [
@@ -253,7 +533,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-11-30T09:56:15.574176+00:00",
+      "valid_from": "2026-11-30T23:10:07.823970+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -269,9 +549,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--8b003155-d51a-4096-8b0e-b52947ca19a2",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "attack-pattern--126129bc-9251-41f5-ab80-35288213be50",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -283,9 +563,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--92023796-33ee-4216-80b2-58a57cba107f",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "indicator--8ee10799-6b5c-4e73-8b05-5e3603e72eb5",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "CISA KEV Alert: CVE-2026-120705 in OSGeo GeoServer Under Active Exploitation",
       "description": "OSGeo GeoServer is affected by CVE-2026-120705. OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query....",
       "indicator_types": [
@@ -293,7 +573,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-120705']",
       "pattern_type": "stix",
-      "valid_from": "2026-11-30T09:56:15.574176+00:00",
+      "valid_from": "2026-11-30T23:10:07.823970+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -310,9 +590,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--7e3e3915-a62c-4c1b-9dc8-78fa12074601",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "attack-pattern--96420651-4214-4faa-8794-857b154ae15f",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -324,9 +604,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--c4a203ec-add2-4ec9-8e4e-52d90e42597a",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "indicator--ff25c371-9710-413c-add9-6f9abf55aea2",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "CISA KEV Alert: CVE-2026-129243 in OSGeo GeoServer Under Active Exploitation",
       "description": "OSGeo GeoServer is affected by CVE-2026-129243. GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244,...",
       "indicator_types": [
@@ -334,7 +614,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-129243']",
       "pattern_type": "stix",
-      "valid_from": "2026-11-30T09:56:15.574176+00:00",
+      "valid_from": "2026-11-30T23:10:07.823970+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -351,9 +631,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--e40c61b2-1fda-415f-9c84-15da04376699",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "attack-pattern--1e50bdf5-61b8-4390-9bdb-f687c167ae0a",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -365,9 +645,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--ae6d9bd8-1ddb-4e03-ba51-444df5af12a5",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "indicator--98cd6185-c581-4d38-8c9a-9d82f0fa5f9a",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "CISA KEV Alert: CVE-2026-136716 in Drupal Core Under Active Exploitation",
       "description": "Drupal Core is affected by CVE-2026-136716. Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states. Required Remediation: Apply miti...",
       "indicator_types": [
@@ -375,7 +655,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136716']",
       "pattern_type": "stix",
-      "valid_from": "2026-11-30T09:56:15.574176+00:00",
+      "valid_from": "2026-11-30T23:10:07.823970+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -392,9 +672,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--2a78f326-b1cf-4f00-9cbf-6185c6968b37",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "attack-pattern--b9a3e769-f7c7-49dc-81a1-cdc039f047e6",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -406,9 +686,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--ba1c2d7c-2a46-42ec-9ad5-704d51ff14ca",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "indicator--04a47dd7-2684-43f0-b316-ebe5f1e56403",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware",
       "description": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025. \"These are real developers, not throwaway accounts,\" Apiiro researcher Shmulik Cohen...",
       "indicator_types": [
@@ -416,7 +696,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-11-30T09:56:15.574176+00:00",
+      "valid_from": "2026-11-30T23:10:07.823970+00:00",
       "confidence": 75,
       "labels": [
         "Next"
@@ -431,9 +711,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--df6323f4-0d67-4146-ae14-2c74765c711b",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "attack-pattern--8b134a91-8606-4f57-a58b-3dec7fc10830",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -445,49 +725,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--36565e1c-87e1-49cb-97fa-bcc50bbb41f4",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
-      "name": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-      "description": "Accenture says hackers exploited MiCollab flaws before Mitel\u2019s advisory, likely aided by AI, in a suspected extortion campaign. The post Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks appeared first on SecurityWeek .",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-30T09:56:15.574176+00:00",
-      "confidence": 90,
-      "labels": [
-        "Global 0-Day",
-        "Enterprise"
-      ],
-      "external_references": [
-        {
-          "source_name": "SecurityWeek",
-          "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--cda143b4-5b96-4d81-9129-bdd59042770b",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
-      "name": "Data Encrypted for Impact",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1486"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--27096a78-cb7c-48cf-b65b-cf1ed12c21a3",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "indicator--ac356e51-e720-4efe-b7e6-05ceef4faf39",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "Independent review into ICO amid claims of \u2018toxic culture\u2019 at data protection watchdog",
       "description": "Barrister Karon Monaghan KC has been appointed to conduct an independent review of the UK\u2019s information and data protection regulator, following an internal investigation into its former chief, John Edwards, who resigned after being accused of using \u201c vulgar and highly sexualised language \u201d towards women. Monaghan \u2013 an experienced barrister who has...",
       "indicator_types": [
@@ -495,7 +735,7 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/news/366655461/Independent-review-into-ICO-amid-claims-of-toxic-culture-at-data-protection-watchdog']",
       "pattern_type": "stix",
-      "valid_from": "2026-11-30T09:56:15.574176+00:00",
+      "valid_from": "2026-11-30T23:10:07.823970+00:00",
       "confidence": 75,
       "labels": [
         "Next",
@@ -512,9 +752,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--1061561c-a0b6-4ac9-9b70-4989fe8856e0",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "attack-pattern--398930dc-6d86-45a5-b6a7-d5cfc44e7822",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -526,9 +766,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--9af958e4-3991-4526-8b2e-5128744377e3",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "indicator--5e1190e8-a02a-4e9c-a178-32779b349057",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "UK Home Office waved through border system without a working fix for bad data",
       "description": "ICO reprimand follows failings that risked wrongful detention, with a temporary correction process taking more than a year to arrive",
       "indicator_types": [
@@ -536,7 +776,7 @@
       ],
       "pattern": "[url:value = 'https://www.theregister.com/security/2026/11/26/uk-home-office-waved-through-border-system-without-a-working-fix-for-bad-data/5312162']",
       "pattern_type": "stix",
-      "valid_from": "2026-11-30T09:56:15.574176+00:00",
+      "valid_from": "2026-11-30T23:10:07.823970+00:00",
       "confidence": 75,
       "labels": [
         "Ico"
@@ -551,9 +791,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--9aacf2a7-f2e3-4d06-960a-4d9b725fba2f",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "attack-pattern--1e2bfb47-c592-4464-a670-9dca2fa8cff6",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -565,17 +805,17 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--b1df6c1d-f7b4-46c8-9495-04bec2939c2e",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "indicator--401bcaea-951c-41d0-99b1-62254ef205d9",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-      "description": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka Fail2Install in that it address...",
+      "description": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: 9.8), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka Fail2Install in that it address...",
       "indicator_types": [
         "malicious-activity"
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-11-30T09:56:15.574176+00:00",
+      "valid_from": "2026-11-30T23:10:07.823970+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -591,89 +831,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--f39319bd-2aba-4b32-ae5f-b5d5d339208c",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--87ca3660-23c1-40ed-9ebe-d19841f53f3b",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
-      "name": "Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains",
-      "description": "Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr. The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which are below - CVE-2026-120705 (CVSS score: 8.6) - An arbitrary file read vulnerability that could enable an attacker to access local text files readable...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-30T09:56:15.574176+00:00",
-      "confidence": 90,
-      "labels": [
-        "Global 0-Day",
-        "Enterprise"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--a5d310e4-63e1-4425-9147-f6f66c09d16d",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--770de93f-14ae-4ca8-8388-4dd7f7b71562",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
-      "name": "Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation",
-      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026. The vulnerability, tracked as CVE-2026-132165 aka Fail2Install (CVSS score: 9.8), is a case of remote code execut...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html']",
-      "pattern_type": "stix",
-      "valid_from": "2026-11-30T09:56:15.574176+00:00",
-      "confidence": 90,
-      "labels": [
-        "Global 0-Day",
-        "Enterprise"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--77f8357c-74e6-448d-9711-c182eb3f9baa",
-      "created": "2026-11-30T09:56:15.574176+00:00",
-      "modified": "2026-11-30T09:56:15.574176+00:00",
+      "id": "attack-pattern--dc99991d-fb11-4a29-a597-00418c863ba4",
+      "created": "2026-11-30T23:10:07.823970+00:00",
+      "modified": "2026-11-30T23:10:07.823970+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
