@@ -1,13 +1,52 @@
 {
   "type": "bundle",
-  "id": "bundle--96df03a7-0bbe-4339-b2bb-033d3fc96aa0",
+  "id": "bundle--9a4ed448-1f5e-4716-9f17-146520e51748",
   "objects": [
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--8b8ae086-f26d-4cad-8f64-c51cddc5bf86",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "indicator--ef1af35e-37d6-4a85-86da-dbb9f8aa4b41",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
+      "name": "The State of Cybersecurity in the Age of AI",
+      "description": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in...",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-05T15:37:03.732752+00:00",
+      "confidence": 75,
+      "labels": [
+        "Next"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--15df253d-73ea-477f-90e6-fb9aa9601ffb",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a488023f-8a92-467a-a77d-0cff549fe5bb",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
       "description": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek .",
       "indicator_types": [
@@ -15,7 +54,7 @@
       ],
       "pattern": "[url:value = 'https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-05T06:04:17.059797+00:00",
+      "valid_from": "2026-12-05T15:37:03.732752+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -31,9 +70,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--6b7651f6-d4e7-4b8e-ae9f-8ab44ee4f941",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "attack-pattern--6eb615de-5ea3-4054-b64e-32c7c6cd6018",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -45,9 +84,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--83ebf076-12a4-4c62-8155-2bb53eea6ae8",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "indicator--3d09dfc7-7037-4503-8db3-17aa650976c3",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Woolworths suspends loyalty program as 14 million members\u2019 PII compromised",
       "description": "Due to a cyberattack that giant Australian retailer warns may put precious loyalty points at risk",
       "indicator_types": [
@@ -55,11 +94,11 @@
       ],
       "pattern": "[url:value = 'https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-05T06:04:17.059797+00:00",
+      "valid_from": "2026-12-05T15:37:03.732752+00:00",
       "confidence": 75,
       "labels": [
-        "Loyalty",
-        "Retailer"
+        "Retailer",
+        "Loyalty"
       ],
       "external_references": [
         {
@@ -71,9 +110,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--c654b25c-0ced-4fcb-ac18-6b17ed3799c4",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "attack-pattern--3ca76c5f-b8ad-4c14-95de-433592aa7ad4",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -85,9 +124,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--592fb9e7-3881-4a4e-a62b-87f8d9622f5a",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "indicator--e78d22a3-e9f8-471d-a8b0-33d744779cc7",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "CISA KEV Alert: CVE-2026-139934 in Microsoft Azure API Management (APIM) Under Active Exploitation",
       "description": "Microsoft Azure API Management (APIM) is affected by CVE-2026-139934. Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management o...",
       "indicator_types": [
@@ -95,7 +134,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139934']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-05T06:04:17.059797+00:00",
+      "valid_from": "2026-12-05T15:37:03.732752+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -112,9 +151,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--a461ae18-316f-40e6-a1a7-d4fc1236a420",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "attack-pattern--e570cfe4-b08a-4a22-ba80-321c50ffd11c",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -126,9 +165,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--959caff2-8a1d-4271-a16b-191083d49d98",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "indicator--a627f435-403c-41c2-b333-d692fe87475b",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "CISA KEV Alert: CVE-2026-80325 in Ping Identity PingIDM Under Active Exploitation",
       "description": "Ping Identity PingIDM is affected by CVE-2026-80325. Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. Requir...",
       "indicator_types": [
@@ -136,7 +175,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-05T06:04:17.059797+00:00",
+      "valid_from": "2026-12-05T15:37:03.732752+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -153,9 +192,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--952e4bb5-c886-48f0-9573-223a0faeea42",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "attack-pattern--af3be71b-0aa5-4da4-8745-1edbc033582c",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -167,9 +206,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--37302a3a-0d7a-4759-84bf-59da83216cb0",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "indicator--e0fedcd3-d41c-458b-8a06-f9a3862ff473",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "CISA KEV Alert: CVE-2026-80326 in Ping Identity PingIDM Under Active Exploitation",
       "description": "Ping Identity PingIDM is affected by CVE-2026-80326. Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application. R...",
       "indicator_types": [
@@ -177,7 +216,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80326']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-05T06:04:17.059797+00:00",
+      "valid_from": "2026-12-05T15:37:03.732752+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -194,9 +233,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--1ca3b874-3372-4f28-9086-d8f8939d3f87",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "attack-pattern--6c0ad5be-96c0-4c98-88fb-d59a469dc0f9",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -208,9 +247,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--b3c845b9-0fd8-443c-9b7f-bc8e69cb838c",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "indicator--0cd1f4dc-3689-4e82-944f-3ad568dbc58e",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Critical vBulletin Flaw Allows Remote Code Execution Without Login",
       "description": "A public exploit targets a critical vBulletin flaw, allowing unauthenticated attackers to execute commands and access sensitive forum data. A public proof-of-concept exploit is now available for a critical vBulletin flaw. It allows anyone, even without an account, to run operating system commands on a self-hosted forum server. The vulnerability, tr...",
       "indicator_types": [
@@ -218,7 +257,7 @@
       ],
       "pattern": "[url:value = 'https://securityaffairs.com/204603/hacking/critical-vbulletin-flaw-allows-remote-code-execution-without-login.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-05T06:04:17.059797+00:00",
+      "valid_from": "2026-12-05T15:37:03.732752+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -234,9 +273,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--a5e579b0-4c33-41a0-8cd0-4b06adff8ce0",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "attack-pattern--b413c20b-1f81-4c94-834b-b1bea3bf1585",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -248,9 +287,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--0b412652-e4be-48e1-bf48-868429b8ea3e",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "indicator--68bfbc5e-bdd8-4181-a517-f68c44307696",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "UK public sector ransomware payment ban resurfaces",
       "description": "Ahead of the launch of its National Cyber Action Plan (NCAP) later this month, the UK government has revived proposals to enact a legal ban on ransomware payments to stop public sector bodies such as councils, hospitals and schools from giving in to cyber criminal demands, and obliging private sector organisations of a certain size to report ransom...",
       "indicator_types": [
@@ -258,12 +297,12 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/news/366655715/UK-public-sector-ransomware-payment-ban-resurfaces']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-05T06:04:17.059797+00:00",
+      "valid_from": "2026-12-05T15:37:03.732752+00:00",
       "confidence": 90,
       "labels": [
-        "Logistics",
+        "Royal mail",
         "Next",
-        "Supply chain"
+        "Logistics"
       ],
       "external_references": [
         {
@@ -275,9 +314,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--e9be2fc1-a7ce-4a78-acc8-da81723405b9",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "attack-pattern--0882979b-0d99-4837-9fca-1766dffbd5d1",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -289,9 +328,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--601add86-c5ea-4957-94fd-0f3131f4018f",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "indicator--592e33a1-123b-4789-80f1-b1fc00f1380a",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
       "description": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them faster and easier to scale. Even...",
       "indicator_types": [
@@ -299,7 +338,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-05T06:04:17.059797+00:00",
+      "valid_from": "2026-12-05T15:37:03.732752+00:00",
       "confidence": 75,
       "labels": [
         "Account takeover"
@@ -314,9 +353,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--9d317252-038b-4169-abfd-230c182e551e",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "attack-pattern--a5f3a267-1467-413a-8946-fdf2652cb2cd",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -328,49 +367,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--22379bad-26ad-43d8-94cb-dd8b7be0a69e",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
-      "name": "Android 17 Update Fixes RCE Flaws That Require No User Interaction",
-      "description": "Google patches Android flaws that could enable remote code execution through video decoding and mobile network components. Google has released security fixes for Android 17 QPR2, addressing vulnerabilities that could allow attackers to execute malicious code on affected devices without requiring user interaction. The flaws reside in components invo...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://securityaffairs.com/204563/security/android-17-update-fixes-rce-flaws-that-require-no-user-interaction.html']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-05T06:04:17.059797+00:00",
-      "confidence": 90,
-      "labels": [
-        "Global 0-Day",
-        "Enterprise"
-      ],
-      "external_references": [
-        {
-          "source_name": "Security Affairs",
-          "url": "https://securityaffairs.com/204563/security/android-17-update-fixes-rce-flaws-that-require-no-user-interaction.html"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--27e98e2f-c277-49bd-ade4-1c3acca89ee5",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--62c75fce-6374-409c-adf2-880159085dac",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "indicator--53f52443-9a63-4bad-ae24-787947a4d353",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
       "description": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesda...",
       "indicator_types": [
@@ -378,7 +377,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-05T06:04:17.059797+00:00",
+      "valid_from": "2026-12-05T15:37:03.732752+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -394,9 +393,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--c8950e0c-2747-4c54-9ced-65a3671dde1a",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "attack-pattern--6fb46e8a-deef-4f33-b845-ee6e9dea4244",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -408,9 +407,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--e3ebe505-0bff-4ad8-98fa-d4d0c341b392",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "indicator--b0701e1a-6498-4060-a82c-f0b59810f5c7",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
       "description": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary state-backed threat cluster Palo Alto Networks Unit 42 tracks as TGR-STA-1128, which is also known as...",
       "indicator_types": [
@@ -418,7 +417,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-05T06:04:17.059797+00:00",
+      "valid_from": "2026-12-05T15:37:03.732752+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -434,9 +433,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--6d930d7d-28d8-4341-aff8-4cd47cc51b82",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "attack-pattern--04fe5585-839e-4c48-addf-8bf5b5210037",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -448,9 +447,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--0ab7acd9-38d2-4982-9489-5fab02dcb040",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "indicator--9fc32b5f-c1b7-4acf-863b-02892e0fc2d3",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "CISA KEV Alert: CVE-2026-87887 in Acronis Acronis Backup Under Active Exploitation",
       "description": "Acronis Acronis Backup is affected by CVE-2026-87887. Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure. Required Remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-...",
       "indicator_types": [
@@ -458,7 +457,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-87887']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-05T06:04:17.059797+00:00",
+      "valid_from": "2026-12-05T15:37:03.732752+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -475,9 +474,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--d5017650-17fb-446c-bcd5-60db4a867662",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "attack-pattern--e50184d6-3ba1-4292-ada4-7052763a734b",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -489,89 +488,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--413510db-ec4c-440a-9217-0e865801ff58",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
-      "name": "Java4Shell (CVE-2026-114938): what security teams need to check right now",
-      "description": "Java4Shell exposes OpenJDK runtimes to remote code execution, putting applications like Jenkins and Confluence at risk. Security teams know which versions of Jenkins and Confluence they run. But do they know which Java runtime sits underneath? That question has become urgent following the November 17, 2026 disclosure of Java4Shell (CVE-2026-114938)...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://securityaffairs.com/204548/security/java4shell-cve-2026-114938-what-security-teams-need-to-check-right-now.html']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-05T06:04:17.059797+00:00",
-      "confidence": 90,
-      "labels": [
-        "Global 0-Day",
-        "Enterprise"
-      ],
-      "external_references": [
-        {
-          "source_name": "Security Affairs",
-          "url": "https://securityaffairs.com/204548/security/java4shell-cve-2026-114938-what-security-teams-need-to-check-right-now.html"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--fbf411d8-076f-4d17-9230-2ad7470ee65a",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--bd1060a8-e783-48b6-933d-68155c462c53",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
-      "name": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
-      "description": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fathy, head of cybersecurity at R...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-05T06:04:17.059797+00:00",
-      "confidence": 90,
-      "labels": [
-        "Global 0-Day",
-        "Enterprise"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--349f6cbb-9f16-4190-8430-d2d7a182042f",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--474c795a-9c13-4669-9e28-8659c39daaf5",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "indicator--0a113b06-2d7d-4765-baf9-1490fb9c2481",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "How much autonomy should you give an AI agent?",
       "description": "An AI agent that needs approval for every small step may save very little time. Give it broad freedom, though, and an organisation may discover too late that it cannot explain or contain what the agent has done. That tension is real. It also gives us a better starting question than \u201cAre we comfortable with agentic AI?\u201d We can ask: which decisions a...",
       "indicator_types": [
@@ -579,7 +498,7 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/opinion/How-much-autonomy-should-you-give-an-AI-agent']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-05T06:04:17.059797+00:00",
+      "valid_from": "2026-12-05T15:37:03.732752+00:00",
       "confidence": 75,
       "labels": [
         "Next"
@@ -594,9 +513,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--3052b265-6a50-485d-8a7a-bce31f5f0f91",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "attack-pattern--f3b77e40-67f1-4f8a-83e3-d1afbe2d5f62",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -608,9 +527,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--666fa002-e31f-45a4-bb05-d0c116dce5e3",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "indicator--b71cb3d3-0e78-4997-a4e6-e11eb3afdc3b",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Data dive: Mapping UK nuclear\u2019s hyperscaler dependence",
       "description": "The UK\u2019s key nuclear regulator publishes which servers accept its email. So does the state body that decommissions the country\u2019s oldest reactors, the laboratory that tests fuel, the plant that enriches uranium, and the contractors hired to build and dismantle nuclear equipment. Read those records together and the shape of the email, anti-spoofing a...",
       "indicator_types": [
@@ -618,7 +537,7 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/news/366655482/Data-dive-Mapping-UK-nuclears-hyperscale-dependence']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-05T06:04:17.059797+00:00",
+      "valid_from": "2026-12-05T15:37:03.732752+00:00",
       "confidence": 75,
       "labels": [
         "Supply chain"
@@ -633,9 +552,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--39a65b91-f2b4-4154-aef8-b6f28cdc0b45",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "attack-pattern--a31bb242-49b4-4658-a6fd-1b140d1f619e",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -647,9 +566,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--b23ac832-dda3-4b60-868d-12708ebfd0db",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "indicator--50487ac0-84ee-4bf2-ac3d-41f8d30e6199",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Cisa responding to AOF-enabled cyber attacks across the US",
       "description": "The US Cybersecurity and Infrastructure Security Agency (Cisa) has revealed it is responding to multiple incidents involving agentic and autonomous offensive frameworks (AOFs) such as Artex, Cairn, CyberStrikeAI , HexStrike and PentAGI across the country. In an advisory notice published this week, the agency said the attacks are known to have targe...",
       "indicator_types": [
@@ -657,7 +576,7 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/news/366655384/Cisa-responding-to-AOF-enabled-cyber-attacks-across-the-US']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-05T06:04:17.059797+00:00",
+      "valid_from": "2026-12-05T15:37:03.732752+00:00",
       "confidence": 75,
       "labels": [
         "Supply chain"
@@ -672,9 +591,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--94be7c29-af93-4be3-905c-925be891a1f4",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "attack-pattern--7fb5fb80-971c-4a8d-a274-bffaee3325f3",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -686,9 +605,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--65982a07-3adb-4a43-a95c-44710ea7dd12",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "indicator--0462f0b2-089d-40d7-868a-a21eb5be3d7a",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Why data sovereignty doesn\u2019t require ditching your SaaS apps",
       "description": "Hyperscalers provide the scale, innovation and applications that modern businesses rely on. But, growing concerns around data sovereignty , regulatory requirements and dependence on a small number of providers are prompting some organisations to reconsider their cloud strategies. Having said that, to replace deeply embedded SaaS platforms is neithe...",
       "indicator_types": [
@@ -696,7 +615,7 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/opinion/Why-data-sovereignty-doesnt-require-ditching-your-SaaS-apps']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-05T06:04:17.059797+00:00",
+      "valid_from": "2026-12-05T15:37:03.732752+00:00",
       "confidence": 75,
       "labels": [
         "Next"
@@ -711,9 +630,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--fd33227c-d507-4ba8-bfb9-d2493a384964",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "attack-pattern--246d3339-6da1-49c8-a2fe-29e161672fac",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -725,9 +644,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--b317514f-d803-429c-bed3-6f6c7791b94b",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "indicator--b41cc81c-d85f-42f3-9669-c5f1984f1246",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
       "description": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
       "indicator_types": [
@@ -735,7 +654,7 @@
       ],
       "pattern": "[url:value = 'https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-05T06:04:17.059797+00:00",
+      "valid_from": "2026-12-05T15:37:03.732752+00:00",
       "confidence": 75,
       "labels": [
         "Next"
@@ -750,9 +669,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--5b784f46-7816-4280-947c-41f64936123f",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "attack-pattern--14025fee-162d-4ea8-864b-f17c604a18d3",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Data from Local System / POS",
       "external_references": [
         {
@@ -764,9 +683,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--fa4dfcbe-805b-475b-92ed-7fd93a6e020b",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "indicator--a0a23165-c385-49e2-8ab9-0964446c7658",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
       "description": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
       "indicator_types": [
@@ -774,7 +693,7 @@
       ],
       "pattern": "[url:value = 'https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-05T06:04:17.059797+00:00",
+      "valid_from": "2026-12-05T15:37:03.732752+00:00",
       "confidence": 75,
       "labels": [
         "Supply chain"
@@ -789,94 +708,14 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--1abe5dca-e6c6-468a-894c-7afaf1ff00e2",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
+      "id": "attack-pattern--ec06073d-7003-4c88-a92c-c4f9cbac9c55",
+      "created": "2026-12-05T15:37:03.732752+00:00",
+      "modified": "2026-12-05T15:37:03.732752+00:00",
       "name": "Data from Local System / POS",
       "external_references": [
         {
           "source_name": "mitre-attack",
           "external_id": "T1005"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--bcd86282-1b1b-47b8-a436-b26919db8ee0",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
-      "name": "Are defenders prepared for nation-state-level attacks?",
-      "description": "Organisations invest heavily in security tools, threat monitoring and incident response. But how many can demonstrate that their people are ready to defend against a sophisticated, persistent adversary determined to achieve its objective? Having the right technology is not the same as being ready to use it effectively under pressure. Nation-state-l...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://www.computerweekly.com/opinion/Are-defenders-prepared-for-nation-state-level-attacks']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-05T06:04:17.059797+00:00",
-      "confidence": 90,
-      "labels": [
-        "Warehouse",
-        "Next",
-        "Logistics"
-      ],
-      "external_references": [
-        {
-          "source_name": "Computer Weekly Security (UK)",
-          "url": "https://www.computerweekly.com/opinion/Are-defenders-prepared-for-nation-state-level-attacks"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--a2ddce8a-c887-479f-b147-a868ef14b787",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--1efa6815-3229-42bd-9b64-d842ca7eab72",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
-      "name": "Government warns UK may face more disruption as it confirms AI attack on DWP",
-      "description": "The UK\u2019s largest government department, the Department of Work and Pensions (DWP) , was hit by hackers using artificial intelligence (AI) tools, the government confirmed today. The DWP took its services offline on Thursday 26 November, leaving people unable to access websites for claiming pensions, universal credit and personal independence payment...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://www.computerweekly.com/news/366655376/Government-warns-UK-may-face-more-disruption-as-it-confirms-AI-attack-on-DWP']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-05T06:04:17.059797+00:00",
-      "confidence": 75,
-      "labels": [
-        "Next"
-      ],
-      "external_references": [
-        {
-          "source_name": "Computer Weekly Security (UK)",
-          "url": "https://www.computerweekly.com/news/366655376/Government-warns-UK-may-face-more-disruption-as-it-confirms-AI-attack-on-DWP"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--3e60b6ba-2aae-4144-9acd-a7c2f95ce22c",
-      "created": "2026-12-05T06:04:17.059797+00:00",
-      "modified": "2026-12-05T06:04:17.059797+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
         }
       ]
     }
