@@ -6,7 +6,7 @@
     "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
     "date": "05 Dec 2026",
     "_timestamp": 1796469408.0,
-    "is_new": true,
+    "is_new": false,
     "is_flash": false,
     "is_peak_trading": false,
     "severity": "HIGH",
@@ -27,7 +27,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-17",
+    "id": "scraped-14",
     "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
@@ -69,8 +69,8 @@
     "actor": null,
     "cves": [],
     "tags": [
-      "Retailer",
-      "Loyalty"
+      "Loyalty",
+      "Retailer"
     ],
     "mitre": "T1190 (Exploit Public-Facing Application)",
     "mitre_id": "T1190",
@@ -194,7 +194,7 @@
     }
   },
   {
-    "id": "scraped-18",
+    "id": "scraped-15",
     "title": "Critical vBulletin Flaw Allows Remote Code Execution Without Login",
     "source": "Security Affairs",
     "url": "https://securityaffairs.com/204603/hacking/critical-vbulletin-flaw-allows-remote-code-execution-without-login.html",
@@ -244,9 +244,9 @@
     "actor": null,
     "cves": [],
     "tags": [
+      "Supply chain",
       "Royal mail",
-      "Next",
-      "Logistics"
+      "Next"
     ],
     "mitre": "T1110 (Brute Force / Credential Stuffing)",
     "mitre_id": "T1110",
@@ -320,34 +320,6 @@
       "raw_score": 0.01914,
       "percentile": "80.5%"
     }
-  },
-  {
-    "id": "scraped-14",
-    "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-    "date": "03 Dec 2026",
-    "_timestamp": 1796276687.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "CRITICAL",
-    "subsector": "enterprise",
-    "actor": null,
-    "cves": [],
-    "tags": [
-      "Global 0-Day",
-      "Enterprise"
-    ],
-    "mitre": "T1190 (Exploit Public-Facing Application)",
-    "mitre_id": "T1190",
-    "mitre_tactic": "Initial Access",
-    "mitre_name": "Exploit Public-Facing Application",
-    "summary": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has been attributed to a temporary state-backed threat cluster Palo Alto Networks Unit 42 tracks as TGR-STA-1128, which is also known as...",
-    "indicators": [
-      "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
-    ],
-    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
     "id": "cisa-kev-cve_2026_87887",
@@ -491,60 +463,6 @@
     "summary": "Hyperscalers provide the scale, innovation and applications that modern businesses rely on. But, growing concerns around data sovereignty , regulatory requirements and dependence on a small number of providers are prompting some organisations to reconsider their cloud strategies. Having said that, to replace deeply embedded SaaS platforms is neithe...",
     "indicators": [
       "https://www.computerweekly.com/opinion/Why-data-sovereignty-doesnt-require-ditching-your-SaaS-apps"
-    ],
-    "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
-  },
-  {
-    "id": "scraped-15",
-    "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
-    "source": "Dark Reading",
-    "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
-    "date": "30 Nov 2026",
-    "_timestamp": 1796067392.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "HIGH",
-    "subsector": "pos",
-    "actor": null,
-    "cves": [],
-    "tags": [
-      "Next"
-    ],
-    "mitre": "T1005 (Data from Local System / POS)",
-    "mitre_id": "T1005",
-    "mitre_tactic": "Collection",
-    "mitre_name": "Data from Local System / POS",
-    "summary": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
-    "indicators": [
-      "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell"
-    ],
-    "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
-  },
-  {
-    "id": "scraped-16",
-    "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
-    "source": "Dark Reading",
-    "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
-    "date": "30 Nov 2026",
-    "_timestamp": 1796053730.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "HIGH",
-    "subsector": "pos",
-    "actor": null,
-    "cves": [],
-    "tags": [
-      "Supply chain"
-    ],
-    "mitre": "T1005 (Data from Local System / POS)",
-    "mitre_id": "T1005",
-    "mitre_tactic": "Collection",
-    "mitre_name": "Data from Local System / POS",
-    "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
-    "indicators": [
-      "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos"
     ],
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   }
