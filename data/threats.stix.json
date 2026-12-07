@@ -1,13 +1,174 @@
 {
   "type": "bundle",
-  "id": "bundle--419d0c26-27ba-4746-9358-aff5c187667c",
+  "id": "bundle--80e9e746-081a-4102-b1d6-50b080987110",
   "objects": [
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--e571afbf-3f01-4e5e-9111-a5e53889e1ee",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
+      "id": "indicator--711684a1-d918-4350-8a56-5ab5b848b3b0",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
+      "name": "Microsoft warns of actively exploited Exchange Server zero-day vulnerability",
+      "description": "Microsoft warns of an exploited Exchange Server zero-day (CVE-2026-145693) and urges admins to re-enable its emergency mitigation. Microsoft confirmed on Sunday that threat actors are exploiting a new zero-day in Outlook Web Access, the webmail interface of on-premises Exchange Server. The Microsoft advisory provides few details about the attacks....",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-07T11:54:40.569853+00:00",
+      "confidence": 90,
+      "labels": [
+        "Global 0-Day",
+        "Enterprise"
+      ],
+      "external_references": [
+        {
+          "source_name": "Security Affairs",
+          "url": "https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--0812cf52-ee8b-4bb0-9829-115939242432",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e787f917-f5f4-48fb-ad01-a04956aad5d0",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
+      "name": "Microsoft Warns of Exploited Exchange Zero-Day",
+      "description": "The flaw allows an unauthenticated attacker to read a recipient\u2019s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek .",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-07T11:54:40.569853+00:00",
+      "confidence": 90,
+      "labels": [
+        "Global 0-Day",
+        "Enterprise"
+      ],
+      "external_references": [
+        {
+          "source_name": "SecurityWeek",
+          "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--21908626-ecba-4d8a-9daa-670eae9b622e",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e208dfa0-b31e-4dbf-a572-516aaee84068",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
+      "name": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "description": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as C...",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-07T11:54:40.569853+00:00",
+      "confidence": 90,
+      "labels": [
+        "Global 0-Day",
+        "Enterprise"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--9aaa6a16-6419-4d9e-bf2f-e2adc7203f9e",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ac7324c0-ec4c-4751-86c7-5bfc740358e3",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
+      "name": "Why DSAR readiness is really a test of your data governance",
+      "description": "With data protection complaints to the Information Commissioner's Office (ICO) continuing to increase and the right of access remaining one of the most frequently exercised GDPR rights, organisations face growing pressure to understand and meet their obligations. Retrieving a particular transaction or service record may be straightforward when an o...",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://www.computerweekly.com/opinion/Why-DSAR-readiness-is-really-a-test-of-your-data-governance']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-07T11:54:40.569853+00:00",
+      "confidence": 90,
+      "labels": [
+        "Uk gdpr",
+        "Information commissioner",
+        "Ico"
+      ],
+      "external_references": [
+        {
+          "source_name": "Computer Weekly Security (UK)",
+          "url": "https://www.computerweekly.com/opinion/Why-DSAR-readiness-is-really-a-test-of-your-data-governance"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--948f4c7a-27f7-49e0-8828-14da1bcd04ae",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
+      "name": "Brute Force / Credential Stuffing",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1110"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--20eb261e-495f-4ddf-bfc8-f9e263b0ca72",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
       "name": "Transnet declares force majeure after cyber incident disrupts South African ports",
       "description": "Transnet declares force majeure after malware disrupts five South African container terminals, forcing NAVIS system isolation. Transnet Port Terminals (TPT) has declared force majeure after a cyber incident hit one of its core systems, and the effects reach all five of its container terminals in South Africa. Reuters says the state-owned logistics...",
       "indicator_types": [
@@ -15,7 +176,7 @@
       ],
       "pattern": "[url:value = 'https://securityaffairs.com/204834/cyber-crime/transnet-declares-force-majeure-after-cyber-incident-disrupts-south-african-ports.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-07T02:15:42.394621+00:00",
+      "valid_from": "2026-12-07T11:54:40.569853+00:00",
       "confidence": 75,
       "labels": [
         "Logistics"
@@ -30,9 +191,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--34e19022-5e7b-4672-b0ef-787ac07dc808",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
+      "id": "attack-pattern--2fb2e26a-1750-47f1-93db-413cc6646f4e",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -44,9 +205,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--0fed994c-2d50-490a-83ea-1d54098fcc7f",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
+      "id": "indicator--024db94c-4c55-4ceb-9431-ce66149d1c0a",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
       "name": "The State of Cybersecurity in the Age of AI",
       "description": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in...",
       "indicator_types": [
@@ -54,7 +215,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-07T02:15:42.394621+00:00",
+      "valid_from": "2026-12-07T11:54:40.569853+00:00",
       "confidence": 75,
       "labels": [
         "Next"
@@ -69,9 +230,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--cecc060d-8a64-4935-b1fc-88c436dc7654",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
+      "id": "attack-pattern--01379fa2-f2ce-4e85-9be8-eb2487f6c73d",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -83,49 +244,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--0b618270-f92d-4d9a-9c1b-bb5f0e4b03bf",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
-      "name": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-      "description": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek .",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-07T02:15:42.394621+00:00",
-      "confidence": 90,
-      "labels": [
-        "Global 0-Day",
-        "Enterprise"
-      ],
-      "external_references": [
-        {
-          "source_name": "SecurityWeek",
-          "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--4477604e-b8ec-4212-8b20-32306cc41cdb",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--78039384-2e73-4524-bfa5-8df38864560e",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
+      "id": "indicator--01d13ae2-3683-4e42-8658-27bb36b404fd",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
       "name": "Woolworths suspends loyalty program as 14 million members\u2019 PII compromised",
       "description": "Due to a cyberattack that giant Australian retailer warns may put precious loyalty points at risk",
       "indicator_types": [
@@ -133,11 +254,11 @@
       ],
       "pattern": "[url:value = 'https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-07T02:15:42.394621+00:00",
+      "valid_from": "2026-12-07T11:54:40.569853+00:00",
       "confidence": 75,
       "labels": [
-        "Loyalty",
-        "Retailer"
+        "Retailer",
+        "Loyalty"
       ],
       "external_references": [
         {
@@ -149,9 +270,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--e8dc5956-068c-4796-8139-08bf76a0a867",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
+      "id": "attack-pattern--2efef6f0-e3d6-4c53-bc2b-64a4606cc68b",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -163,9 +284,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--0c88c887-ec2f-4a06-bd09-7403161a0be0",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
+      "id": "indicator--dc7c32f4-b6fe-4f92-be9f-7f0bc636f078",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
       "name": "CISA KEV Alert: CVE-2026-139934 in Microsoft Azure API Management (APIM) Under Active Exploitation",
       "description": "Microsoft Azure API Management (APIM) is affected by CVE-2026-139934. Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management o...",
       "indicator_types": [
@@ -173,7 +294,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139934']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-07T02:15:42.394621+00:00",
+      "valid_from": "2026-12-07T11:54:40.569853+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -190,9 +311,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--cc8e3e98-9fec-4d6d-9504-8bbe19ef49b2",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
+      "id": "attack-pattern--cbe77641-b4d0-4ec7-91fd-8f41b53bfc4b",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -204,9 +325,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--b6743a6c-a93f-4943-8cf8-154e0060d395",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
+      "id": "indicator--546ab3fd-3705-49ee-afc1-cdb2bf93cc1e",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
       "name": "CISA KEV Alert: CVE-2026-80325 in Ping Identity PingIDM Under Active Exploitation",
       "description": "Ping Identity PingIDM is affected by CVE-2026-80325. Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. Requir...",
       "indicator_types": [
@@ -214,7 +335,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-07T02:15:42.394621+00:00",
+      "valid_from": "2026-12-07T11:54:40.569853+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -231,9 +352,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--a0b5dfec-e17e-4eb6-b5ff-73afb550e634",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
+      "id": "attack-pattern--4300a888-f54e-476d-9c7a-c4e2c6d0c0b5",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -245,9 +366,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--9c6d50ab-59ad-4821-a9b9-550290855a31",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
+      "id": "indicator--950fb497-c7b9-4c16-b1ab-44772664dcd4",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
       "name": "CISA KEV Alert: CVE-2026-80326 in Ping Identity PingIDM Under Active Exploitation",
       "description": "Ping Identity PingIDM is affected by CVE-2026-80326. Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application. R...",
       "indicator_types": [
@@ -255,7 +376,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80326']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-07T02:15:42.394621+00:00",
+      "valid_from": "2026-12-07T11:54:40.569853+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -272,9 +393,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--79c7a700-9477-424c-9508-750467ea9f7d",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
+      "id": "attack-pattern--3b260606-e7e6-42eb-a7a2-0e591b463de8",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -286,9 +407,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--45065138-71d3-4ccc-a3bb-c4423dcad474",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
+      "id": "indicator--557068c3-30d3-424d-a4fe-200483efb372",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
       "name": "UK public sector ransomware payment ban resurfaces",
       "description": "Ahead of the launch of its National Cyber Action Plan (NCAP) later this month, the UK government has revived proposals to enact a legal ban on ransomware payments to stop public sector bodies such as councils, hospitals and schools from giving in to cyber criminal demands, and obliging private sector organisations of a certain size to report ransom...",
       "indicator_types": [
@@ -296,12 +417,12 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/news/366655715/UK-public-sector-ransomware-payment-ban-resurfaces']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-07T02:15:42.394621+00:00",
+      "valid_from": "2026-12-07T11:54:40.569853+00:00",
       "confidence": 90,
       "labels": [
         "Next",
         "Supply chain",
-        "Royal mail"
+        "Logistics"
       ],
       "external_references": [
         {
@@ -313,9 +434,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--366c0d1b-db35-4b48-a417-8398b936e701",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
+      "id": "attack-pattern--30b52451-9d64-4dce-a4b0-44f1ca466073",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -327,9 +448,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--0b146fbf-e383-4743-a700-4b06a1453b68",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
+      "id": "indicator--55049c2e-8520-4815-abb7-8ecc56110574",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
       "name": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
       "description": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them faster and easier to scale. Even...",
       "indicator_types": [
@@ -337,7 +458,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-07T02:15:42.394621+00:00",
+      "valid_from": "2026-12-07T11:54:40.569853+00:00",
       "confidence": 75,
       "labels": [
         "Account takeover"
@@ -352,9 +473,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--eaf6f677-d3ad-4182-a8eb-d37ad07510bb",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
+      "id": "attack-pattern--f6dda70b-becb-4d02-931f-f8a8634c1003",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -366,49 +487,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--995df2a1-43a2-4d11-933c-dd9d8a42ad42",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
-      "name": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-      "description": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesda...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-07T02:15:42.394621+00:00",
-      "confidence": 90,
-      "labels": [
-        "Global 0-Day",
-        "Enterprise"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--49d3d6fd-741c-411b-8834-c9cbaaa88488",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--34de06f1-6777-45c9-9973-cee5df3ed39a",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
+      "id": "indicator--067b7a46-a1be-44e4-a036-d8a7d0fcc77e",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
       "name": "CISA KEV Alert: CVE-2026-87887 in Acronis Acronis Backup Under Active Exploitation",
       "description": "Acronis Acronis Backup is affected by CVE-2026-87887. Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure. Required Remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-...",
       "indicator_types": [
@@ -416,7 +497,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-87887']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-07T02:15:42.394621+00:00",
+      "valid_from": "2026-12-07T11:54:40.569853+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -433,92 +514,14 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--320a75ff-baad-463c-9741-9eb3c1b8c23d",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
+      "id": "attack-pattern--43384434-1295-4683-b8ee-f4e70a936f20",
+      "created": "2026-12-07T11:54:40.569853+00:00",
+      "modified": "2026-12-07T11:54:40.569853+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
           "source_name": "mitre-attack",
           "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--b0c46230-439c-4e4c-91cf-8a70ae106602",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
-      "name": "How much autonomy should you give an AI agent?",
-      "description": "An AI agent that needs approval for every small step may save very little time. Give it broad freedom, though, and an organisation may discover too late that it cannot explain or contain what the agent has done. That tension is real. It also gives us a better starting question than \u201cAre we comfortable with agentic AI?\u201d We can ask: which decisions a...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://www.computerweekly.com/opinion/How-much-autonomy-should-you-give-an-AI-agent']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-07T02:15:42.394621+00:00",
-      "confidence": 75,
-      "labels": [
-        "Next"
-      ],
-      "external_references": [
-        {
-          "source_name": "Computer Weekly Security (UK)",
-          "url": "https://www.computerweekly.com/opinion/How-much-autonomy-should-you-give-an-AI-agent"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--c5b58f02-9e47-462f-91bd-ea50fa395f13",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--82092ae6-030b-4366-b1c1-e2926b3efae3",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
-      "name": "Data dive: Mapping UK nuclear\u2019s hyperscaler dependence",
-      "description": "The UK\u2019s key nuclear regulator publishes which servers accept its email. So does the state body that decommissions the country\u2019s oldest reactors, the laboratory that tests fuel, the plant that enriches uranium, and the contractors hired to build and dismantle nuclear equipment. Read those records together and the shape of the email, anti-spoofing a...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://www.computerweekly.com/news/366655482/Data-dive-Mapping-UK-nuclears-hyperscale-dependence']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-07T02:15:42.394621+00:00",
-      "confidence": 75,
-      "labels": [
-        "Supply chain"
-      ],
-      "external_references": [
-        {
-          "source_name": "Computer Weekly Security (UK)",
-          "url": "https://www.computerweekly.com/news/366655482/Data-dive-Mapping-UK-nuclears-hyperscale-dependence"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--7198e93a-abcb-4591-a59c-7e14b669b219",
-      "created": "2026-12-07T02:15:42.394621+00:00",
-      "modified": "2026-12-07T02:15:42.394621+00:00",
-      "name": "Brute Force / Credential Stuffing",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1110"
         }
       ]
     }
