@@ -1,13 +1,131 @@
 {
   "type": "bundle",
-  "id": "bundle--56c0951e-e18d-4974-9a43-a2cfcb1ce112",
+  "id": "bundle--d573dd5b-2a9b-4931-8c68-e72eef157e7b",
   "objects": [
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--ce64a2f4-ebc2-417b-9398-71dbaa9a0090",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "indicator--59ee3ffc-03d7-4d1a-93ad-bfe00c75e731",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
+      "name": "Microsoft\u2019s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+      "description": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft\u2019s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek .",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
+      "confidence": 90,
+      "labels": [
+        "Global 0-Day",
+        "Enterprise"
+      ],
+      "external_references": [
+        {
+          "source_name": "SecurityWeek",
+          "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--e8d75a58-d6ce-4139-9631-eed6114758a3",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9b37ecce-8c48-476a-9264-5bff70e8321b",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
+      "name": "No holiday cheer for cyber teams on December Patch Tuesday",
+      "description": "Microsoft\u2019s December Patch Tuesday update has landed on schedule and broken records once again, with over 1,000 common vulnerabilities and exposures (CVEs) in scope, many more if third-party flaws and early fixes are included. The past 12 months have seen the definition of what comprises \u2018large\u2019 Patch Tuesday update radically altered. Microsoft kic...",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://www.computerweekly.com/news/366655691/No-holiday-cheer-for-cyber-teams-on-December-Patch-Tuesday']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
+      "confidence": 90,
+      "labels": [
+        "Next"
+      ],
+      "external_references": [
+        {
+          "source_name": "Computer Weekly Security (UK)",
+          "url": "https://www.computerweekly.com/news/366655691/No-holiday-cheer-for-cyber-teams-on-December-Patch-Tuesday"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--acb322a4-06c2-44eb-b53a-e55b36888604",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b5f93807-ffb7-4b2f-a731-c5c2f7a5d11a",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
+      "name": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "description": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data a...",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
+      "confidence": 75,
+      "labels": [
+        "Next"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--f691f90a-160a-4df0-b58b-dc5e3d0b2708",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c156f824-01c9-4649-9e8e-28aa74091ba3",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
       "description": "CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals. The post Cybersecurity M&A Roundup: 31 Deals Announced in November 2026 appeared first on SecurityWeek .",
       "indicator_types": [
@@ -15,7 +133,7 @@
       ],
       "pattern": "[url:value = 'https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-08T12:07:37.420820+00:00",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -31,9 +149,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--a7584e72-f5d3-41f5-8fe8-5aaa1d50391b",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "attack-pattern--65e5c7af-d316-4a33-b18c-6018bb23cf72",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -45,9 +163,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--b62939e7-1cba-405f-8e4c-b3b736bb7f5d",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "indicator--5b9d6c17-86bf-41e0-ab52-ff77ddcf2c8f",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "TeamViewer fixes maximum-severity vulnerability chain allowing remote code execution",
       "description": "TeamViewer fixes a critical flaw that could allow remote code execution and urges users to update all clients immediately. TeamViewer released security updates for a critical vulnerability chain in its clients. The company\u2019s bulletin, TV-2026-1017, tracks it as CVE-2026-125690 (CVSS score of 10.0). The updates cover all supported platforms. \u201cA crit...",
       "indicator_types": [
@@ -55,7 +173,7 @@
       ],
       "pattern": "[url:value = 'https://securityaffairs.com/204955/security/teamviewer-fixes-maximum-severity-vulnerability-chain-allowing-remote-code-execution.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-08T12:07:37.420820+00:00",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -71,9 +189,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--ae081677-432a-4918-9a9a-e955d26bc2d6",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "attack-pattern--f3104c45-1cc6-4950-a464-d91dc1f5b55a",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -85,9 +203,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--acbbb7b9-1374-401b-b4c4-d0e3b34a507e",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "indicator--50ae0e1d-cb1a-418c-b468-d95ae151297f",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Supermarket chain takes itself offline after seeing criminal activity \u2018across additional systems\u2019",
       "description": "Woolworths\u2019 Australian stores still open following loyalty scheme data breach, but now all e-commerce is down",
       "indicator_types": [
@@ -95,7 +213,7 @@
       ],
       "pattern": "[url:value = 'https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-08T12:07:37.420820+00:00",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
       "confidence": 90,
       "labels": [
         "E-commerce",
@@ -111,9 +229,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--3a0b1e7a-0226-49fb-97cc-ba5de6d33937",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "attack-pattern--a123a00c-6fdf-49ba-9367-37206b260d7d",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -125,9 +243,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--ec886e0e-f4cb-4ff5-a1ca-6b396fbaad95",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "indicator--5f306288-11bd-4731-81c9-40fe1544223f",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
       "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting...",
       "indicator_types": [
@@ -135,7 +253,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-08T12:07:37.420820+00:00",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -151,9 +269,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--b4241064-6aac-4f12-a24f-4c939a050518",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "attack-pattern--1dac06b7-2aab-4c60-9c21-1fd13495010c",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -165,9 +283,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--fe7289b8-713a-4ad4-849a-2e25401ddaf2",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "indicator--66d8c9fa-8c18-43f7-bbc2-7d1b19d93180",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Now we\u2019re starting to see AI bots fake sign-in credentials after learning from past attacks",
       "description": "AI agent helps intruder raid a logistics firm and two insurers in 5 days",
       "indicator_types": [
@@ -175,7 +293,7 @@
       ],
       "pattern": "[url:value = 'https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-08T12:07:37.420820+00:00",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
       "confidence": 75,
       "labels": [
         "Logistics"
@@ -190,9 +308,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--41f1aa7e-1e03-4048-aca9-48e15f62ec91",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "attack-pattern--080a6e3e-efc0-4d8f-a103-8d1868201af0",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -204,9 +322,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--6afdfba9-bd33-4fb7-bcf6-c04ff7cce8ef",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "indicator--2818eca1-df0e-49aa-bb85-278e2eee5ae6",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "U.S. CISA adds Microsoft Exchange Server flaw to its Known Exploited Vulnerabilities catalog",
       "description": "U.S. CISA adds Microsoft Exchange Server vulnerability CVE-2026-145693 to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added a Microsoft Exchange Server flaw, tracked as CVE-2026-145693 (CVSS score of 9.3), to its Known Exploited Vulnerabilities (KEV) catalog. Microsoft confirmed on S...",
       "indicator_types": [
@@ -214,7 +332,7 @@
       ],
       "pattern": "[url:value = 'https://securityaffairs.com/204892/hacking/u-s-cisa-adds-microsoft-exchange-server-flaw-to-its-known-exploited-vulnerabilities-catalog.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-08T12:07:37.420820+00:00",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -230,9 +348,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--ed539d60-f051-4e53-ab71-0b0ff09a3137",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "attack-pattern--6f9fbc4a-745e-4b7d-bd77-9ade0c85f317",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -244,9 +362,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--50564db5-49b9-4d2d-b886-9c281ec30aae",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "indicator--2a596a20-c52e-40de-b56c-24215926cbfc",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "\u26a1 Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
       "description": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need f...",
       "indicator_types": [
@@ -254,7 +372,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-08T12:07:37.420820+00:00",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -270,9 +388,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--43d40a73-75ed-47f0-9776-107f0660078e",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "attack-pattern--5f36271c-7063-4d1b-bb95-1b60bb44f185",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -284,9 +402,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--ded2d47c-7b4c-4a9c-9380-fca3c3937bac",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "indicator--25132739-970e-4703-89ba-d31e5d4189a0",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
       "description": "An unpatched vulnerability in on-premises versions of Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions.",
       "indicator_types": [
@@ -294,7 +412,7 @@
       ],
       "pattern": "[url:value = 'https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-08T12:07:37.420820+00:00",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -310,9 +428,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--1aad2379-783a-458c-ab75-3dc7ff8e2341",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "attack-pattern--552f312a-cf3d-4991-994a-cbe9e4efc83f",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -324,9 +442,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--1b1dc777-fdbb-4b80-a647-a54a3026f9bb",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "indicator--f1bb3178-6647-4efd-9236-c25013777be9",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
       "description": "Researchers urge Terraform and Vault users to put upgrades on ice amid software supply chain fears",
       "indicator_types": [
@@ -334,7 +452,7 @@
       ],
       "pattern": "[url:value = 'https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-08T12:07:37.420820+00:00",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
       "confidence": 75,
       "labels": [
         "Supply chain"
@@ -349,9 +467,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--f3870893-0ed3-4b2c-9676-9b761bb199f5",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "attack-pattern--5afe13d8-0294-48f9-95a5-dc8ebd136fb0",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -363,9 +481,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--d446395b-de50-483e-8c55-65ddee7489cb",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "indicator--6da1bdd1-e320-40cb-a462-4d57249f9ed7",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
       "description": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to exec...",
       "indicator_types": [
@@ -373,7 +491,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-08T12:07:37.420820+00:00",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -389,9 +507,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--e1874e10-c6ab-4367-9b8c-7ad16422722c",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "attack-pattern--57cdd9e3-def9-46ad-b5bd-6d649fb5bfb1",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -403,9 +521,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--4c0c7247-e3b2-46e9-b218-b0958b11b4bb",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "indicator--d358fdc7-9f19-43fd-9840-0da129c39599",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Microsoft warns of actively exploited Exchange Server zero-day vulnerability",
       "description": "Microsoft warns of an exploited Exchange Server zero-day (CVE-2026-145693) and urges admins to re-enable its emergency mitigation. Microsoft confirmed on Sunday that threat actors are exploiting a new zero-day in Outlook Web Access, the webmail interface of on-premises Exchange Server. The Microsoft advisory provides few details about the attacks....",
       "indicator_types": [
@@ -413,7 +531,7 @@
       ],
       "pattern": "[url:value = 'https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-08T12:07:37.420820+00:00",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -429,9 +547,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--d48b94fc-14ec-4bf0-8faa-cee2663dcbe2",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "attack-pattern--cfacd1ea-5c4e-473e-9a85-83aef0d0c2e6",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -443,9 +561,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--375420ec-2ce8-4c4c-8400-5d16394695d1",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "indicator--b0d127d5-3864-4b86-8dec-d6b340b21edc",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
       "description": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as C...",
       "indicator_types": [
@@ -453,7 +571,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-08T12:07:37.420820+00:00",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -469,9 +587,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--e53d3649-a636-4443-a211-77de849c6485",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "attack-pattern--104b0785-a218-4361-abd9-6d8cf75409c2",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -483,9 +601,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--3602bd42-99b0-4dc1-97ca-5b6c2fa5efe6",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "indicator--ffb324a7-597f-4924-b0a8-a4b251cedc6e",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Why DSAR readiness is really a test of your data governance",
       "description": "With data protection complaints to the Information Commissioner's Office (ICO) continuing to increase and the right of access remaining one of the most frequently exercised GDPR rights, organisations face growing pressure to understand and meet their obligations. Retrieving a particular transaction or service record may be straightforward when an o...",
       "indicator_types": [
@@ -493,12 +611,12 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/opinion/Why-DSAR-readiness-is-really-a-test-of-your-data-governance']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-08T12:07:37.420820+00:00",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
       "confidence": 90,
       "labels": [
+        "Ico",
         "Uk gdpr",
-        "Information commissioner",
-        "Ico"
+        "Information commissioner"
       ],
       "external_references": [
         {
@@ -510,9 +628,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--70b6dc53-4601-46ea-8088-72a2d2d3cbef",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "attack-pattern--c7708a91-5c1c-42ee-baeb-c206a5538c65",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -524,9 +642,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--b4f05d96-a894-4436-bb83-96ef6ce09ef5",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "indicator--95939e29-6bb2-4c42-8874-4cd09594e416",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Transnet declares force majeure after cyber incident disrupts South African ports",
       "description": "Transnet declares force majeure after malware disrupts five South African container terminals, forcing NAVIS system isolation. Transnet Port Terminals (TPT) has declared force majeure after a cyber incident hit one of its core systems, and the effects reach all five of its container terminals in South Africa. Reuters says the state-owned logistics...",
       "indicator_types": [
@@ -534,7 +652,7 @@
       ],
       "pattern": "[url:value = 'https://securityaffairs.com/204834/cyber-crime/transnet-declares-force-majeure-after-cyber-incident-disrupts-south-african-ports.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-08T12:07:37.420820+00:00",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
       "confidence": 75,
       "labels": [
         "Logistics"
@@ -549,9 +667,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--a0c377ee-54f6-4240-a084-7a524087c66b",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "attack-pattern--32ca8199-ebf2-464b-84aa-fcd863365418",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -563,9 +681,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--c412159e-0e7b-4091-b543-ac6168dd9afc",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "indicator--ab10d869-bce1-4031-b541-787c9004de53",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "CISA KEV Alert: CVE-2026-145693 in Microsoft Exchange Server Under Active Exploitation",
       "description": "Microsoft Exchange Server is affected by CVE-2026-145693. Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's sessi...",
       "indicator_types": [
@@ -573,7 +691,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145693']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-08T12:07:37.420820+00:00",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -590,9 +708,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--ef19c86c-8e2f-4a4a-b5b2-7acdfa915178",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "attack-pattern--3d913b1e-995c-41f3-aa86-174252462809",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -604,9 +722,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--3c6322fb-c5ec-4a03-9e4e-2c2673f852a8",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "indicator--565ebe51-9c1d-418d-bfa9-ac50ddf5ba69",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "The State of Cybersecurity in the Age of AI",
       "description": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in...",
       "indicator_types": [
@@ -614,7 +732,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-08T12:07:37.420820+00:00",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
       "confidence": 75,
       "labels": [
         "Next"
@@ -629,9 +747,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--be45be41-21d6-4db5-9b69-158ad6bb87c8",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "attack-pattern--d618c8a3-ddf6-4f32-a377-8c6b5073d444",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -643,9 +761,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--544394ae-4e4e-4de9-a695-c66cb628bf04",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "indicator--1fd930f9-a5fb-416b-a890-93baa6ee410c",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Woolworths suspends loyalty program as 14 million members\u2019 PII compromised",
       "description": "Due to a cyberattack that giant Australian retailer warns may put precious loyalty points at risk",
       "indicator_types": [
@@ -653,7 +771,7 @@
       ],
       "pattern": "[url:value = 'https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-08T12:07:37.420820+00:00",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
       "confidence": 75,
       "labels": [
         "Retailer",
@@ -669,9 +787,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--9fae796f-1856-4528-9a62-202025baf398",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "attack-pattern--b60c08fb-a50d-44a9-b72d-602c08f22918",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -683,9 +801,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--5ee5ac68-a3d6-44f6-98fa-bcce56982cab",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "indicator--3aca7589-a317-4c39-b5a4-e97ca9ff3f01",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "CISA KEV Alert: CVE-2026-139934 in Microsoft Azure API Management (APIM) Under Active Exploitation",
       "description": "Microsoft Azure API Management (APIM) is affected by CVE-2026-139934. Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management o...",
       "indicator_types": [
@@ -693,7 +811,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139934']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-08T12:07:37.420820+00:00",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -710,9 +828,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--11e9c368-8ba9-4ce0-8108-409888b55ebc",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "attack-pattern--11e6e7a9-8684-4a27-bac2-00d686747917",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -724,9 +842,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--2be302a7-b2ab-4016-973a-5ac106c31bae",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "indicator--c64c45bc-df66-450b-9fed-8b4c2f9d5fd5",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "CISA KEV Alert: CVE-2026-80325 in Ping Identity PingIDM Under Active Exploitation",
       "description": "Ping Identity PingIDM is affected by CVE-2026-80325. Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. Requir...",
       "indicator_types": [
@@ -734,7 +852,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-08T12:07:37.420820+00:00",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -751,9 +869,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--ab595b7d-5fb4-4c09-9f3b-31f19b5bb3c6",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "attack-pattern--b5d2ec74-5608-47e7-b745-3e3c23f8cc1c",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -765,9 +883,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--b16c5164-f49d-4cc4-a6a6-517e62676b8b",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "indicator--3c43bd39-b6b5-440b-8247-48a45c3d6305",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "CISA KEV Alert: CVE-2026-80326 in Ping Identity PingIDM Under Active Exploitation",
       "description": "Ping Identity PingIDM is affected by CVE-2026-80326. Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application. R...",
       "indicator_types": [
@@ -775,7 +893,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80326']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-08T12:07:37.420820+00:00",
+      "valid_from": "2026-12-08T23:32:12.310078+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -792,55 +910,14 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--e8180930-e568-486f-b4ff-495a612bb4eb",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
+      "id": "attack-pattern--7f5650ae-aaa1-4e15-b630-1193f70e5ba8",
+      "created": "2026-12-08T23:32:12.310078+00:00",
+      "modified": "2026-12-08T23:32:12.310078+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
           "source_name": "mitre-attack",
           "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--667bf662-7774-45bb-964b-14170980daab",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
-      "name": "UK public sector ransomware payment ban resurfaces",
-      "description": "Ahead of the launch of its National Cyber Action Plan (NCAP) later this month, the UK government has revived proposals to enact a legal ban on ransomware payments to stop public sector bodies such as councils, hospitals and schools from giving in to cyber criminal demands, and obliging private sector organisations of a certain size to report ransom...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://www.computerweekly.com/news/366655715/UK-public-sector-ransomware-payment-ban-resurfaces']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-08T12:07:37.420820+00:00",
-      "confidence": 90,
-      "labels": [
-        "Royal mail",
-        "Supply chain",
-        "Logistics"
-      ],
-      "external_references": [
-        {
-          "source_name": "Computer Weekly Security (UK)",
-          "url": "https://www.computerweekly.com/news/366655715/UK-public-sector-ransomware-payment-ban-resurfaces"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--d372467f-635e-4d9a-a104-1bd2ae5a8904",
-      "created": "2026-12-08T12:07:37.420820+00:00",
-      "modified": "2026-12-08T12:07:37.420820+00:00",
-      "name": "Brute Force / Credential Stuffing",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1110"
         }
       ]
     }
