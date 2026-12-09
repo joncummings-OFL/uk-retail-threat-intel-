@@ -1,5 +1,5 @@
-*TL;DR:* Enterprise threat posture is heightened by confirmed in-the-wild zero-day exploitation targeting core infrastructure. Threat actors are leveraging an authentication bypass in VMware vCenter to breach enterprise perimeters.
+*TL;DR:* A critical wave of perimeter threats today: severe unauthenticated RCE vulnerabilities across IIS/ASP.NET and edge appliances coincide with an actively exploited zero-day in Microsoft Exchange OWA.
 
-*Key Alert:* China-linked actor Armory Castle is actively exploiting a critical VMware vCenter zero-day (CVE-2026-123890, CVSS 9.8) to gain administrative access and exfiltrate data.
+*Key Alert:* The active Exchange OWA zero-day and single-request IIS/ASP.NET RCE (CVE-2026-142748) pose an immediate initial access risk to UK retail web portals and communications infrastructure.
 
-*Priority Action:* Immediately isolate any internet-exposed vCenter instances, apply emergency vendor patches for CVE-2026-123890, and inspect Directory Service telemetry for anomalous administrator sessions.
+*Priority Action:* Restrict internet-facing access to Exchange OWA immediately and deploy emergency patches across all external IIS, Ivanti, and perimeter network devices.

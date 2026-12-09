@@ -1,13 +1,127 @@
 [
   {
-    "id": "scraped-18",
+    "id": "scraped-8",
+    "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+    "date": "09 Dec 2026",
+    "_timestamp": 1796799861.0,
+    "is_new": true,
+    "is_flash": false,
+    "is_peak_trading": false,
+    "severity": "CRITICAL",
+    "subsector": "enterprise",
+    "actor": null,
+    "cves": [],
+    "tags": [
+      "Global 0-Day",
+      "Enterprise"
+    ],
+    "mitre": "T1190 (Exploit Public-Facing Application)",
+    "mitre_id": "T1190",
+    "mitre_tactic": "Initial Access",
+    "mitre_name": "Exploit Public-Facing Application",
+    "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without loggin...",
+    "indicators": [
+      "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
+    ],
+    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
+  },
+  {
+    "id": "scraped-9",
+    "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+    "date": "09 Dec 2026",
+    "_timestamp": 1796798574.0,
+    "is_new": true,
+    "is_flash": false,
+    "is_peak_trading": false,
+    "severity": "CRITICAL",
+    "subsector": "enterprise",
+    "actor": null,
+    "cves": [
+      "CVE-2026-142748"
+    ],
+    "tags": [
+      "Global 0-Day",
+      "Enterprise"
+    ],
+    "mitre": "T1190 (Exploit Public-Facing Application)",
+    "mitre_id": "T1190",
+    "mitre_tactic": "Initial Access",
+    "mitre_name": "Exploit Public-Facing Application",
+    "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates, and no...",
+    "indicators": [
+      "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+    ],
+    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
+  },
+  {
+    "id": "scraped-10",
+    "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+    "date": "09 Dec 2026",
+    "_timestamp": 1796797329.0,
+    "is_new": true,
+    "is_flash": false,
+    "is_peak_trading": false,
+    "severity": "CRITICAL",
+    "subsector": "enterprise",
+    "actor": null,
+    "cves": [],
+    "tags": [
+      "Global 0-Day",
+      "Enterprise"
+    ],
+    "mitre": "T1190 (Exploit Public-Facing Application)",
+    "mitre_id": "T1190",
+    "mitre_tactic": "Initial Access",
+    "mitre_name": "Exploit Public-Facing Application",
+    "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read a...",
+    "indicators": [
+      "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
+    ],
+    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
+  },
+  {
+    "id": "scraped-7",
+    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+    "source": "Krebs on Security",
+    "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+    "date": "09 Dec 2026",
+    "_timestamp": 1796776934.0,
+    "is_new": true,
+    "is_flash": true,
+    "is_peak_trading": false,
+    "severity": "CRITICAL",
+    "subsector": "enterprise",
+    "actor": null,
+    "cves": [],
+    "tags": [
+      "Global 0-Day",
+      "Enterprise"
+    ],
+    "mitre": "T1190 (Exploit Public-Facing Application)",
+    "mitre_id": "T1190",
+    "mitre_tactic": "Initial Access",
+    "mitre_name": "Exploit Public-Facing Application",
+    "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+    "indicators": [
+      "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+    ],
+    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
+  },
+  {
+    "id": "scraped-17",
     "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
     "date": "08 Dec 2026",
     "_timestamp": 1796756330.0,
-    "is_new": true,
-    "is_flash": true,
+    "is_new": false,
+    "is_flash": false,
     "is_peak_trading": false,
     "severity": "CRITICAL",
     "subsector": "enterprise",
@@ -28,22 +142,22 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
-    "id": "scraped-9",
+    "id": "scraped-5",
     "title": "No holiday cheer for cyber teams on December Patch Tuesday",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/news/366655691/No-holiday-cheer-for-cyber-teams-on-December-Patch-Tuesday",
     "date": "08 Dec 2026",
     "_timestamp": 1796745780.0,
-    "is_new": true,
-    "is_flash": true,
+    "is_new": false,
+    "is_flash": false,
     "is_peak_trading": false,
     "severity": "CRITICAL",
     "subsector": "loyalty",
     "actor": null,
     "cves": [
-      "CVE-2026-139934",
       "CVE-2026-145693",
-      "CVE-2026-42897"
+      "CVE-2026-42897",
+      "CVE-2026-139934"
     ],
     "tags": [
       "Next"
@@ -65,34 +179,7 @@
     }
   },
   {
-    "id": "scraped-11",
-    "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-    "date": "08 Dec 2026",
-    "_timestamp": 1796726953.0,
-    "is_new": true,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "HIGH",
-    "subsector": "ecom",
-    "actor": null,
-    "cves": [],
-    "tags": [
-      "Next"
-    ],
-    "mitre": "T1190 (Exploit Public-Facing Application)",
-    "mitre_id": "T1190",
-    "mitre_tactic": "Initial Access",
-    "mitre_name": "Exploit Public-Facing Application",
-    "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data a...",
-    "indicators": [
-      "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html"
-    ],
-    "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
-  },
-  {
-    "id": "scraped-19",
+    "id": "scraped-18",
     "title": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/",
@@ -120,7 +207,34 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
-    "id": "scraped-20",
+    "id": "scraped-11",
+    "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+    "date": "08 Dec 2026",
+    "_timestamp": 1796726953.0,
+    "is_new": false,
+    "is_flash": false,
+    "is_peak_trading": false,
+    "severity": "HIGH",
+    "subsector": "ecom",
+    "actor": null,
+    "cves": [],
+    "tags": [
+      "Next"
+    ],
+    "mitre": "T1190 (Exploit Public-Facing Application)",
+    "mitre_id": "T1190",
+    "mitre_tactic": "Initial Access",
+    "mitre_name": "Exploit Public-Facing Application",
+    "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data a...",
+    "indicators": [
+      "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html"
+    ],
+    "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
+  },
+  {
+    "id": "scraped-19",
     "title": "TeamViewer fixes maximum-severity vulnerability chain allowing remote code execution",
     "source": "Security Affairs",
     "url": "https://securityaffairs.com/204955/security/teamviewer-fixes-maximum-severity-vulnerability-chain-allowing-remote-code-execution.html",
@@ -156,7 +270,7 @@
     }
   },
   {
-    "id": "scraped-5",
+    "id": "scraped-2",
     "title": "Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’",
     "source": "The Register Security (UK)",
     "url": "https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202",
@@ -170,8 +284,8 @@
     "actor": null,
     "cves": [],
     "tags": [
-      "E-commerce",
-      "Loyalty"
+      "Loyalty",
+      "E-commerce"
     ],
     "mitre": "T1190 (Exploit Public-Facing Application)",
     "mitre_id": "T1190",
@@ -220,7 +334,7 @@
     }
   },
   {
-    "id": "scraped-6",
+    "id": "scraped-3",
     "title": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
     "source": "The Register Security (UK)",
     "url": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
@@ -247,7 +361,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-21",
+    "id": "scraped-20",
     "title": "U.S. CISA adds Microsoft Exchange Server flaw to its Known Exploited Vulnerabilities catalog",
     "source": "Security Affairs",
     "url": "https://securityaffairs.com/204892/hacking/u-s-cisa-adds-microsoft-exchange-server-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
@@ -311,7 +425,7 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
-    "id": "scraped-17",
+    "id": "scraped-16",
     "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
     "source": "Dark Reading",
     "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
@@ -339,7 +453,7 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
-    "id": "scraped-7",
+    "id": "scraped-4",
     "title": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
     "source": "The Register Security (UK)",
     "url": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969",
@@ -402,7 +516,7 @@
     }
   },
   {
-    "id": "scraped-22",
+    "id": "scraped-21",
     "title": "Microsoft warns of actively exploited Exchange Server zero-day vulnerability",
     "source": "Security Affairs",
     "url": "https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html",
@@ -474,7 +588,7 @@
     }
   },
   {
-    "id": "scraped-10",
+    "id": "scraped-6",
     "title": "Why DSAR readiness is really a test of your data governance",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/opinion/Why-DSAR-readiness-is-really-a-test-of-your-data-governance",
@@ -488,9 +602,9 @@
     "actor": null,
     "cves": [],
     "tags": [
-      "Ico",
+      "Information commissioner",
       "Uk gdpr",
-      "Information commissioner"
+      "Ico"
     ],
     "mitre": "T1110 (Brute Force / Credential Stuffing)",
     "mitre_id": "T1110",
@@ -503,7 +617,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-23",
+    "id": "scraped-22",
     "title": "Transnet declares force majeure after cyber incident disrupts South African ports",
     "source": "Security Affairs",
     "url": "https://securityaffairs.com/204834/cyber-crime/transnet-declares-force-majeure-after-cyber-incident-disrupts-south-african-ports.html",
@@ -564,172 +678,6 @@
       "score": "3.1%",
       "raw_score": 0.03058,
       "percentile": "88.1%"
-    }
-  },
-  {
-    "id": "scraped-16",
-    "title": "The State of Cybersecurity in the Age of AI",
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
-    "date": "05 Dec 2026",
-    "_timestamp": 1796469408.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "HIGH",
-    "subsector": "ecom",
-    "actor": null,
-    "cves": [],
-    "tags": [
-      "Next"
-    ],
-    "mitre": "T1190 (Exploit Public-Facing Application)",
-    "mitre_id": "T1190",
-    "mitre_tactic": "Initial Access",
-    "mitre_name": "Exploit Public-Facing Application",
-    "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in...",
-    "indicators": [
-      "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
-    ],
-    "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
-  },
-  {
-    "id": "scraped-8",
-    "title": "Woolworths suspends loyalty program as 14 million members’ PII compromised",
-    "source": "The Register Security (UK)",
-    "url": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540",
-    "date": "04 Dec 2026",
-    "_timestamp": 1796367780.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "HIGH",
-    "subsector": "ecom",
-    "actor": null,
-    "cves": [],
-    "tags": [
-      "Retailer",
-      "Loyalty"
-    ],
-    "mitre": "T1190 (Exploit Public-Facing Application)",
-    "mitre_id": "T1190",
-    "mitre_tactic": "Initial Access",
-    "mitre_name": "Exploit Public-Facing Application",
-    "summary": "Due to a cyberattack that giant Australian retailer warns may put precious loyalty points at risk",
-    "indicators": [
-      "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540"
-    ],
-    "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
-  },
-  {
-    "id": "cisa-kev-cve_2026_139934",
-    "title": "CISA KEV Alert: CVE-2026-139934 in Microsoft Azure API Management (APIM) Under Active Exploitation",
-    "source": "CISA KEV Catalog",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139934",
-    "date": "04 Dec 2026",
-    "_timestamp": 1796342400.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "CRITICAL",
-    "subsector": "enterprise",
-    "actor": null,
-    "cves": [
-      "CVE-2026-139934"
-    ],
-    "tags": [
-      "CISA KEV",
-      "Active Exploit",
-      "CVE-2026-139934"
-    ],
-    "mitre": "T1190 (Exploit Public-Facing Application)",
-    "mitre_id": "T1190",
-    "mitre_tactic": "Initial Access",
-    "mitre_name": "Exploit Public-Facing Application",
-    "summary": "Microsoft Azure API Management (APIM) is affected by CVE-2026-139934. Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to send specially crafted requests to affected APIM Classic instances and perform unauthorized administrative operations, including secrets-management o...",
-    "indicators": [
-      "CVE-2026-139934"
-    ],
-    "advisory": "Mandatory remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Check retail perimeter and server inventory for Azure API Management (APIM).",
-    "epss": {
-      "cve": "CVE-2026-139934",
-      "score": "4.0%",
-      "raw_score": 0.04036,
-      "percentile": "90.9%"
-    }
-  },
-  {
-    "id": "cisa-kev-cve_2026_80325",
-    "title": "CISA KEV Alert: CVE-2026-80325 in Ping Identity PingIDM Under Active Exploitation",
-    "source": "CISA KEV Catalog",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80325",
-    "date": "04 Dec 2026",
-    "_timestamp": 1796342400.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "CRITICAL",
-    "subsector": "enterprise",
-    "actor": null,
-    "cves": [
-      "CVE-2026-80325"
-    ],
-    "tags": [
-      "CISA KEV",
-      "Active Exploit",
-      "CVE-2026-80325"
-    ],
-    "mitre": "T1190 (Exploit Public-Facing Application)",
-    "mitre_id": "T1190",
-    "mitre_tactic": "Initial Access",
-    "mitre_name": "Exploit Public-Facing Application",
-    "summary": "Ping Identity PingIDM is affected by CVE-2026-80325. Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application. Requir...",
-    "indicators": [
-      "CVE-2026-80325"
-    ],
-    "advisory": "Mandatory remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Check retail perimeter and server inventory for PingIDM.",
-    "epss": {
-      "cve": "CVE-2026-80325",
-      "score": "32.4%",
-      "raw_score": 0.32436,
-      "percentile": "98.4%"
-    }
-  },
-  {
-    "id": "cisa-kev-cve_2026_80326",
-    "title": "CISA KEV Alert: CVE-2026-80326 in Ping Identity PingIDM Under Active Exploitation",
-    "source": "CISA KEV Catalog",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-80326",
-    "date": "04 Dec 2026",
-    "_timestamp": 1796342400.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "CRITICAL",
-    "subsector": "enterprise",
-    "actor": null,
-    "cves": [
-      "CVE-2026-80326"
-    ],
-    "tags": [
-      "CISA KEV",
-      "Active Exploit",
-      "CVE-2026-80326"
-    ],
-    "mitre": "T1190 (Exploit Public-Facing Application)",
-    "mitre_id": "T1190",
-    "mitre_tactic": "Initial Access",
-    "mitre_name": "Exploit Public-Facing Application",
-    "summary": "Ping Identity PingIDM is affected by CVE-2026-80326. Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application. R...",
-    "indicators": [
-      "CVE-2026-80326"
-    ],
-    "advisory": "Mandatory remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Check retail perimeter and server inventory for PingIDM.",
-    "epss": {
-      "cve": "CVE-2026-80326",
-      "score": "2.5%",
-      "raw_score": 0.02527,
-      "percentile": "85.5%"
     }
   }
 ]
