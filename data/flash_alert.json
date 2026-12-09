@@ -1,17 +1,19 @@
 {
-  "id": "scraped-7",
-  "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-  "source": "Krebs on Security",
-  "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+  "id": "scraped-11",
+  "title": "Threat actors seize on Microsoft NemesIIS flaw",
+  "source": "Computer Weekly Security (UK)",
+  "url": "https://www.computerweekly.com/news/366655794/Threat-actors-seize-on-Microsoft-NemesIIS-flaw",
   "date": "09 Dec 2026",
-  "_timestamp": 1796776934.0,
+  "_timestamp": 1796829960.0,
   "is_new": true,
   "is_flash": true,
   "is_peak_trading": false,
   "severity": "CRITICAL",
   "subsector": "enterprise",
   "actor": null,
-  "cves": [],
+  "cves": [
+    "CVE-2026-142748"
+  ],
   "tags": [
     "Global 0-Day",
     "Enterprise"
@@ -20,9 +22,15 @@
   "mitre_id": "T1190",
   "mitre_tactic": "Initial Access",
   "mitre_name": "Exploit Public-Facing Application",
-  "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
+  "summary": "A newly-discovered remote code execution (RCE) flaw affecting internet-facing, Windows-based Internet Information Services (IIS) servers is being rapidly weaponised, with exploitation attempts being observed in the wild. Disclosed on 8 December as part of Microsoft’s monthly Patch Tuesday update, NemesIIS, or to give it its official designation, CV...",
   "indicators": [
-    "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+    "https://www.computerweekly.com/news/366655794/Threat-actors-seize-on-Microsoft-NemesIIS-flaw"
   ],
-  "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
+  "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately.",
+  "epss": {
+    "cve": "CVE-2026-142748",
+    "score": "9.2%",
+    "raw_score": 0.09176,
+    "percentile": "95.5%"
+  }
 }
