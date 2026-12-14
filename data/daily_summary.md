@@ -1,5 +1,3 @@
-*TL;DR:* A critical wave of perimeter threats today: severe unauthenticated RCE vulnerabilities across IIS/ASP.NET and edge appliances coincide with an actively exploited zero-day in Microsoft Exchange OWA.
-
-*Key Alert:* The active Exchange OWA zero-day and single-request IIS/ASP.NET RCE (CVE-2026-142748) pose an immediate initial access risk to UK retail web portals and communications infrastructure.
-
-*Priority Action:* Restrict internet-facing access to Exchange OWA immediately and deploy emergency patches across all external IIS, Ivanti, and perimeter network devices.
+*TL;DR:* No major overnight retail breaches have emerged; maintain a heightened surveillance posture across external perimeters and loyalty platforms amid ongoing peak trading risks.  
+*Key Alert:* Active zero-day exploitation targeting Microsoft IIS ("NemesIIS") and the CISA-catalogued Vite flaw (CVE-2026-140097) directly threatens public-facing retail and e-commerce infrastructure.  
+*Priority Action:* Immediately audit internet-facing IIS/ASP.NET web applications for compromise, rotate machine keys and database credentials, and accelerate critical edge patching.
