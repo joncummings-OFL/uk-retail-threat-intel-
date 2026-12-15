@@ -1,13 +1,369 @@
 {
   "type": "bundle",
-  "id": "bundle--e57d3895-3b8e-4003-a79b-f579c2f61bb6",
+  "id": "bundle--9eeecebe-44c9-489a-b867-f0862875f5ce",
   "objects": [
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--548bd3b5-a61a-4e7d-9bba-d7c137f7c5d4",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "indicator--c590374a-c1e9-48ac-b790-5a5cb8e59301",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
+      "name": "'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source",
+      "description": "Predator spyware has been central to egregious digital privacy violations worldwide",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
+      "confidence": 90,
+      "labels": [
+        "Global 0-Day",
+        "Enterprise"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Register Security (UK)",
+          "url": "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--e104bd7b-0a2f-4ad8-b603-85922c160b3e",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
+      "name": "Brute Force / Credential Stuffing",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1110"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--11507e85-3671-49b5-ae27-8288a9bc3e1f",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
+      "name": "Russia accused of cyber attack on UK energy sector",
+      "description": "Prime minister Andy Burnham has directly accused Russian intelligence services of conducting a major cyber attack against an unidentified target operating in the energy sector in what the UK is claiming as the first known direct strike against it by Russian state hackers. Speaking to reporters en route to the G20 summit \u2013 which is to take place at...",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://www.computerweekly.com/news/366655771/Russia-accused-of-cyber-attack-on-UK-energy-sector']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
+      "confidence": 75,
+      "labels": [
+        "Next"
+      ],
+      "external_references": [
+        {
+          "source_name": "Computer Weekly Security (UK)",
+          "url": "https://www.computerweekly.com/news/366655771/Russia-accused-of-cyber-attack-on-UK-energy-sector"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--181bc83f-9f85-4d1b-a423-82ab7fb95d89",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
+      "name": "Brute Force / Credential Stuffing",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1110"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0e647274-f1ef-40fd-84b2-7f7ce51ebd2e",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
+      "name": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+      "description": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin\u2019s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user\u2019s computer. Some hardware wallets had been tampered with before buyers even opened the box...",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
+      "confidence": 90,
+      "labels": [
+        "Global 0-Day",
+        "Enterprise"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--4d00516e-ec34-4d8d-b02a-3ac1558e5ab6",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4937fcb8-d9e2-4856-a168-26065d769cc7",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
+      "name": "Shai-Hulud Returns, This Time Targeting AI Agents",
+      "description": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
+      "confidence": 75,
+      "labels": [
+        "Supply chain"
+      ],
+      "external_references": [
+        {
+          "source_name": "Dark Reading",
+          "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--0b9c8e55-84c0-413d-99b1-5976b7168111",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
+      "name": "Data from Local System / POS",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1005"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d4d64868-a4ae-4542-ae21-c2bb46dc2d3a",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
+      "name": "Critical Vite Vulnerability Exploited Before CVE Publication",
+      "description": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE Publication appeared first on SecurityWeek .",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
+      "confidence": 90,
+      "labels": [
+        "Global 0-Day",
+        "Enterprise"
+      ],
+      "external_references": [
+        {
+          "source_name": "SecurityWeek",
+          "url": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--6f5dffa2-ad84-4dc8-b209-d7848b14673d",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7f38768c-af93-4fd3-819e-76150db38685",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
+      "name": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "description": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with Intellexa and says it stopped after learning of U.S....",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
+      "confidence": 90,
+      "labels": [
+        "Global 0-Day",
+        "Enterprise"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--413e0347-6382-491b-b57a-3beb1acc46f7",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
+      "name": "Brute Force / Credential Stuffing",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1110"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3113ce15-140a-42b9-abff-c90edc1a762c",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
+      "name": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+      "description": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company cannot confirm whether anyone used it. Genuine and tampered packages carr...",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
+      "confidence": 75,
+      "labels": [
+        "Next"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--8a31c889-0897-4665-ac3e-e850ef74f473",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7e55c55-966f-4342-90f1-69ff69e83f4d",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
+      "name": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+      "description": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and customers with MiCollab and MiVB SVI systems, particularly for systems...",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
+      "confidence": 90,
+      "labels": [
+        "Global 0-Day",
+        "Enterprise"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--af1b2877-c0e0-498c-90f4-1502987d2c6e",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2415f410-e26b-4fda-8dcf-60ac51008ae2",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
+      "name": "Sanjay Poonen, CEO, Cohesity: The next frontier in cyber security is AI-powered resilience",
+      "description": "Artificial intelligence (AI) is changing the cyber security landscape on two fronts: giving attackers more sophisticated tools to identify vulnerabilities, while also creating opportunities for organisations to strengthen their defences and extract greater value from enterprise data. For Sanjay Poonen, CEO and president of Cohesity , this convergen...",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://www.computerweekly.com/news/366655897/Sanjay-Poonen-CEO-Cohesity-The-next-frontier-in-cyber-security-is-AI-powered-resilience']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
+      "confidence": 90,
+      "labels": [
+        "Next"
+      ],
+      "external_references": [
+        {
+          "source_name": "Computer Weekly Security (UK)",
+          "url": "https://www.computerweekly.com/news/366655897/Sanjay-Poonen-CEO-Cohesity-The-next-frontier-in-cyber-security-is-AI-powered-resilience"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--62fd6c4e-3a84-449a-93ca-e05889e62d44",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ced6c10d-5c5a-46e8-a03e-66ced0608db5",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "U.S. CISA adds Vite flaw to its Known Exploited Vulnerabilities catalog",
       "description": "U.S. CISA adds Vite vulnerability CVE-2026-140097 to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added a Vite flaw, tracked as CVE-2026-140097 (CVSS score of 9.1), to its Known Exploited Vulnerabilities (KEV) catalog. CVE-2026-140097 is a critical remote code execution vulnerability...",
       "indicator_types": [
@@ -15,7 +371,7 @@
       ],
       "pattern": "[url:value = 'https://securityaffairs.com/205403/security/u-s-cisa-adds-vite-flaw-to-its-known-exploited-vulnerabilities-catalog.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -31,9 +387,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--9d36f6be-c5d2-405d-972f-9e3bb7bb0dba",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "attack-pattern--5d7139d3-f8e2-4c69-b091-b5b61ece47c2",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -45,9 +401,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--ddc6c4ca-6685-4018-bdb5-68e35c8fa208",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "indicator--f486548a-154a-4666-b69f-cd7c51a3070f",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
       "description": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minute...",
       "indicator_types": [
@@ -55,7 +411,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
       "confidence": 75,
       "labels": [
         "Next"
@@ -70,9 +426,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--00960752-05f9-462c-b219-177b73ffa196",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "attack-pattern--4d2c19e6-c5fc-442d-8d96-c17773fdef5d",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -84,9 +440,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--ffcdfa67-63b2-4af7-8a88-3ac52d562743",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "indicator--17d5fe8b-0c99-4487-99bb-e31c1f6851bf",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
       "description": "'One of the most dangerous vulnerabilities I\u2019ve seen in my career,' ThreatLocker CEO tells The Reg",
       "indicator_types": [
@@ -94,7 +450,7 @@
       ],
       "pattern": "[url:value = 'https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -110,9 +466,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--19a15d5f-a013-444f-b471-e194bebae0aa",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "attack-pattern--05e603a9-7a5d-42b8-97f0-de4da003a130",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -124,9 +480,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--c4d024c5-7945-4966-9e12-a6670fc3921b",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "indicator--ae5782ce-6696-4ced-a7d4-eea74858a676",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "UK DIY chains pull websites offline after apparent cyber attack",
       "description": "Three of the UK\u2019s largest DIY, home improvement and builders\u2019 merchant retail chains , B&Q, Travis Perkins and Wickes, have found themselves embroiled in an apparent cyber attack in the midst of the Christmas rush. The attacks, which appear to have begun several days ago, forced all three organisations to pull their public-facing websites. As of 7p...",
       "indicator_types": [
@@ -134,12 +490,12 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/news/366655838/UK-DIY-chains-pull-websites-offline-after-apparent-cyber-attack']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
       "confidence": 90,
       "labels": [
-        "Marks & spencer",
+        "Primark",
         "Retail",
-        "Primark"
+        "Marks & spencer"
       ],
       "external_references": [
         {
@@ -151,9 +507,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--aaf66229-1caf-42ea-9e40-ba04f5f719f8",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "attack-pattern--fe6c096f-388f-416d-9469-ae34e6665eb0",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "Data Encrypted for Impact",
       "external_references": [
         {
@@ -165,9 +521,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--10f782c6-ca69-4a4c-80b1-c59b36600c01",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "indicator--d450a421-1654-4447-bab6-d027ab5ef3b8",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "Home Office \u2018blocking\u2019 prominent expert from giving evidence on \u2018backdoor\u2019 order, says Apple",
       "description": "The home secretary, Shabana Mahmood, has been accused of attempting to restrict Apple from appointing a prominent computer scientist to give expert evidence during a legal battle with the Home Office after it issued a controversial surveillance order against Apple. The Investigatory Powers Tribunal heard today that the secretary of state withheld p...",
       "indicator_types": [
@@ -175,7 +531,7 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/news/366655912/Home-Office-blocking-prominent-expert-from-giving-evidence-on-backdoor-order-says-Apple']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
       "confidence": 75,
       "labels": [
         "Next"
@@ -190,9 +546,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--8e72603b-0ab8-451f-b9fc-5b311fe698bc",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "attack-pattern--de5f63e6-9ab0-46df-a553-2ca45b1e0da0",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -204,9 +560,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--e967c65f-fbfa-492e-8815-d731019bcd18",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "indicator--c42fafd7-6712-46b3-ab81-4de1bb07764e",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
       "description": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it. The investigation was...",
       "indicator_types": [
@@ -214,11 +570,11 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
       "confidence": 75,
       "labels": [
-        "Checkout",
-        "Retail"
+        "Retail",
+        "Checkout"
       ],
       "external_references": [
         {
@@ -230,9 +586,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--970660a9-8860-41dc-9f77-c60f291c98a1",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "attack-pattern--cc6a8d72-cac9-45cb-808b-b98dbb8abcc1",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -244,49 +600,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--28921ba9-fda1-49a8-bd96-5c1d1bf34d6a",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "SharePoint Zero-Day Exploited Two Months Before Patch as Hackers Compromise NetScaler Firewalls",
-      "description": "PLUME CASTLE exploited a SharePoint zero-day before its patch and used a persistent bootkit to compromise NetScaler firewalls. A suspected China-linked cyberespionage group has found a way to live inside firewalls and SharePoint servers without leaving much of a trace behind. Google\u2019s Threat Intelligence Group, working with Mandiant, has published...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://securityaffairs.com/205275/apt/sharepoint-zero-day-exploited-two-months-before-patch-as-hackers-compromise-netscaler-firewalls.html']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
-      "confidence": 90,
-      "labels": [
-        "Global 0-Day",
-        "Enterprise"
-      ],
-      "external_references": [
-        {
-          "source_name": "Security Affairs",
-          "url": "https://securityaffairs.com/205275/apt/sharepoint-zero-day-exploited-two-months-before-patch-as-hackers-compromise-netscaler-firewalls.html"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--b519c37a-b3c6-41ef-ab63-d5506588a028",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--9a225bb0-1b5f-49c3-8c22-3280e516dffc",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "indicator--e66ab14e-1138-45b0-a2f6-4814bf349587",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
       "description": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed r...",
       "indicator_types": [
@@ -294,7 +610,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
       "confidence": 90,
       "labels": [
         "Supply chain"
@@ -309,9 +625,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--4c7c052e-238f-4f5b-b48d-acfbb8ca0a21",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "attack-pattern--d5c9d088-b4e8-43cc-adc3-4f723e3226ff",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -323,49 +639,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--a3e61917-e7e4-48b0-8576-a6523d83f8cf",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
-      "description": "CVE-2026-0342 is an improper validation bug in PAN-OS\u2019s SAML authentication that could lead to denial-of-service (DoS). The post Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability appeared first on SecurityWeek .",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
-      "confidence": 90,
-      "labels": [
-        "Global 0-Day",
-        "Enterprise"
-      ],
-      "external_references": [
-        {
-          "source_name": "SecurityWeek",
-          "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--a798cace-8248-47e6-bae0-c933cce4a0a3",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--6f9680a5-cc38-439f-9e66-dabf38857462",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "indicator--b1b8380a-4edf-4f77-a2fb-13e1440701ee",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "US investigates more hacks of defence infrastructure",
       "description": "Investigations are thought to be underway into alleged cyber attacks on US defence infrastructure, potentially orchestrated by autonomous offensive frameworks (AOFs), after incidents at the Department of Defense\u2019s Cyber Command unit came to light. Citing sources familiar with the investigation, a report by broadcaster NBC revealed that two internal...",
       "indicator_types": [
@@ -373,7 +649,7 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/news/366655893/US-investigates-more-hacks-of-defence-infrastructure']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -389,9 +665,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--d44b55fd-c7e7-4407-9f57-85b8f396c222",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "attack-pattern--14136a1c-bbb9-490e-9ddd-125a896674d0",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -403,9 +679,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--939a859b-1c21-4545-9793-e215140259a9",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "indicator--ffe21e7b-4cef-4943-bb6a-dd1d05fcdf11",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "Cyber Bill is almost sorted but much work still to be done",
       "description": "Less than 24 hours before the House of Lords was due to debate the committee stage of the Cyber Security and Resilience Bill (CSRB) back in September, the government \u201chelpfully\u201d laid down 64 amendments. Having got a taste for this, as we approached the closing stages of the bill\u2019s parliamentary progress this week, they were at it again with a furth...",
       "indicator_types": [
@@ -413,7 +689,7 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/opinion/Cyber-Bill-is-almost-sorted-but-much-work-still-to-be-done']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
       "confidence": 75,
       "labels": [
         "Retailers",
@@ -429,9 +705,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--91d29d14-0727-4191-8931-adc07c8e54c9",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "attack-pattern--8f0646f1-3979-493a-9e0a-d8c8e6891ecb",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -443,9 +719,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--41d5db90-d540-4e9b-bee5-505fa7e0ebb7",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "indicator--86f48a64-d984-4041-b89a-eeaa1bf162c8",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
       "description": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple...",
       "indicator_types": [
@@ -453,7 +729,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -469,9 +745,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--2f258942-bc38-4190-a4b9-82f441578bf2",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "attack-pattern--98c3902b-ae4d-440e-930d-94d2c1c2f70a",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -483,9 +759,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--5a4550d3-a4be-45ac-b859-41f567523703",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "indicator--8686a09f-8829-495a-9024-a3ba48d93231",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
       "description": "Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products. \"As part of our commitment to continuously improving product security, Cloud Software Group has expanded its secure development lifecycle by integrating advanced, AI-assisted code analysis to...",
       "indicator_types": [
@@ -493,7 +769,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -509,9 +785,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--18711f34-9363-4fb5-b51e-60971c90f518",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "attack-pattern--fd279e47-bc87-4606-8a98-9adeff37f7a0",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -523,49 +799,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--07670acf-a6a7-44ed-a133-f520920abfaa",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "description": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affe...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
-      "confidence": 90,
-      "labels": [
-        "Global 0-Day",
-        "Enterprise"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--918953e2-44e6-46c3-98f1-911ad49594c8",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--07ec53be-e7f7-463e-a4a0-c09a9e79256d",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "indicator--5dc1439d-879a-4e30-bebf-fb396a52a494",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "CISA KEV Alert: CVE-2026-140097 in Vite Vite Under Active Exploitation",
       "description": "Vite Vite is affected by CVE-2026-140097. Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution. Required Remediation: Apply mitigations in accordance with vendor instructi...",
       "indicator_types": [
@@ -573,7 +809,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-140097']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -590,9 +826,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--5356afa2-789e-4edb-936d-3653d256e472",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "attack-pattern--4020d5b5-2bfb-45e7-9c5e-c5adbd2f14c2",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -604,89 +840,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--3bf530c1-ceeb-4f07-8987-388935a726e3",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-      "description": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager an...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
-      "confidence": 90,
-      "labels": [
-        "Global 0-Day",
-        "Enterprise"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--8f258aad-e024-4710-b1f3-b0880e31e418",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--5037eef1-8bba-43a2-b5d1-f5708b84fd12",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-      "description": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation vulnerability in the SAML authentication feature of Palo Alto...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
-      "confidence": 90,
-      "labels": [
-        "Global 0-Day",
-        "Enterprise"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--71cdc167-e4de-40e7-95f7-937c6029514a",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--f57ddd74-5f55-4267-8793-b9f903f953a3",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "indicator--880c897b-afdd-46ce-b391-dd83e994bf9f",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA",
       "description": "No workaround is available, but a patch is",
       "indicator_types": [
@@ -694,7 +850,7 @@
       ],
       "pattern": "[url:value = 'https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -710,9 +866,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--49ecaffa-6727-4562-bd64-31526a69c71e",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "attack-pattern--0e3f8dbf-d041-4deb-88ba-fce52e5e6e44",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -724,9 +880,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--e01e8cc4-2e79-47a8-ae6d-b2de8e85ce41",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "indicator--8048072d-af3e-427e-ab19-36f8c03aedaf",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "AI Safety Institute proposes voluntary guardrails for frontier AI",
       "description": "The AI Security Institute (AISI) has made recommendations that developers of artificial intelligence (AI) systems ensure the systems they create can be monitored and the risks are fully documented. It is also urging frontier AI developers to be more open about the pace of AI development to help prepare the UK government, the public sector, business...",
       "indicator_types": [
@@ -734,7 +890,7 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/news/366655628/AI-Safety-Institute-proposes-voluntary-guardrails-for-frontier-AI']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
+      "valid_from": "2026-12-15T03:40:01.090811+00:00",
       "confidence": 90,
       "labels": [
         "Next"
@@ -749,412 +905,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--edea5886-e280-4a1c-8761-c8e31fdbba17",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Brute Force / Credential Stuffing",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1110"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--96f8a7bf-6e49-447e-a3e5-327d7c744903",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
-      "description": "A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution. Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
-      "confidence": 90,
-      "labels": [
-        "Global 0-Day",
-        "Enterprise"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--272896ed-6422-46c6-84e9-d38a78816026",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--117e681b-523a-486a-bc16-ed243227f6d3",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
-      "description": "Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian. The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST reque...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
-      "confidence": 90,
-      "labels": [
-        "Global 0-Day",
-        "Enterprise"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--1aca6fe5-d794-4b96-9d29-3c825ce674a4",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--7afb5fc6-7093-44f8-8de5-1d4fbce8000d",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "CISA KEV Alert: CVE-2026-136858 in JetBrains TeamCity Under Active Exploitation",
-      "description": "JetBrains TeamCity is affected by CVE-2026-136858. JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept bui...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136858']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
-      "confidence": 90,
-      "labels": [
-        "CISA KEV",
-        "Active Exploit",
-        "CVE-2026-136858"
-      ],
-      "external_references": [
-        {
-          "source_name": "CISA KEV Catalog",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136858"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--0afe9220-716b-45ef-8775-2a811f644a17",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--df777114-f456-4e80-b08e-8a6637eea775",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "CISA KEV Alert: CVE-2026-147577 in Fortinet FortiAnalyzer and FortiManager Under Active Exploitation",
-      "description": "Fortinet FortiAnalyzer and FortiManager is affected by CVE-2026-147577. Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests. Required Remediation: Apply mitigations in accordance w...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-147577']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
-      "confidence": 90,
-      "labels": [
-        "CISA KEV",
-        "Active Exploit",
-        "CVE-2026-147577"
-      ],
-      "external_references": [
-        {
-          "source_name": "CISA KEV Catalog",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-147577"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--15ef9fab-7103-4eeb-959f-d277a757f60b",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--177a101a-71d1-4af7-ae1f-6b5b7edc0881",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "CISA KEV Alert: CVE-2026-0342 in Palo Alto Networks PAN-OS Under Active Exploitation",
-      "description": "Palo Alto Networks PAN-OS is affected by CVE-2026-0342. Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services. Required Remediati...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-0342']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
-      "confidence": 90,
-      "labels": [
-        "CISA KEV",
-        "Active Exploit",
-        "CVE-2026-0342"
-      ],
-      "external_references": [
-        {
-          "source_name": "CISA KEV Catalog",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-0342"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--a94056ce-0aed-42de-9018-1f54b83087bd",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--14bf1fc9-d494-442a-bfe5-6aeecd6e03ee",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "CISA KEV Alert: CVE-2026-105519 in Microsoft Windows Under Active Exploitation",
-      "description": "Microsoft Windows is affected by CVE-2026-105519. Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configurati...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-105519']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
-      "confidence": 90,
-      "labels": [
-        "CISA KEV",
-        "Active Exploit",
-        "CVE-2026-105519"
-      ],
-      "external_references": [
-        {
-          "source_name": "CISA KEV Catalog",
-          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-105519"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--7e9fce89-eb91-46b5-b3a1-2a1edcf0e512",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--66992c76-2d57-40fd-a74b-3b9615db90c6",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
-      "description": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
-      "confidence": 90,
-      "labels": [
-        "Global 0-Day",
-        "Enterprise"
-      ],
-      "external_references": [
-        {
-          "source_name": "Dark Reading",
-          "url": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--f3a0b1bc-a600-425d-b4b7-235e606e30a5",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--c5d996b1-e74f-4423-ad8a-d8b749d6724b",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
-      "description": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
-      "confidence": 75,
-      "labels": [
-        "Next"
-      ],
-      "external_references": [
-        {
-          "source_name": "Dark Reading",
-          "url": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--b13b67e7-94df-433b-a5f2-c8fed3556744",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Data from Local System / POS",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1005"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--23e9e290-9ba8-4823-ad80-a917c0ed3f86",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Threat actors seize on Microsoft NemesIIS flaw",
-      "description": "A newly discovered remote code execution (RCE) flaw affecting internet-facing, Windows-based Internet Information Services (IIS) servers is being rapidly weaponised, with exploitation attempts being observed in the wild. Disclosed on 8 December as part of Microsoft\u2019s monthly Patch Tuesday update, NemesIIS \u2013 or to give it its official designation, C...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://www.computerweekly.com/news/366655794/Threat-actors-seize-on-Microsoft-NemesIIS-flaw']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
-      "confidence": 90,
-      "labels": [
-        "Global 0-Day",
-        "Enterprise"
-      ],
-      "external_references": [
-        {
-          "source_name": "Computer Weekly Security (UK)",
-          "url": "https://www.computerweekly.com/news/366655794/Threat-actors-seize-on-Microsoft-NemesIIS-flaw"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--7b2fc89b-6578-4719-8431-5965b060f2f9",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--4463e8db-04c0-4a4f-a0b3-be2cd3fb9111",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
-      "name": "Security vulnerability in One Login still not fixed 18 months after discovery",
-      "description": "A serious security vulnerability in the government\u2019s flagship digital identity system, Gov.uk One Login , has still not been fixed, more than 18 months since it was revealed by external security testing. The problem, first discovered by a \u201c red teaming \u201d exercise conducted in March 2025 by experts from IT security consultancy Cyberis, showed that d...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://www.computerweekly.com/news/366655651/Security-vulnerability-in-One-Login-still-not-fixed-18-months-after-discovery']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-14T07:11:51.642003+00:00",
-      "confidence": 90,
-      "labels": [
-        "Global 0-Day",
-        "Enterprise"
-      ],
-      "external_references": [
-        {
-          "source_name": "Computer Weekly Security (UK)",
-          "url": "https://www.computerweekly.com/news/366655651/Security-vulnerability-in-One-Login-still-not-fixed-18-months-after-discovery"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--0002d7df-2a3f-48f9-85a0-202951141078",
-      "created": "2026-12-14T07:11:51.642003+00:00",
-      "modified": "2026-12-14T07:11:51.642003+00:00",
+      "id": "attack-pattern--9550f1b7-715a-4a7f-bb16-8a865d32a6b0",
+      "created": "2026-12-15T03:40:01.090811+00:00",
+      "modified": "2026-12-15T03:40:01.090811+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
