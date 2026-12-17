@@ -1,13 +1,94 @@
 {
   "type": "bundle",
-  "id": "bundle--5e9e83b1-d544-4307-a6db-565f79bfd33c",
+  "id": "bundle--358651df-a999-46d0-b681-05f7a9cfb1ff",
   "objects": [
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--3bf4940a-313f-4eca-8d2f-7159b3eba7a2",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--c3c36256-c4df-4f81-86b0-8ae21e2f8477",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
+      "name": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "description": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 lin...",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
+      "confidence": 90,
+      "labels": [
+        "Global 0-Day",
+        "Enterprise"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--6c107234-6878-4f21-994d-ad93c75c8bfc",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--14637a08-8f71-470d-a416-b44eec306725",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
+      "name": "CISA KEV Alert: CVE-2026-133146 in Ping Identity PingAM Under Active Exploitation",
+      "description": "Ping Identity PingAM is affected by CVE-2026-133146. Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service regi...",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133146']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
+      "confidence": 90,
+      "labels": [
+        "CISA KEV",
+        "Active Exploit",
+        "CVE-2026-133146"
+      ],
+      "external_references": [
+        {
+          "source_name": "CISA KEV Catalog",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133146"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--ee1f9b38-6acd-496a-84ec-ee0072188a40",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--32cee0e7-648f-443e-a3e3-07366b12398b",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
       "description": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. A...",
       "indicator_types": [
@@ -15,7 +96,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 75,
       "labels": [
         "Supply chain"
@@ -30,9 +111,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--fb4d8ea4-cfb4-49f0-aac6-02089299b1c2",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--f7044b28-2982-4f5a-a308-b84bd0ecaef7",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -44,9 +125,167 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--e0bf7ce4-8199-470b-a138-4fcc3a1f3a6c",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--a17bad87-1a63-4549-8e83-e7f6f3a07973",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
+      "name": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
+      "description": "Wimbledon also hit as e-commerce outfit urges customers to rotate API keys",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
+      "confidence": 75,
+      "labels": [
+        "E-commerce"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Register Security (UK)",
+          "url": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--686ff4eb-a3fc-4901-a5f5-a2c374e07881",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fc1b0aff-2638-4ac9-9bcc-b140e1a5c213",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
+      "name": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "description": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, a...",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
+      "confidence": 90,
+      "labels": [
+        "Global 0-Day",
+        "Enterprise"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--9d8f1e1f-8f72-40f4-84bd-82e87dcb9063",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--850852d9-e8d7-461f-afee-1a005cb959a7",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
+      "name": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "description": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as a...",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
+      "confidence": 90,
+      "labels": [
+        "Global 0-Day",
+        "Enterprise"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--00f5948f-a7ec-41f5-b037-bb81ef528371",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
+      "name": "Brute Force / Credential Stuffing",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1110"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d22329cd-bb55-4937-a00b-fbe7a6b2cd08",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
+      "name": "Redis recovering after attackers creamed creds, boosted backups",
+      "description": "Database outfit confident this didn\u2019t escalate to a supply chain attack",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
+      "confidence": 75,
+      "labels": [
+        "Supply chain"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Register Security (UK)",
+          "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--8db1afed-100a-4fc0-ad11-f0539c76904d",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5c2ee38b-0ba6-4bc7-9db7-f29c6cb5a55b",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2026-151754 in Barracuda Networks Email Security Gateway (ESG) Under Active Exploitation",
       "description": "Barracuda Networks Email Security Gateway (ESG) is affected by CVE-2026-151754. Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access...",
       "indicator_types": [
@@ -54,7 +293,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-151754']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -71,9 +310,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--9d4b9de2-069e-4238-bae9-7c6b03ec053f",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--61aa5404-1729-4403-b6fb-07afa14322c7",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -85,9 +324,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--70bfe79a-da0d-4342-965e-d81a44ae5194",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--5f1687a4-4b49-44b8-bd15-6e720d814171",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2026-154269 in Drupal Core Under Active Exploitation",
       "description": "Drupal Core is affected by CVE-2026-154269. Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted...",
       "indicator_types": [
@@ -95,7 +334,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-154269']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -112,9 +351,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--abcccb4d-171f-4dce-96f9-d46f86d081eb",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--f76c58ae-ed6b-48d6-8cc2-5f413718140c",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -126,167 +365,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--12707ef6-8112-46cd-be67-3f7b80556d9a",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
-      "name": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
-      "description": "Wimbledon also hit as e-commerce outfit urges customers to rotate API keys",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
-      "confidence": 75,
-      "labels": [
-        "E-commerce"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Register Security (UK)",
-          "url": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--59d66a38-b49a-43e0-ac33-0ce5cf3a18a2",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--e9920a99-0662-4a03-96b8-c8f84b4ed053",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
-      "name": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "description": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, a...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
-      "confidence": 90,
-      "labels": [
-        "Global 0-Day",
-        "Enterprise"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--0684bbf9-c466-457d-8b00-0c6469fbb0a5",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--e048f2b4-1310-4f82-a26e-23490524f288",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
-      "name": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-      "description": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as a...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
-      "confidence": 90,
-      "labels": [
-        "Global 0-Day",
-        "Enterprise"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--8a9e97d6-25fa-4d93-8d66-c6e370d3dbdf",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
-      "name": "Brute Force / Credential Stuffing",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1110"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--0779571c-028c-481c-99cb-f437a7633069",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
-      "name": "Redis recovering after attackers creamed creds, boosted backups",
-      "description": "Database outfit confident this didn\u2019t escalate to a supply chain attack",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
-      "confidence": 75,
-      "labels": [
-        "Supply chain"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Register Security (UK)",
-          "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--6c12b3a7-0e6f-4852-9266-44057e4c127b",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--28d59b16-a23b-48f9-bcda-c6fd73c004bb",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--96479ed3-f4dc-4178-8ee5-256af3a6cd28",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
       "description": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
       "indicator_types": [
@@ -294,7 +375,7 @@
       ],
       "pattern": "[url:value = 'https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 75,
       "labels": [
         "Boots"
@@ -309,9 +390,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--d7be3c18-14c5-45be-b614-4155a4e5cf5e",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--fb4bda34-84b2-4940-b3bd-4dd008d42200",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Data from Local System / POS",
       "external_references": [
         {
@@ -323,9 +404,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--5cd6064f-a966-4c26-8b1e-1e38e6f4ad12",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--f5d56f65-153d-4cd5-9fe1-cae2cf5daece",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
       "description": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The co...",
       "indicator_types": [
@@ -333,7 +414,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -349,9 +430,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--e20fd638-2021-4c19-b69d-1dd3a75667fa",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--f9262fa8-7112-415c-8ef3-483d55070ada",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -363,9 +444,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--a4b2b47a-fd4e-4019-b6c8-eeb4938ed33e",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--e610b24b-13b0-44b3-a0b8-7077e307b71d",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Critical Fortinet authentication bypass flaw under attack",
       "description": "The vendor disclosed CVE-2026-142383 last week. Six days later, researchers spotted exploitation in the wild",
       "indicator_types": [
@@ -373,7 +454,7 @@
       ],
       "pattern": "[url:value = 'https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -389,9 +470,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--53b44894-3e05-4aab-a83d-6769fd291090",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--c934c095-ebe3-4e13-8b68-db61599dcb3f",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -403,9 +484,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--e78d5a40-bdc9-4bdb-8579-d1942eed4b71",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--6c4b03bc-87fd-4b0f-ad8d-7a5740299080",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Liverpool fans caught up in third-party breach",
       "description": "The personal data of Liverpool FC fans and supporters has been compromised in a third-party supply chain breach , with names, contact details, and information on online orders exposed. In an email sent to a member of the Computer Weekly editorial team, the football club said the breach involved e-commerce platform Yotpo. The club said that Yotpo di...",
       "indicator_types": [
@@ -413,12 +494,12 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/news/366655907/Liverpool-fans-caught-up-in-third-party-breach']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
-        "Supply chain",
-        "Retailers",
-        "E-commerce"
+        "Retailer",
+        "E-commerce",
+        "Retailers"
       ],
       "external_references": [
         {
@@ -430,9 +511,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--c8534afa-fead-4623-822f-846d5768bd43",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--0cde118d-9c89-44df-9bd5-1bf859e5da3a",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -444,9 +525,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--8e3b23b3-0245-48c3-a4fd-9f448557c82e",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--495b8c40-27de-4928-9a92-841d2462e17d",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
       "description": "Retail group urges password changes as breach exposes personal, order, and limited card details",
       "indicator_types": [
@@ -454,7 +535,7 @@
       ],
       "pattern": "[url:value = 'https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "Retail"
@@ -469,9 +550,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--0c126e79-c42b-499d-b7fb-4ea326cc7811",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--3fc210b9-5bc6-4741-bc68-d2005d417b01",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -483,9 +564,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--fd86e7ec-da61-42ac-a664-3ff3dcf47361",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--7ac1ba8e-b0b4-42c3-8db9-948fe8478d0e",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "More UK retailers swamped by wave of breaches",
       "description": "CDS Superstores \u2013 the parent company behind furniture, general goods and DIY chains The Range, Wilko and Homebase \u2013 has become the latest major UK retailer to disclose that it has fallen victim to a major data breach . The organisation told affected customers that an unauthorised third-party attacker had accessed its systems and data relating to on...",
       "indicator_types": [
@@ -493,12 +574,12 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/news/366655588/More-UK-retailers-swamped-by-wave-of-breaches']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "Ico",
-        "Supply chain",
-        "Cardholder"
+        "Retail",
+        "Retailer"
       ],
       "external_references": [
         {
@@ -510,9 +591,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--8d4761cf-77eb-45b3-8415-17c8239379e5",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--3172cb5c-8322-437b-a46d-afa01602b315",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -524,9 +605,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--9ba67d5b-408a-4745-bbac-02557429c8bb",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--efd2ffb5-cb8f-4b00-840a-4c6f383a8970",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
       "description": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last...",
       "indicator_types": [
@@ -534,7 +615,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -550,9 +631,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--1a619ab8-a9ef-4b0c-a57b-4699b38b637d",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--c3b786b2-6428-432e-9bd7-e96ea28a2d6f",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -564,9 +645,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--a7730ee8-f06a-46a4-87cf-b1c87f4dc691",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--0062784d-0ffd-4832-b95c-e544ab4125e5",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "U.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog",
       "description": "U.S. Cybersecurity and Infrastructure Security Agency (CISA) adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) added the following flaws to its Known Exploited Vulnerabilities (KEV) catalog: CVE-2026-123903 Broadcom VMware vCente...",
       "indicator_types": [
@@ -574,7 +655,7 @@
       ],
       "pattern": "[url:value = 'https://securityaffairs.com/205662/hacking/u-s-cisa-adds-onlyoffice-workspace-and-vmware-vcenter-server-flaws-to-its-known-exploited-vulnerabilities-catalog.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -590,9 +671,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--40c07b74-659d-48f5-808f-49a596e40b88",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--64a56423-c8ca-469a-95d1-7139ef93a8f2",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -604,9 +685,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--7b09e419-2507-4ab0-bc9e-36e4d0f8f1ce",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--6b84c6bf-39dd-44f3-9a6a-bb4cb8c0ab48",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "description": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercriminals are finding rampant success with them not...",
       "indicator_types": [
@@ -614,7 +695,7 @@
       ],
       "pattern": "[url:value = 'https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -630,9 +711,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--14644b93-3977-48e9-bc26-6a018633b892",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--2f8437aa-b344-43bb-af48-be2ce3901317",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -644,9 +725,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--5ada15d8-15fc-4ac2-a2a2-8d7ef41c4602",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--ce593329-54c6-4c41-9930-eb2b3cc6e26a",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2022-32793 in Apple Multiple Products Under Active Exploitation",
       "description": "Apple Multiple Products is affected by CVE-2022-32793. Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory. Required Remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-0...",
       "indicator_types": [
@@ -654,7 +735,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-32793']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -671,9 +752,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--bbf026ae-08b8-4b76-89e4-b1c8fbbe5787",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--d6b0738c-a902-4f9e-b88a-40cf65711f35",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -685,9 +766,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--5eaf9446-b11a-4bc6-886a-84d529310ccb",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--d98b13d8-6a83-467b-9b78-125461052bae",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2022-26771 in Apple Multiple Products Under Active Exploitation",
       "description": "Apple Multiple Products is affected by CVE-2022-26771. Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator. Required Remediation: Apply mitigations in accordance with v...",
       "indicator_types": [
@@ -695,7 +776,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-26771']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -712,9 +793,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--b7bbb193-0634-43a7-b0e1-340aeb2c9b08",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--d84d8bcb-43b1-48a1-b7c1-331f84177d01",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -726,9 +807,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--556efe09-60ac-4756-b1b6-7d77542f7be6",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--dcbc3e1a-5f9c-489d-98e2-692d1e559d56",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2024-3157 in Google Chromium Under Active Exploitation",
       "description": "Google Chromium is affected by CVE-2024-3157. Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, i...",
       "indicator_types": [
@@ -736,7 +817,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-3157']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -753,9 +834,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--7cf60672-ec90-4774-8fef-5d257b0f73f2",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--7fc63a80-1fd2-43c9-92e4-c4344d341086",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -767,9 +848,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--106b471b-8fcc-4bb7-a173-5ade76c30011",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--b65bcc92-94a3-4821-8634-b7324393e1d5",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2026-120017 in SAP NetWeaver AS ABAP and ABAP Platform Under Active Exploitation",
       "description": "SAP NetWeaver AS ABAP and ABAP Platform is affected by CVE-2026-120017. SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successfu...",
       "indicator_types": [
@@ -777,7 +858,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-120017']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -794,9 +875,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--a1261c04-4bb8-4d2c-935e-1a4c9b3241a4",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--9ac6e7b1-c1d0-4fca-9383-1db01bd939fc",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -808,9 +889,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--857206e2-bfee-4cc1-bd8b-6674eac7c92c",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--7d11ddd3-9213-45eb-9913-fe41ad0692ae",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2025-29927 in Vercel Next.js Under Active Exploitation",
       "description": "Vercel Next.js is affected by CVE-2025-29927. \"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources. Required Remediation: Apply mitigations...",
       "indicator_types": [
@@ -818,7 +899,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-29927']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -835,9 +916,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--be71309b-c7d5-41f8-bca2-ad7f6895763f",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--24534fcf-506c-4128-b7b5-8e71cb3d4a3f",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -849,9 +930,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--31ecf483-c7fe-4c93-bbe9-0f737bd967c8",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--1d0e2604-d522-4be0-8e55-af6234ce1b44",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2026-86934 in Claris FileMaker Server Under Active Exploitation",
       "description": "Claris FileMaker Server is affected by CVE-2026-86934. Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface. Required Remediation: Apply mitigations in accorda...",
       "indicator_types": [
@@ -859,7 +940,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-86934']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -876,9 +957,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--1c9bf7a2-7ee4-4e2a-9166-2fa3e067301c",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--764d5711-f96c-4764-b835-ed76d2ed29c3",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -890,9 +971,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--ff6a12ad-519e-406a-a54e-d5da22eab27f",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--c3e5d734-f9ee-42c6-b0ea-ca46a5c76935",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2026-58072 in Veeam Service Provider Console Under Active Exploitation",
       "description": "Veeam Service Provider Console is affected by CVE-2026-58072. Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution. Required Remediation: Apply mitigations in accordance with vendor instructions, ensuring...",
       "indicator_types": [
@@ -900,7 +981,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-58072']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -917,9 +998,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--c704cbec-b73c-4b26-a202-deae8be1d492",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--dd03a9ba-b4dc-425c-8983-3cc396687fd7",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -931,9 +1012,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--d8334876-aa03-4ad6-962c-88f7935b2d78",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--54baf8ff-b649-4528-8238-764704283d6d",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2026-58073 in Veeam Service Provider Console Under Active Exploitation",
       "description": "Veeam Service Provider Console is affected by CVE-2026-58073. Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent\u2019s credentials. Required Remediation: Apply mitigations in accordance with ve...",
       "indicator_types": [
@@ -941,7 +1022,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-58073']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -958,9 +1039,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--2c427b3e-e500-4126-a192-18c00cfe861a",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--dd8cc3d0-cd17-491d-9c36-74f78e355f44",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -972,9 +1053,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--26bdb8c8-4c47-49b7-be50-0dd8262838ba",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--a477effb-41bd-457f-943e-72c409e0fab0",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2026-41225 in F5 BIG-IP Under Active Exploitation",
       "description": "F5 BIG-IP is affected by CVE-2026-41225. F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands. Required Remediation: Apply mitigations in accordance with vendor inst...",
       "indicator_types": [
@@ -982,7 +1063,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-41225']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -999,9 +1080,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--c02219e1-43ff-4f9c-91da-ce64f8abe38d",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--b57cb7bd-fd48-400b-8dd7-8831cfea54f9",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -1013,9 +1094,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--34dab5f2-ae01-43b6-8dc1-82aaf81dd429",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--e0fbf597-95fd-429b-8e7d-3762ba91e1ff",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2025-54249 in Adobe Experience Manager Under Active Exploitation",
       "description": "Adobe Experience Manager is affected by CVE-2025-54249. Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access Required Remediation: Apply mitigations in accordance with vendor instructi...",
       "indicator_types": [
@@ -1023,7 +1104,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-54249']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -1040,9 +1121,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--56b00ff6-48ce-418b-8885-9586532165da",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--24f8f41e-d34b-4bd6-bbcd-75f18aa3426b",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -1054,9 +1135,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--41a35516-269d-40c2-8d0d-0786c20de139",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--44bc618a-463e-462a-b960-3a6821fc01fa",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2025-4576 in Liferay Portal and DXP Under Active Exploitation",
       "description": "Liferay Portal and DXP is affected by CVE-2025-4576. Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry\u2019s cover image caption. The script could execute in a user\u2019s browser. Required Remediation: Apply...",
       "indicator_types": [
@@ -1064,7 +1145,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-4576']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -1081,9 +1162,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--8bd55f93-0737-42a1-8332-307e50a0a879",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--25e55caa-ec07-4c3d-9ff1-6a274c4156a5",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -1095,9 +1176,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--3aad1e69-f642-42f6-8472-a3f9f064de97",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--e2be3a80-1bb2-410d-80a6-eeee7d665f8c",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2025-4123 in Grafana Grafana Under Active Exploitation",
       "description": "Grafana Grafana is affected by CVE-2025-4123. Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user\u2019s browser. If the Grafana Image Renderer plugin i...",
       "indicator_types": [
@@ -1105,7 +1186,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-4123']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -1122,9 +1203,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--89b0c509-16b2-4a4a-ad0e-068b9f033cfc",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--4383bcb1-0ed4-4a31-b46b-497bbaf5277b",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -1136,9 +1217,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--ace1789b-f227-48e5-99b6-6f94317874e8",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--81ff329d-fd37-4d6d-909d-81e7400673c5",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2025-4388 in Liferay Portal and DXP Under Active Exploitation",
       "description": "Liferay Portal and DXP is affected by CVE-2025-4388. Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user\u2019s browser. Required Remediation: Apply mitigations in accordance with ven...",
       "indicator_types": [
@@ -1146,7 +1227,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-4388']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -1163,9 +1244,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--3a2721e3-2171-4672-b633-22be0254cd1b",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--14eabbf3-bfd9-4c2e-ac14-e85058fa7f00",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -1177,9 +1258,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--8548ad13-a843-4392-a419-2df61476de95",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--c47868d1-0290-42a5-a41d-8eb1e7f4515d",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2025-46337 in ADOdb ADOdb Under Active Exploitation",
       "description": "ADOdb ADOdb is affected by CVE-2025-46337. ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method. Required Remediation: Apply mitigations in accordance with vendor instruc...",
       "indicator_types": [
@@ -1187,7 +1268,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2025-46337']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -1204,9 +1285,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--3768d02a-11e6-4025-af01-37d50a5d03c8",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--4e5057a7-f5a9-47e4-ad03-725572c6dd0a",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -1218,9 +1299,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--d71a1ad5-ebd1-4493-ab06-b7216209c996",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--12ae712c-3d1d-481f-ba97-c9f724e40e41",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2024-38474 in Apache HTTP Server Under Active Exploitation",
       "description": "Apache HTTP Server is affected by CVE-2024-38474. Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI....",
       "indicator_types": [
@@ -1228,7 +1309,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-38474']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -1245,9 +1326,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--a84c761b-3591-4bf5-8d63-44ddfa6c6641",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--c77bce52-e1c4-44f0-ba89-e00c047d5103",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -1259,9 +1340,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--c0d06523-ceed-45a7-8a8a-c6d2658683b4",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--390811b1-f494-44fc-a9f4-a89807250daa",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2024-25608 in Liferay Portal and DXP Under Active Exploitation",
       "description": "Liferay Portal and DXP is affected by CVE-2024-25608. Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL. Required Remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD...",
       "indicator_types": [
@@ -1269,7 +1350,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-25608']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -1286,9 +1367,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--f98b9610-9a9d-4d9c-9b89-8df4b9dcb121",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--1369da1c-0e25-470e-ba77-e44b6d37ae26",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -1300,9 +1381,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--611bb145-7140-46b7-a83c-61e59356d595",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--0279a36a-81be-4cc8-b1ed-b70a6fee0594",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2024-37152 in Argo Project Argo CD Under Active Exploitation",
       "description": "Argo Project Argo CD is affected by CVE-2024-37152. Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting. Required Remediation: Apply mitigations in...",
       "indicator_types": [
@@ -1310,7 +1391,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-37152']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -1327,9 +1408,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--34c0ee9d-111f-4a53-b47f-2d37ce2f1662",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--17e6ed4c-59d8-4546-8104-3ca8baf956b1",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -1341,9 +1422,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--6a9a475d-3520-4903-8666-b478952f0aee",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--e9323eb5-6b02-460f-9d31-d15ae8c94ca7",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2023-45648 in Apache Tomcat Under Active Exploitation",
       "description": "Apache Tomcat is affected by CVE-2023-45648. Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggl...",
       "indicator_types": [
@@ -1351,7 +1432,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2023-45648']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -1368,9 +1449,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--89272a0f-dda4-4c84-82e0-7bbf621885f5",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--e969a738-0e3c-4951-afe4-3b5eefa72342",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -1382,9 +1463,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--fbe396d3-fe9d-4ad1-ad60-0c9e97ea2357",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--f3b64606-ec92-4344-a8d5-f975dc7a4c33",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2022-0342 in Zyxel Multiple Firewalls Under Active Exploitation",
       "description": "Zyxel Multiple Firewalls is affected by CVE-2022-0342. Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain admi...",
       "indicator_types": [
@@ -1392,7 +1473,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-0342']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -1409,9 +1490,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--435c56dd-5788-4379-b650-618bac60d82a",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--f84f21c5-d87d-4c61-a6bd-a1c589c802e9",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -1423,9 +1504,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--fee1f97b-a5ba-4553-a87e-a69ab58e6c25",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--3f225e33-bc36-4e38-98f6-f7077605ac49",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2026-142383 in Fortinet FortiWeb Under Active Exploitation",
       "description": "Fortinet FortiWeb is affected by CVE-2026-142383. Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator. Required Remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BO...",
       "indicator_types": [
@@ -1433,7 +1514,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-142383']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -1450,9 +1531,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--1bc77d7d-60d5-40fd-bfa8-1bae28f1d3b2",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--2910096a-2af4-4eda-9845-7f1854f118cd",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -1464,9 +1545,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--81e32fa8-bc0e-4dee-b52e-28262b83d63e",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--2c0ebc54-cd4a-46d7-a4db-6fc606d2a0bd",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2026-131524 in Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Under Active Exploitation",
       "description": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software is affected by CVE-2026-131524. Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an...",
       "indicator_types": [
@@ -1474,7 +1555,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-131524']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -1491,9 +1572,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--a8f23701-f221-42dc-8161-679803272493",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--7c1da5ab-94b4-4698-b503-98b975ac5e89",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -1505,9 +1586,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--4b47c2d3-cf19-464d-8f95-d343ef93d214",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--4c18cef8-d455-49f4-8a6c-ecca1f72e565",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2026-145705 in Microsoft Windows Under Active Exploitation",
       "description": "Microsoft Windows is affected by CVE-2026-145705. Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests. Required Remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD...",
       "indicator_types": [
@@ -1515,7 +1596,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145705']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -1532,9 +1613,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--26a76936-7715-4616-afd3-069d58efae94",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--0160ccc7-f7ec-46d9-a328-bd1cccc1528c",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -1546,9 +1627,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--1efe98fb-7b4d-4c47-ac1a-7c5cb476bac8",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--2bd33567-5f6f-44fb-a34d-fe7463aeca53",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
       "description": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
       "indicator_types": [
@@ -1556,7 +1637,7 @@
       ],
       "pattern": "[url:value = 'https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -1572,9 +1653,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--a3497c7b-7413-4d55-bed8-a9ab228c19b7",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--c5c7daf4-0eca-4eb4-a52e-a46b4ad3b868",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -1586,9 +1667,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--6cc548ce-af25-4a09-bf7c-572c78c3fe44",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--7bb3b88d-1fc8-4f56-b493-2d8603d20e62",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
       "description": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
       "indicator_types": [
@@ -1596,7 +1677,7 @@
       ],
       "pattern": "[url:value = 'https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 75,
       "labels": [
         "Supply chain"
@@ -1611,9 +1692,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--ee73d1e6-d323-4d0b-ad87-e4ebd54b8c7f",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--dd5df05c-5abd-4047-9d8a-b7d37a0860cf",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Data from Local System / POS",
       "external_references": [
         {
@@ -1625,9 +1706,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--12499f15-f350-4be4-9a79-0b0abfbdc12f",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--d7aeb720-88eb-475e-9a28-0ba424c88227",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
       "description": "Bug hunter claims Apple has been sitting on their report since summer, so they're going public before someone beats them to it",
       "indicator_types": [
@@ -1635,7 +1716,7 @@
       ],
       "pattern": "[url:value = 'https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -1651,9 +1732,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--b21ac3c8-2d71-4877-aef9-7f7c199bd4f0",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--642c374f-78a4-44be-b118-5141108406d7",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -1665,9 +1746,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--341c5962-a042-4c92-9e72-e675265ba296",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--e7534b6b-3fe4-479b-bf44-83ab1ebc7019",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
       "description": "Email client maker patches supply chain compromise but can't rule out data theft",
       "indicator_types": [
@@ -1675,7 +1756,7 @@
       ],
       "pattern": "[url:value = 'https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 75,
       "labels": [
         "Supply chain"
@@ -1690,9 +1771,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--5008c6fd-699d-4b4b-9161-8d2a34dadade",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--e090719b-62cf-4d0f-9dbc-3da4a8eebf45",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -1704,9 +1785,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--0bba931a-bb78-4207-b8f8-ccaa22960cb5",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--fae97a7d-1109-4937-a952-8481e8a67634",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Do your agents have the same privileged access as you?",
       "description": "It\u2019s difficult not to get a sense of d\u00e9j\u00e0 vu when listening to the concerns relating to managing cyber risks in the age of AI. Shadow IT conversations have evolved into shadow AI debates. Data-centric privacy fears have shifted to the new dimensions we must consider in using AI models. And mitigations to combat Business Email Compromise and whaling...",
       "indicator_types": [
@@ -1714,11 +1795,11 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/opinion/Do-your-agents-have-the-same-privileges-access-as-you']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 75,
       "labels": [
-        "Credential stuffing",
-        "Account takeover"
+        "Account takeover",
+        "Credential stuffing"
       ],
       "external_references": [
         {
@@ -1730,9 +1811,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--5b4a9b08-18ff-413c-a133-6cd0ac0c7dd9",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--6058c448-87d9-4a03-8025-eedd37594e23",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -1744,48 +1825,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--fb4f67b7-25bf-41ca-bd47-17768ea118e4",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
-      "name": "Data-grabbing grinches target Sainsbury's Christmas food orders",
-      "description": "Customer details may have been exposed, but you'll still get your turkey, says supermarket",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
-      "confidence": 75,
-      "labels": [
-        "Sainsbury"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Register Security (UK)",
-          "url": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--6c5b3e1c-28ef-40f7-a02e-dc1cf83c5a20",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--aa9a081c-3dc9-43f8-bf37-624bcb0f480e",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--7c004c98-1fe5-4f24-864c-f94ae0a6b7f2",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Sainsbury\u2019s latest UK business caught in Christmas cyber chaos",
       "description": "Supermarket chain Sainsbury\u2019s has become the latest high-profile UK organisation to fall victim to a cyber attack after discovering hackers may have accessed customer data. The breach is understood to affect a small subset of customers using the supermarket\u2019s Food to Order event and party supplies service \u2013 the organisation told the BBC that its re...",
       "indicator_types": [
@@ -1793,11 +1835,11 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/news/366655973/Sainsburys-latest-UK-business-caught-in-Christmas-cyber-chaos']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
-        "Argos",
-        "Next",
+        "Retail",
+        "Nectar",
         "Loyalty"
       ],
       "external_references": [
@@ -1810,9 +1852,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--dff706e2-4db5-44be-b77d-7f33fda1aa44",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--ffbf6685-aad1-4b73-9651-246649cb414f",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Phishing / Courier Smishing",
       "external_references": [
         {
@@ -1824,9 +1866,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--e989992b-8213-41cc-8b3e-127167cfb019",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--7b5faf14-8d20-424b-8160-3514448b469a",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Inside Black Hat\u2019s Network Operations Centre",
       "description": "Protecting your organisation\u2019s IT networks from attacks is hard. It\u2019s even harder when the people using your networks are security researchers, ethical and occasionally not-so ethical hackers. The Network Operations Centre (NOC) at the Black Hat Europe cyber security conference looks like you might imagine it. A room full of untidy cables, guys in...",
       "indicator_types": [
@@ -1834,7 +1876,7 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/news/366655862/Inside-Black-Hats-Network-Operations-Centre']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -1850,9 +1892,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--59961d80-8f17-49ab-94c4-87d126fe11db",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--e783f8f7-23cc-4882-ada2-b5385c2fe2f1",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Phishing / Courier Smishing",
       "external_references": [
         {
@@ -1864,9 +1906,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--db38e07a-e98a-4301-ae3f-f04f0087536c",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--587494f0-976b-4817-bbf7-017e05b3dba0",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "How Cloud First turned public sector resilience into lock-in",
       "description": "Companies and government departments were recently warned to take immediate action over a critical Microsoft vulnerability by the UK National Cyber Security Centre. It comes just days after the 12 November Microsoft 365 outage gave us a glimpse of what a single-supplier failure now looks like. And although the minister was keen to point out that 99...",
       "indicator_types": [
@@ -1874,7 +1916,7 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/opinion/How-Cloud-First-turned-public-sector-resilience-into-lock-in']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "Next"
@@ -1889,9 +1931,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--42ce1e3b-672f-4bf1-8030-aae0664bfac9",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--54a13759-c7cb-456a-9c18-a8d0a9d85726",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -1903,9 +1945,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--7accee5f-f84a-49ce-8d5f-345d6f89d980",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--46796658-fb43-4b27-8eaf-5720cfee5302",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "BT announces UK\u2019s first intercity quantum-secure connection",
       "description": "In 2025, comms provider BT predicted that quantum technology was shifting from discovery to deployment after decades of research and experimentation, and that the coming year would be critical for stepping up delivery on a world\u2011class quantum network. Now, around a year later, BT has announced the UK\u2019s first intercity quantum-secure connection. The...",
       "indicator_types": [
@@ -1913,7 +1955,7 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/news/366655806/BT-announces-UKs-first-intercity-quantum-secure-connection']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 75,
       "labels": [
         "Next"
@@ -1928,9 +1970,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--e4abf134-33ad-46be-919b-608cbbeeae7e",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--d37f3cc3-c621-46e6-a883-578bc837131e",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -1942,9 +1984,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--c29386b0-d80a-4a09-9009-6eebdfebfec6",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--41eae0a7-4d29-444b-adf7-efd588fbeb2a",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2026-142119 in ONLYOFFICE Workspace Under Active Exploitation",
       "description": "ONLYOFFICE Workspace is affected by CVE-2026-142119. ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Linux deployments running on Mono. The affected authentication page does not validate the integrity of ViewState data, allowing an unauthenticated remote attacker to execute arbitrary commands with th...",
       "indicator_types": [
@@ -1952,7 +1994,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-142119']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -1969,9 +2011,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--d516fff6-14b9-447e-8d9d-90fbc7030a5f",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--b4b539c2-d5c5-4ddd-bf4e-90a7e5dfced7",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -1983,9 +2025,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--0bffc280-f0fd-4f26-927f-9822f28aaf99",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--cf40ecf2-f325-40b0-bd4b-cdd35ad866fe",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "CISA KEV Alert: CVE-2026-123903 in Broadcom VMware vCenter Server Under Active Exploitation",
       "description": "Broadcom VMware vCenter Server is affected by CVE-2026-123903. Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory Service (vmdir). An unauthenticated remote attacker with network access to the affected service can bypass authentication and perform unauthorized privileged directory operations, potent...",
       "indicator_types": [
@@ -1993,7 +2035,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-123903']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -2010,9 +2052,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--5ff00906-0cbb-4542-857e-e57081e34bf0",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--e7449f69-7e97-4cb7-86fc-eedf6a2c611b",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -2024,9 +2066,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--f3d0a23e-d0a2-4ea9-9ffd-3728fe5ddc5a",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--4bf86764-e911-49a6-b508-7d5c4a59fdf6",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Russia accused of cyber attack on UK energy sector",
       "description": "Prime minister Andy Burnham has directly accused Russian intelligence services of conducting a major cyber attack against an unidentified target operating in the energy sector in what the UK is claiming as the first known direct strike against it by Russian state hackers. Speaking to reporters en route to the G20 summit \u2013 which is to take place at...",
       "indicator_types": [
@@ -2034,7 +2076,7 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/news/366655771/Russia-accused-of-cyber-attack-on-UK-energy-sector']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 75,
       "labels": [
         "Next"
@@ -2049,9 +2091,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--b9dc1228-11e6-4c40-a2cc-42bf896cb86d",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--65a6f675-7c8c-4894-bbdd-d24c7f2fe927",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -2063,9 +2105,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--deebec10-c979-4f20-b1c7-47dbd3f05a9a",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--bddc417d-6698-4577-a6b2-a9c524c9d1c3",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Shai-Hulud Returns, This Time Targeting AI Agents",
       "description": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.",
       "indicator_types": [
@@ -2073,7 +2115,7 @@
       ],
       "pattern": "[url:value = 'https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 75,
       "labels": [
         "Supply chain"
@@ -2088,9 +2130,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--f99c85d7-de0b-4a3c-9c40-e3632950ee2b",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--65d3868d-ae9e-494b-bfd0-e04a5293c7da",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Data from Local System / POS",
       "external_references": [
         {
@@ -2102,9 +2144,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--56995c38-4b9d-4ec2-b411-59643692fb0d",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "indicator--ed544ccf-2a33-47d5-8e38-baf03997de85",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Sanjay Poonen, CEO, Cohesity: The next frontier in cyber security is AI-powered resilience",
       "description": "Artificial intelligence (AI) is changing the cyber security landscape on two fronts: giving attackers more sophisticated tools to identify vulnerabilities, while also creating opportunities for organisations to strengthen their defences and extract greater value from enterprise data. For Sanjay Poonen, CEO and president of Cohesity , this convergen...",
       "indicator_types": [
@@ -2112,7 +2154,7 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/news/366655897/Sanjay-Poonen-CEO-Cohesity-The-next-frontier-in-cyber-security-is-AI-powered-resilience']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-17T19:30:41.713726+00:00",
+      "valid_from": "2026-12-17T23:04:55.992758+00:00",
       "confidence": 90,
       "labels": [
         "Next"
@@ -2127,9 +2169,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--326908b3-8bdd-4ea5-a2b4-7d936b8f4ad1",
-      "created": "2026-12-17T19:30:41.713726+00:00",
-      "modified": "2026-12-17T19:30:41.713726+00:00",
+      "id": "attack-pattern--a10a7d0e-7860-4b62-8433-ee13a4fe6468",
+      "created": "2026-12-17T23:04:55.992758+00:00",
+      "modified": "2026-12-17T23:04:55.992758+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
