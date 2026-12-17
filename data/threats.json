@@ -1,12 +1,107 @@
 [
   {
-    "id": "scraped-25",
+    "id": "scraped-45",
+    "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+    "date": "17 Dec 2026",
+    "_timestamp": 1797518959.0,
+    "is_new": true,
+    "is_flash": false,
+    "is_peak_trading": false,
+    "severity": "HIGH",
+    "subsector": "ecom",
+    "actor": null,
+    "cves": [],
+    "tags": [
+      "Supply chain"
+    ],
+    "mitre": "T1190 (Exploit Public-Facing Application)",
+    "mitre_id": "T1190",
+    "mitre_tactic": "Initial Access",
+    "mitre_name": "Exploit Public-Facing Application",
+    "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. A...",
+    "indicators": [
+      "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
+    ],
+    "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
+  },
+  {
+    "id": "cisa-kev-cve_2026_151754",
+    "title": "CISA KEV Alert: CVE-2026-151754 in Barracuda Networks Email Security Gateway (ESG) Under Active Exploitation",
+    "source": "CISA KEV Catalog",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-151754",
+    "date": "17 Dec 2026",
+    "_timestamp": 1797465600.0,
+    "is_new": true,
+    "is_flash": false,
+    "is_peak_trading": false,
+    "severity": "CRITICAL",
+    "subsector": "enterprise",
+    "actor": null,
+    "cves": [
+      "CVE-2026-151754"
+    ],
+    "tags": [
+      "CISA KEV",
+      "Active Exploit",
+      "CVE-2026-151754"
+    ],
+    "mitre": "T1190 (Exploit Public-Facing Application)",
+    "mitre_id": "T1190",
+    "mitre_tactic": "Initial Access",
+    "mitre_name": "Exploit Public-Facing Application",
+    "summary": "Barracuda Networks Email Security Gateway (ESG) is affected by CVE-2026-151754. Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access...",
+    "indicators": [
+      "CVE-2026-151754"
+    ],
+    "advisory": "Mandatory remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Check retail perimeter and server inventory for Email Security Gateway (ESG).",
+    "epss": {
+      "cve": "CVE-2026-151754",
+      "score": "1.1%",
+      "raw_score": 0.01145,
+      "percentile": "68.4%"
+    }
+  },
+  {
+    "id": "cisa-kev-cve_2026_154269",
+    "title": "CISA KEV Alert: CVE-2026-154269 in Drupal Core Under Active Exploitation",
+    "source": "CISA KEV Catalog",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-154269",
+    "date": "17 Dec 2026",
+    "_timestamp": 1797465600.0,
+    "is_new": true,
+    "is_flash": false,
+    "is_peak_trading": false,
+    "severity": "CRITICAL",
+    "subsector": "enterprise",
+    "actor": null,
+    "cves": [
+      "CVE-2026-154269"
+    ],
+    "tags": [
+      "CISA KEV",
+      "Active Exploit",
+      "CVE-2026-154269"
+    ],
+    "mitre": "T1190 (Exploit Public-Facing Application)",
+    "mitre_id": "T1190",
+    "mitre_tactic": "Initial Access",
+    "mitre_name": "Exploit Public-Facing Application",
+    "summary": "Drupal Core is affected by CVE-2026-154269. Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted...",
+    "indicators": [
+      "CVE-2026-154269"
+    ],
+    "advisory": "Mandatory remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Check retail perimeter and server inventory for Core."
+  },
+  {
+    "id": "scraped-27",
     "title": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
     "source": "The Register Security (UK)",
     "url": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253",
     "date": "17 Dec 2026",
     "_timestamp": 1797507780.0,
-    "is_new": true,
+    "is_new": false,
     "is_flash": false,
     "is_peak_trading": false,
     "severity": "HIGH",
@@ -27,7 +122,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-44",
+    "id": "scraped-46",
     "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
@@ -55,7 +150,7 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
-    "id": "scraped-45",
+    "id": "scraped-47",
     "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
@@ -91,7 +186,7 @@
     }
   },
   {
-    "id": "scraped-26",
+    "id": "scraped-28",
     "title": "Redis recovering after attackers creamed creds, boosted backups",
     "source": "The Register Security (UK)",
     "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
@@ -145,7 +240,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-46",
+    "id": "scraped-48",
     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
@@ -181,7 +276,7 @@
     }
   },
   {
-    "id": "scraped-27",
+    "id": "scraped-29",
     "title": "Critical Fortinet authentication bypass flaw under attack",
     "source": "The Register Security (UK)",
     "url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
@@ -217,7 +312,7 @@
     }
   },
   {
-    "id": "scraped-34",
+    "id": "scraped-35",
     "title": "Liverpool fans caught up in third-party breach",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/news/366655907/Liverpool-fans-caught-up-in-third-party-breach",
@@ -231,9 +326,9 @@
     "actor": null,
     "cves": [],
     "tags": [
-      "Retailers",
       "Supply chain",
-      "Retailer"
+      "Retailers",
+      "E-commerce"
     ],
     "mitre": "T1110 (Brute Force / Credential Stuffing)",
     "mitre_id": "T1110",
@@ -246,7 +341,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-28",
+    "id": "scraped-30",
     "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
     "source": "The Register Security (UK)",
     "url": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
@@ -273,7 +368,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-35",
+    "id": "scraped-36",
     "title": "More UK retailers swamped by wave of breaches",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/news/366655588/More-UK-retailers-swamped-by-wave-of-breaches",
@@ -288,7 +383,7 @@
     "cves": [],
     "tags": [
       "Ico",
-      "Retailer",
+      "Supply chain",
       "Cardholder"
     ],
     "mitre": "T1190 (Exploit Public-Facing Application)",
@@ -302,7 +397,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-47",
+    "id": "scraped-49",
     "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
@@ -351,8 +446,8 @@
     "subsector": "enterprise",
     "actor": null,
     "cves": [
-      "CVE-2026-142119",
-      "CVE-2026-123903"
+      "CVE-2026-123903",
+      "CVE-2026-142119"
     ],
     "tags": [
       "Global 0-Day",
@@ -375,43 +470,7 @@
     }
   },
   {
-    "id": "scraped-48",
-    "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-    "date": "16 Dec 2026",
-    "_timestamp": 1797400008.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "CRITICAL",
-    "subsector": "enterprise",
-    "actor": null,
-    "cves": [
-      "CVE-2026-123903"
-    ],
-    "tags": [
-      "Global 0-Day",
-      "Enterprise"
-    ],
-    "mitre": "T1190 (Exploit Public-Facing Application)",
-    "mitre_id": "T1190",
-    "mitre_tactic": "Initial Access",
-    "mitre_name": "Exploit Public-Facing Application",
-    "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-123903 (CVSS score: 9.8) - An improper authentic...",
-    "indicators": [
-      "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
-    ],
-    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately.",
-    "epss": {
-      "cve": "CVE-2026-123903",
-      "score": "85.6%",
-      "raw_score": 0.85561,
-      "percentile": "99.7%"
-    }
-  },
-  {
-    "id": "scraped-43",
+    "id": "scraped-44",
     "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
     "source": "Krebs on Security",
     "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
@@ -1253,7 +1312,7 @@
     }
   },
   {
-    "id": "scraped-29",
+    "id": "scraped-31",
     "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
     "source": "The Register Security (UK)",
     "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
@@ -1316,7 +1375,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-30",
+    "id": "scraped-32",
     "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
     "source": "The Register Security (UK)",
     "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
@@ -1344,7 +1403,7 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
-    "id": "scraped-31",
+    "id": "scraped-33",
     "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
     "source": "The Register Security (UK)",
     "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
@@ -1371,7 +1430,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-36",
+    "id": "scraped-37",
     "title": "Do your agents have the same privileged access as you?",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/opinion/Do-your-agents-have-the-same-privileges-access-as-you",
@@ -1385,8 +1444,8 @@
     "actor": null,
     "cves": [],
     "tags": [
-      "Account takeover",
-      "Credential stuffing"
+      "Credential stuffing",
+      "Account takeover"
     ],
     "mitre": "T1110 (Brute Force / Credential Stuffing)",
     "mitre_id": "T1110",
@@ -1399,34 +1458,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-49",
-    "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-    "date": "15 Dec 2026",
-    "_timestamp": 1797351763.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "HIGH",
-    "subsector": "ecom",
-    "actor": null,
-    "cves": [],
-    "tags": [
-      "Supply chain"
-    ],
-    "mitre": "T1190 (Exploit Public-Facing Application)",
-    "mitre_id": "T1190",
-    "mitre_tactic": "Initial Access",
-    "mitre_name": "Exploit Public-Facing Application",
-    "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration (CI) scripts and patch the repository's own log redactor to let the sto...",
-    "indicators": [
-      "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
-    ],
-    "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
-  },
-  {
-    "id": "scraped-32",
+    "id": "scraped-34",
     "title": "Data-grabbing grinches target Sainsbury's Christmas food orders",
     "source": "The Register Security (UK)",
     "url": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
@@ -1453,7 +1485,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-37",
+    "id": "scraped-38",
     "title": "Sainsbury’s latest UK business caught in Christmas cyber chaos",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/news/366655973/Sainsburys-latest-UK-business-caught-in-Christmas-cyber-chaos",
@@ -1467,9 +1499,9 @@
     "actor": null,
     "cves": [],
     "tags": [
-      "Loyalty",
       "Argos",
-      "Retail"
+      "Next",
+      "Loyalty"
     ],
     "mitre": "T1566 (Phishing / Courier Smishing)",
     "mitre_id": "T1566",
@@ -1482,7 +1514,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-38",
+    "id": "scraped-39",
     "title": "Inside Black Hat’s Network Operations Centre",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/news/366655862/Inside-Black-Hats-Network-Operations-Centre",
@@ -1510,7 +1542,7 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
-    "id": "scraped-39",
+    "id": "scraped-40",
     "title": "How Cloud First turned public sector resilience into lock-in",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/opinion/How-Cloud-First-turned-public-sector-resilience-into-lock-in",
@@ -1537,7 +1569,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-40",
+    "id": "scraped-41",
     "title": "BT announces UK’s first intercity quantum-secure connection",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/news/366655806/BT-announces-UKs-first-intercity-quantum-secure-connection",
@@ -1638,35 +1670,7 @@
     }
   },
   {
-    "id": "scraped-33",
-    "title": "'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source",
-    "source": "The Register Security (UK)",
-    "url": "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424",
-    "date": "14 Dec 2026",
-    "_timestamp": 1797266040.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "CRITICAL",
-    "subsector": "enterprise",
-    "actor": null,
-    "cves": [],
-    "tags": [
-      "Global 0-Day",
-      "Enterprise"
-    ],
-    "mitre": "T1110 (Brute Force / Credential Stuffing)",
-    "mitre_id": "T1110",
-    "mitre_tactic": "Credential Access",
-    "mitre_name": "Brute Force / Credential Stuffing",
-    "summary": "Predator spyware has been central to egregious digital privacy violations worldwide",
-    "indicators": [
-      "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424"
-    ],
-    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
-  },
-  {
-    "id": "scraped-41",
+    "id": "scraped-42",
     "title": "Russia accused of cyber attack on UK energy sector",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/news/366655771/Russia-accused-of-cyber-attack-on-UK-energy-sector",
@@ -1720,7 +1724,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-42",
+    "id": "scraped-43",
     "title": "Sanjay Poonen, CEO, Cohesity: The next frontier in cyber security is AI-powered resilience",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/news/366655897/Sanjay-Poonen-CEO-Cohesity-The-next-frontier-in-cyber-security-is-AI-powered-resilience",
