@@ -1,12 +1,103 @@
 [
   {
-    "id": "scraped-50",
+    "id": "scraped-43",
+    "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+    "date": "17 Dec 2026",
+    "_timestamp": 1797491655.0,
+    "is_new": true,
+    "is_flash": false,
+    "is_peak_trading": false,
+    "severity": "CRITICAL",
+    "subsector": "enterprise",
+    "actor": null,
+    "cves": [],
+    "tags": [
+      "Global 0-Day",
+      "Enterprise"
+    ],
+    "mitre": "T1190 (Exploit Public-Facing Application)",
+    "mitre_id": "T1190",
+    "mitre_tactic": "Initial Access",
+    "mitre_name": "Exploit Public-Facing Application",
+    "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed versions were released yesterday for the three supported branches and, a...",
+    "indicators": [
+      "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+    ],
+    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
+  },
+  {
+    "id": "scraped-44",
+    "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+    "date": "17 Dec 2026",
+    "_timestamp": 1797484582.0,
+    "is_new": true,
+    "is_flash": false,
+    "is_peak_trading": false,
+    "severity": "CRITICAL",
+    "subsector": "enterprise",
+    "actor": null,
+    "cves": [
+      "CVE-2026-142383"
+    ],
+    "tags": [
+      "Global 0-Day",
+      "Enterprise"
+    ],
+    "mitre": "T1110 (Brute Force / Credential Stuffing)",
+    "mitre_id": "T1110",
+    "mitre_tactic": "Credential Access",
+    "mitre_name": "Brute Force / Credential Stuffing",
+    "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as a...",
+    "indicators": [
+      "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+    ],
+    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately.",
+    "epss": {
+      "cve": "CVE-2026-142383",
+      "score": "2.5%",
+      "raw_score": 0.02469,
+      "percentile": "85.3%"
+    }
+  },
+  {
+    "id": "scraped-25",
+    "title": "Redis recovering after attackers creamed creds, boosted backups",
+    "source": "The Register Security (UK)",
+    "url": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
+    "date": "17 Dec 2026",
+    "_timestamp": 1797479764.0,
+    "is_new": true,
+    "is_flash": false,
+    "is_peak_trading": false,
+    "severity": "HIGH",
+    "subsector": "ecom",
+    "actor": null,
+    "cves": [],
+    "tags": [
+      "Supply chain"
+    ],
+    "mitre": "T1190 (Exploit Public-Facing Application)",
+    "mitre_id": "T1190",
+    "mitre_tactic": "Initial Access",
+    "mitre_name": "Exploit Public-Facing Application",
+    "summary": "Database outfit confident this didn’t escalate to a supply chain attack",
+    "indicators": [
+      "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186"
+    ],
+    "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
+  },
+  {
+    "id": "scraped-52",
     "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
     "source": "Dark Reading",
     "url": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
     "date": "16 Dec 2026",
     "_timestamp": 1797453500.0,
-    "is_new": true,
+    "is_new": false,
     "is_flash": false,
     "is_peak_trading": false,
     "severity": "HIGH",
@@ -27,44 +118,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "cisa-kev-cve_2026_145705",
-    "title": "CISA KEV Alert: CVE-2026-145705 in Microsoft Windows Under Active Exploitation",
-    "source": "CISA KEV Catalog",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145705",
-    "date": "16 Dec 2026",
-    "_timestamp": 1797379200.0,
-    "is_new": true,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "CRITICAL",
-    "subsector": "enterprise",
-    "actor": null,
-    "cves": [
-      "CVE-2026-145705"
-    ],
-    "tags": [
-      "CISA KEV",
-      "Active Exploit",
-      "CVE-2026-145705"
-    ],
-    "mitre": "T1190 (Exploit Public-Facing Application)",
-    "mitre_id": "T1190",
-    "mitre_tactic": "Initial Access",
-    "mitre_name": "Exploit Public-Facing Application",
-    "summary": "Microsoft Windows is affected by CVE-2026-145705. Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests. Required Remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD...",
-    "indicators": [
-      "CVE-2026-145705"
-    ],
-    "advisory": "Mandatory remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Check retail perimeter and server inventory for Windows.",
-    "epss": {
-      "cve": "CVE-2026-145705",
-      "score": "76.9%",
-      "raw_score": 0.76908,
-      "percentile": "99.6%"
-    }
-  },
-  {
-    "id": "scraped-42",
+    "id": "scraped-45",
     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
@@ -94,7 +148,7 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
-    "id": "scraped-25",
+    "id": "scraped-26",
     "title": "Critical Fortinet authentication bypass flaw under attack",
     "source": "The Register Security (UK)",
     "url": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
@@ -130,7 +184,7 @@
     }
   },
   {
-    "id": "scraped-32",
+    "id": "scraped-33",
     "title": "Liverpool fans caught up in third-party breach",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/news/366655907/Liverpool-fans-caught-up-in-third-party-breach",
@@ -159,7 +213,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-26",
+    "id": "scraped-27",
     "title": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
     "source": "The Register Security (UK)",
     "url": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
@@ -186,7 +240,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-33",
+    "id": "scraped-34",
     "title": "More UK retailers swamped by wave of breaches",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/news/366655588/More-UK-retailers-swamped-by-wave-of-breaches",
@@ -200,9 +254,9 @@
     "actor": null,
     "cves": [],
     "tags": [
+      "Marks & spencer",
       "Ico",
-      "Retail",
-      "Information commissioner"
+      "Sainsbury"
     ],
     "mitre": "T1190 (Exploit Public-Facing Application)",
     "mitre_id": "T1190",
@@ -215,7 +269,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-43",
+    "id": "scraped-46",
     "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
@@ -251,7 +305,7 @@
     }
   },
   {
-    "id": "scraped-53",
+    "id": "scraped-55",
     "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
@@ -279,7 +333,7 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
-    "id": "scraped-54",
+    "id": "scraped-56",
     "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
@@ -307,7 +361,7 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
-    "id": "scraped-55",
+    "id": "scraped-57",
     "title": "U.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog",
     "source": "Security Affairs",
     "url": "https://securityaffairs.com/205662/hacking/u-s-cisa-adds-onlyoffice-workspace-and-vmware-vcenter-server-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
@@ -344,7 +398,7 @@
     }
   },
   {
-    "id": "scraped-44",
+    "id": "scraped-47",
     "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
@@ -380,7 +434,7 @@
     }
   },
   {
-    "id": "scraped-41",
+    "id": "scraped-42",
     "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
     "source": "Krebs on Security",
     "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
@@ -1179,7 +1233,44 @@
     "advisory": "Mandatory remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Check retail perimeter and server inventory for Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software."
   },
   {
-    "id": "scraped-27",
+    "id": "cisa-kev-cve_2026_145705",
+    "title": "CISA KEV Alert: CVE-2026-145705 in Microsoft Windows Under Active Exploitation",
+    "source": "CISA KEV Catalog",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145705",
+    "date": "16 Dec 2026",
+    "_timestamp": 1797379200.0,
+    "is_new": false,
+    "is_flash": false,
+    "is_peak_trading": false,
+    "severity": "CRITICAL",
+    "subsector": "enterprise",
+    "actor": null,
+    "cves": [
+      "CVE-2026-145705"
+    ],
+    "tags": [
+      "CISA KEV",
+      "Active Exploit",
+      "CVE-2026-145705"
+    ],
+    "mitre": "T1190 (Exploit Public-Facing Application)",
+    "mitre_id": "T1190",
+    "mitre_tactic": "Initial Access",
+    "mitre_name": "Exploit Public-Facing Application",
+    "summary": "Microsoft Windows is affected by CVE-2026-145705. Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests. Required Remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD...",
+    "indicators": [
+      "CVE-2026-145705"
+    ],
+    "advisory": "Mandatory remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Check retail perimeter and server inventory for Windows.",
+    "epss": {
+      "cve": "CVE-2026-145705",
+      "score": "76.9%",
+      "raw_score": 0.76908,
+      "percentile": "99.6%"
+    }
+  },
+  {
+    "id": "scraped-28",
     "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
     "source": "The Register Security (UK)",
     "url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
@@ -1215,7 +1306,7 @@
     }
   },
   {
-    "id": "scraped-51",
+    "id": "scraped-53",
     "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
     "source": "Dark Reading",
     "url": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
@@ -1242,7 +1333,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-28",
+    "id": "scraped-29",
     "title": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
     "source": "The Register Security (UK)",
     "url": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
@@ -1270,7 +1361,7 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
-    "id": "scraped-29",
+    "id": "scraped-30",
     "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
     "source": "The Register Security (UK)",
     "url": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
@@ -1297,7 +1388,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-34",
+    "id": "scraped-35",
     "title": "Do your agents have the same privileged access as you?",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/opinion/Do-your-agents-have-the-same-privileges-access-as-you",
@@ -1311,8 +1402,8 @@
     "actor": null,
     "cves": [],
     "tags": [
-      "Credential stuffing",
-      "Account takeover"
+      "Account takeover",
+      "Credential stuffing"
     ],
     "mitre": "T1110 (Brute Force / Credential Stuffing)",
     "mitre_id": "T1110",
@@ -1325,7 +1416,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-45",
+    "id": "scraped-48",
     "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
@@ -1352,7 +1443,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-30",
+    "id": "scraped-31",
     "title": "Data-grabbing grinches target Sainsbury's Christmas food orders",
     "source": "The Register Security (UK)",
     "url": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
@@ -1379,7 +1470,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-46",
+    "id": "scraped-49",
     "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
@@ -1415,7 +1506,7 @@
     }
   },
   {
-    "id": "scraped-35",
+    "id": "scraped-36",
     "title": "Sainsbury’s latest UK business caught in Christmas cyber chaos",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/news/366655973/Sainsburys-latest-UK-business-caught-in-Christmas-cyber-chaos",
@@ -1429,9 +1520,9 @@
     "actor": null,
     "cves": [],
     "tags": [
+      "Marks & spencer",
       "Loyalty",
-      "Next",
-      "Argos"
+      "Sainsbury"
     ],
     "mitre": "T1566 (Phishing / Courier Smishing)",
     "mitre_id": "T1566",
@@ -1444,7 +1535,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-47",
+    "id": "scraped-50",
     "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
@@ -1480,7 +1571,7 @@
     }
   },
   {
-    "id": "scraped-36",
+    "id": "scraped-37",
     "title": "Inside Black Hat’s Network Operations Centre",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/news/366655862/Inside-Black-Hats-Network-Operations-Centre",
@@ -1508,7 +1599,7 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
-    "id": "scraped-56",
+    "id": "scraped-58",
     "title": "AI-Assisted Supply Chain Attack Hits Hundreds of Organizations Through DEUTZ Software",
     "source": "Security Affairs",
     "url": "https://securityaffairs.com/205569/ai/ai-assisted-supply-chain-attack-hits-hundreds-of-organizations-through-deutz-software.html",
@@ -1535,7 +1626,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-37",
+    "id": "scraped-38",
     "title": "How Cloud First turned public sector resilience into lock-in",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/opinion/How-Cloud-First-turned-public-sector-resilience-into-lock-in",
@@ -1562,7 +1653,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-38",
+    "id": "scraped-39",
     "title": "BT announces UK’s first intercity quantum-secure connection",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/news/366655806/BT-announces-UKs-first-intercity-quantum-secure-connection",
@@ -1663,7 +1754,7 @@
     }
   },
   {
-    "id": "scraped-31",
+    "id": "scraped-32",
     "title": "'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source",
     "source": "The Register Security (UK)",
     "url": "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424",
@@ -1691,7 +1782,7 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
-    "id": "scraped-39",
+    "id": "scraped-40",
     "title": "Russia accused of cyber attack on UK energy sector",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/news/366655771/Russia-accused-of-cyber-attack-on-UK-energy-sector",
@@ -1718,7 +1809,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-48",
+    "id": "scraped-51",
     "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
@@ -1746,7 +1837,7 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
-    "id": "scraped-52",
+    "id": "scraped-54",
     "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
     "source": "Dark Reading",
     "url": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
@@ -1773,35 +1864,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-49",
-    "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-    "date": "14 Dec 2026",
-    "_timestamp": 1797254193.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "CRITICAL",
-    "subsector": "enterprise",
-    "actor": null,
-    "cves": [],
-    "tags": [
-      "Global 0-Day",
-      "Enterprise"
-    ],
-    "mitre": "T1110 (Brute Force / Credential Stuffing)",
-    "mitre_id": "T1110",
-    "mitre_tactic": "Credential Access",
-    "mitre_name": "Brute Force / Credential Stuffing",
-    "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confirms it worked with Intellexa and says it stopped after learning of U.S....",
-    "indicators": [
-      "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html"
-    ],
-    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
-  },
-  {
-    "id": "scraped-40",
+    "id": "scraped-41",
     "title": "Sanjay Poonen, CEO, Cohesity: The next frontier in cyber security is AI-powered resilience",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/news/366655897/Sanjay-Poonen-CEO-Cohesity-The-next-frontier-in-cyber-security-is-AI-powered-resilience",
