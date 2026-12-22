@@ -1,5 +1,3 @@
-*TL;DR:* Active exploitation targeting edge FortiWeb WAFs and public Drupal platforms poses immediate perimeter risks to UK retail, with attackers establishing backdoors capable of surviving firmware updates.
-
-*Key Alert:* A critical FortiWeb flaw (CVE-2026-142383) is being actively exploited to bypass authentication and deploy persistent administrative backdoors across enterprise perimeters.
-
-*Priority Action:* Threat hunt for unauthorized administrative accounts and anomalous outbound traffic on FortiWeb appliances prior to patching, and immediately patch internet-facing Drupal JSON:API modules.
+*TL;DR:* Threat posture is CRITICAL following active zero-day exploitation and AI-assisted credential campaigns targeting enterprise perimeters.
+*Key Alert:* Storm-3429 is actively exploiting Ivanti integrations via Entra ID, posing immediate risks to UK retail corporate infrastructure.
+*Priority Action:* Immediately audit Entra ID service principals, review perimeter telemetry, and fast-track iOS and Ivanti patching.
