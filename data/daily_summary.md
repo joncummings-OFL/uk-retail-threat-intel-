@@ -1,3 +1,5 @@
-*TL;DR:* Threat posture is CRITICAL following active zero-day exploitation and AI-assisted credential campaigns targeting enterprise perimeters.
-*Key Alert:* Storm-3429 is actively exploiting Ivanti integrations via Entra ID, posing immediate risks to UK retail corporate infrastructure.
-*Priority Action:* Immediately audit Entra ID service principals, review perimeter telemetry, and fast-track iOS and Ivanti patching.
+*TL;DR:* Threat posture is elevated due to active zero-day exploitation targeting enterprise perimeter defenses. Newly observed vulnerabilities demand immediate defensive action.
+
+*Key Alert:* Critical Trellix HX appliance flaws are linked to active zero-day attacks, presenting severe initial access risks to our enterprise network perimeter.
+
+*Priority Action:* Instruct SecOps to immediately apply Trellix security patches and audit edge-device telemetry for unauthorized access indicators.
