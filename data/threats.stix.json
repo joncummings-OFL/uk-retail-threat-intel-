@@ -1,13 +1,93 @@
 {
   "type": "bundle",
-  "id": "bundle--1247bc97-01ea-47f7-9223-76b7db0420aa",
+  "id": "bundle--47c35e1b-383f-48de-ac64-90fb5c6f45f8",
   "objects": [
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--97ee4c31-3d1d-4703-8181-f91688206988",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "indicator--539c5722-0275-4825-beb4-24e66f252ec4",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
+      "name": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "description": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-23T14:56:59.734782+00:00",
+      "confidence": 90,
+      "labels": [
+        "Global 0-Day",
+        "Enterprise"
+      ],
+      "external_references": [
+        {
+          "source_name": "SecurityWeek",
+          "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--806bd867-1a4c-4fce-bf29-0ea020820152",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--84f9c2a2-cd5c-4672-8d31-cb69d1c5af78",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
+      "name": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "description": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in la...",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-23T14:56:59.734782+00:00",
+      "confidence": 90,
+      "labels": [
+        "Global 0-Day",
+        "Enterprise"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--42844790-8bc8-40eb-be98-40985ec5dd03",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--65cd2ac0-4997-4027-a2ac-0dc8610739fd",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
       "description": "The cybersecurity firm has patched three HX appliance flaws, but it\u2019s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
       "indicator_types": [
@@ -15,7 +95,7 @@
       ],
       "pattern": "[url:value = 'https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-23T07:14:45.576180+00:00",
+      "valid_from": "2026-12-23T14:56:59.734782+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -31,9 +111,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--5ad14a69-c8e5-4151-98d6-393e26cfc1dd",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "attack-pattern--a7ac915f-1064-469b-a57b-aa9b230d8816",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -45,9 +125,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--18b15d40-02bb-4833-aff1-7d40400fe36c",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "indicator--3542a92a-034c-4ca2-92db-b93f82c2270b",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
       "description": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
       "indicator_types": [
@@ -55,7 +135,7 @@
       ],
       "pattern": "[url:value = 'https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-23T07:14:45.576180+00:00",
+      "valid_from": "2026-12-23T14:56:59.734782+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -71,9 +151,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--06561483-95af-42dd-8e3b-b005c047bee6",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "attack-pattern--e4b0f1e4-dd8b-43a2-acdf-69a567f85ea8",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -85,9 +165,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--d923b004-ace5-42a7-af15-88ff11d606a2",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "indicator--fd625c22-34e2-4582-9a00-390d5a6c0742",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
       "description": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026...",
       "indicator_types": [
@@ -95,7 +175,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-23T07:14:45.576180+00:00",
+      "valid_from": "2026-12-23T14:56:59.734782+00:00",
       "confidence": 75,
       "labels": [
         "Account takeover"
@@ -110,9 +190,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--a93c12d9-6260-4818-a4a8-61e425bf6fba",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "attack-pattern--7365a324-00a8-4289-9669-7b4caecf02dc",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -124,9 +204,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--e305eb38-09ee-41f0-8a1f-853f250be833",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "indicator--c75d47a4-c46c-47f7-8d7c-4b69aba6235a",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
       "description": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential ste...",
       "indicator_types": [
@@ -134,7 +214,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-23T07:14:45.576180+00:00",
+      "valid_from": "2026-12-23T14:56:59.734782+00:00",
       "confidence": 75,
       "labels": [
         "Supply chain"
@@ -149,9 +229,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--162ab81a-3481-4764-b333-1ccf25dcf27e",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "attack-pattern--a0e938ae-72c8-4f39-85b0-281d04dd319c",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -163,9 +243,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--b3ab65cf-f1e6-4b98-a59c-e6f2a24b5ab1",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "indicator--859028b6-dc79-4f11-bd90-bf4176d1d645",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "AI Agents Target Over 130 Defense and Aerospace Organizations in Hacking Campaign",
       "description": "AI agents automate attacks on 130+ defense targets, while human operators set goals and oversee operations. AI agents are now carrying out much of the work in hacking campaigns against defense suppliers, from selecting targets to exploiting vulnerabilities and deciding what to do next. Four servers left exposed on the internet have revealed how the...",
       "indicator_types": [
@@ -173,7 +253,7 @@
       ],
       "pattern": "[url:value = 'https://securityaffairs.com/206169/hacking/ai-agents-target-over-130-defense-and-aerospace-organizations-in-hacking-campaign.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-23T07:14:45.576180+00:00",
+      "valid_from": "2026-12-23T14:56:59.734782+00:00",
       "confidence": 75,
       "labels": [
         "Next"
@@ -188,9 +268,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--0790c8b4-5b3d-4f8e-8631-29cc12490a3b",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "attack-pattern--c6caed7b-8b66-4166-bbc4-195676b0e8de",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -202,9 +282,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--18d653da-9e72-418c-8649-46fc2e020087",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "indicator--b2e093a0-ed99-4289-af78-69a34c223a5b",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Apple wraps up another iPhone zero-day just in time for Christmas",
       "description": "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape",
       "indicator_types": [
@@ -212,7 +292,7 @@
       ],
       "pattern": "[url:value = 'https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-23T07:14:45.576180+00:00",
+      "valid_from": "2026-12-23T14:56:59.734782+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -228,9 +308,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--c76b91c9-058e-420e-b8ee-b1c08f0a1739",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "attack-pattern--a4688926-c793-4f68-9e08-5c054abefe62",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -242,9 +322,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--77dbb907-7a39-4ff8-becf-7d94f3998d04",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "indicator--8c16e45a-0a3c-4b7b-ac6a-ad9ddad2b188",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Apple Fixes Exploited iPhone Zero-Day and Serious TLS Security Flaw",
       "description": "Apple fixes an exploited iPhone zero-day, a serious TLS certificate validation flaw and a recurring Private Relay IP leak. Apple released new versions of iOS and iPadOS to address a security flaw it says attackers may have already used in sophisticated attacks. The bug, CVE-2026-145459, carries a CVSS score of 7.0 and lives in MobileBackup. [\u2026]",
       "indicator_types": [
@@ -252,7 +332,7 @@
       ],
       "pattern": "[url:value = 'https://securityaffairs.com/206148/hacking/apple-fixes-exploited-iphone-zero-day-and-serious-tls-security-flaw.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-23T07:14:45.576180+00:00",
+      "valid_from": "2026-12-23T14:56:59.734782+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -268,9 +348,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--7f56ecb5-483a-4d1f-8a5b-1619e8bc0df7",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "attack-pattern--68227e55-b6d6-491a-9ae4-573be79c2b52",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -282,9 +362,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--76e52d81-55fd-4e91-8f65-19374f995456",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "indicator--b8c4d4db-3d81-4651-a785-e924e7ee24dd",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
       "description": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
       "indicator_types": [
@@ -292,7 +372,7 @@
       ],
       "pattern": "[url:value = 'https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-23T07:14:45.576180+00:00",
+      "valid_from": "2026-12-23T14:56:59.734782+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -308,9 +388,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--f5fe67b6-bc25-4a78-b991-a985e3207488",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "attack-pattern--e89edfb1-f8a9-4438-a84c-679b43b660c1",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -322,49 +402,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--88138cd8-eb54-4155-9485-6f80bace1833",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
-      "name": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
-      "description": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek .",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-23T07:14:45.576180+00:00",
-      "confidence": 90,
-      "labels": [
-        "Global 0-Day",
-        "Enterprise"
-      ],
-      "external_references": [
-        {
-          "source_name": "SecurityWeek",
-          "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--bfd23eee-4b6a-470f-a8fd-aa9932c69fcc",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--b7906067-bcdc-4c4a-8690-468a5e78fc47",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "indicator--a0e1e5d6-fa65-4836-bc83-e60cf1aced79",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Top 10 cyber crime stories of 2026",
       "description": "Jaguar Land Rover, Marks & Spencer, the NHS, the British Library, Royal Mail \u2013 the past few years have seen a plethora of cyber attacks and associated cyber criminality affecting some of the UK\u2019s most well-known organisations. It is arguably fair to say that 2026 saw fewer incidents of this nature, but that is not to say for one second that the thr...",
       "indicator_types": [
@@ -372,7 +412,7 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/news/366655726/Top-10-cyber-crime-stories-of-2026']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-23T07:14:45.576180+00:00",
+      "valid_from": "2026-12-23T14:56:59.734782+00:00",
       "confidence": 90,
       "labels": [
         "Actor: Scattered Spider",
@@ -389,9 +429,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--0814f1b7-0209-4ed6-bda7-36bbb74fec47",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "attack-pattern--8124715b-3eab-4ba0-8206-5da8aa8d25ca",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Data Encrypted for Impact",
       "external_references": [
         {
@@ -403,9 +443,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--5d0fa24f-ad28-48b4-8f8f-f84347595fbd",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "indicator--11ec7ebc-12e7-4482-b1a8-b40fc9d4166f",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
       "description": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said...",
       "indicator_types": [
@@ -413,7 +453,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-23T07:14:45.576180+00:00",
+      "valid_from": "2026-12-23T14:56:59.734782+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -429,9 +469,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--9ef12f3e-ca2d-4612-afba-93982d355d0d",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "attack-pattern--52130302-d8cb-4618-bda6-35975f675ac2",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -443,9 +483,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--91582bc3-6d59-4e8e-83f3-5e797fe627f8",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "indicator--77ac8077-e7f9-4198-92ee-636abe51e08a",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
       "description": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429. \"The activity involved unauthorized access and use...",
       "indicator_types": [
@@ -453,7 +493,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-23T07:14:45.576180+00:00",
+      "valid_from": "2026-12-23T14:56:59.734782+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -469,9 +509,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--27a5cb23-b8cb-4038-b977-3ac8377a4792",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "attack-pattern--2a60e17f-99da-4c90-a5ee-55f779bc3870",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -483,9 +523,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--1f4fd683-fe50-45fc-9b52-e040c20c5677",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "indicator--6d5438da-0614-4258-bb03-8258a67cd00d",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "CISA KEV Alert: CVE-2026-138442 in ServiceNow ServiceNow AI Platform Under Active Exploitation",
       "description": "ServiceNow ServiceNow AI Platform is affected by CVE-2026-138442. ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (\u201cunsafe reflection\u201d) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. Required Remedia...",
       "indicator_types": [
@@ -493,7 +533,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-23T07:14:45.576180+00:00",
+      "valid_from": "2026-12-23T14:56:59.734782+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -510,9 +550,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--66222661-31e7-451b-9a84-fa27808bc280",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "attack-pattern--838535b5-f457-4f12-9ad3-2483b88ef4f5",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -524,9 +564,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--c8c4ac24-5e59-4501-8942-f904837367a0",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "indicator--57df05dc-54c0-42cb-bbdc-23276152ef10",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "CISA KEV Alert: CVE-2026-145459 in Apple iOS and iPadOS Under Active Exploitation",
       "description": "Apple iOS and iPadOS is affected by CVE-2026-145459. Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution. Required Remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s...",
       "indicator_types": [
@@ -534,7 +574,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145459']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-23T07:14:45.576180+00:00",
+      "valid_from": "2026-12-23T14:56:59.734782+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -551,9 +591,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--571cbfa6-58b4-49cb-b7bc-f2adec9147c8",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "attack-pattern--021140b5-08a1-4a37-91ba-d1d5cb972b3d",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -565,9 +605,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--4b67b61e-4d4b-4033-b7b6-4bea64e2d7bc",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "indicator--017d817f-3d85-4e62-a2ad-278ed25d5eec",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Apache patches max-severity Traffic Server bugs that could expose protected resources",
       "description": "Apache fixes 39 Traffic Server flaws, including two CVSS 10.0 vulnerabilities, and urges users to upgrade to patched versions. Apache patched 39 vulnerabilities in Traffic Server, and two of them received a maximum score of 10. Five carry the vendor\u2019s \u201cimportant\u201d label, 33 are moderate, and one is low. Apache Traffic Server (ATS) is an [\u2026]",
       "indicator_types": [
@@ -575,7 +615,7 @@
       ],
       "pattern": "[url:value = 'https://securityaffairs.com/206122/security/apache-patches-max-severity-traffic-server-bugs-that-could-expose-protected-resources.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-23T07:14:45.576180+00:00",
+      "valid_from": "2026-12-23T14:56:59.734782+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -591,9 +631,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--e1313c45-6f2e-469c-96fe-3a23cf648625",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "attack-pattern--81dc6121-89b2-465e-9e73-dc7c1614f26b",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -605,9 +645,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--cda25931-ce09-4ca1-86ca-9317c3b4ef4b",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "indicator--cbd9cb45-5a88-452a-9f2b-1d18edc0ba2a",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
       "description": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm...",
       "indicator_types": [
@@ -615,7 +655,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-23T07:14:45.576180+00:00",
+      "valid_from": "2026-12-23T14:56:59.734782+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -631,9 +671,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--f0b8f5f1-e0a9-478e-892e-1983663d29b8",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "attack-pattern--e8b6572f-801d-4dfc-a48b-9350832a0763",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -645,9 +685,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--61ab6887-0685-4236-929a-1b49063e06f8",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "indicator--c3786ade-b3c7-47f1-9d0d-74491556ec5b",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
       "description": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A cod...",
       "indicator_types": [
@@ -655,7 +695,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-23T07:14:45.576180+00:00",
+      "valid_from": "2026-12-23T14:56:59.734782+00:00",
       "confidence": 75,
       "labels": [
         "Supply chain"
@@ -670,9 +710,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--f3b04bcc-b93e-45ba-9827-c1a13beda656",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "attack-pattern--63c6c288-c0f3-438a-8011-dc375ec9f8b7",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -684,9 +724,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--8d8f7a3c-cea5-4216-b986-7bb9deec113a",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "indicator--ce9b73a3-f698-426e-a141-f4436bca92b8",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Eurostar warns customers after cyber attack",
       "description": "Eurostar has warned customers to be vigilant when receiving unexpected emails, text messages and calls following a data security incident related to a third-party app. The rail operator said, following the cyber attack on 17 December, that it took \u201cimmediate action to contain\u201d the incident. The company\u2019s cyber security team has launched an investig...",
       "indicator_types": [
@@ -694,11 +734,11 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/news/366656132/Eurostar-warns-customers-after-cyber-attack']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-23T07:14:45.576180+00:00",
+      "valid_from": "2026-12-23T14:56:59.734782+00:00",
       "confidence": 90,
       "labels": [
-        "Sainsbury",
         "Retailer",
+        "Sainsbury",
         "Retailers"
       ],
       "external_references": [
@@ -711,87 +751,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--3025c12b-4e8b-4efd-92a8-641748f0eebb",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
-      "name": "Brute Force / Credential Stuffing",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1110"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--f61a8290-38cc-4f11-a2a6-6770902b930b",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
-      "name": "DarkSword iPhone Exploit Kit Hid on Lavazza\u2019s Websites. Volvo May Be Next",
-      "description": "An iPhone exploit kit infected 30 Lavazza country websites and other sites, targeting devices running iOS versions older than 26. An iPhone exploit kit was found on 30 Lavazza country websites and at least 10 other company websites in Europe, the US and India. It targeted iPhones and iPads running versions older than iOS 26, [\u2026]",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://securityaffairs.com/206058/malware/darksword-iphone-exploit-kit-hid-on-lavazzas-websites-volvo-may-be-next.html']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-23T07:14:45.576180+00:00",
-      "confidence": 75,
-      "labels": [
-        "Next"
-      ],
-      "external_references": [
-        {
-          "source_name": "Security Affairs",
-          "url": "https://securityaffairs.com/206058/malware/darksword-iphone-exploit-kit-hid-on-lavazzas-websites-volvo-may-be-next.html"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--966fc9ee-958a-4f6d-ab0f-370c7d49d802",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
-      "name": "Supply Chain Compromise",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1195"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--bd0ff3bd-29c4-41b9-9975-aff5802bbbcb",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
-      "name": "Hire AI agents like you hire staff members",
-      "description": "At the end of 2026, AI is the \u2018teenager on the block\u2019: old enough to be cocky, yet not mature enough to be fully trusted. People ask me about AI agents all the time. Friends outside our industry want to know what an AI agent actually is. Business leaders want to know what agents can do for their business and whether they can trust them with it. Sec...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://www.computerweekly.com/opinion/Hire-AI-agents-like-you-hire-staff-members']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-23T07:14:45.576180+00:00",
-      "confidence": 75,
-      "labels": [
-        "Next"
-      ],
-      "external_references": [
-        {
-          "source_name": "Computer Weekly Security (UK)",
-          "url": "https://www.computerweekly.com/opinion/Hire-AI-agents-like-you-hire-staff-members"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--6679abaf-0ff5-44d0-b07f-a015e18c59f4",
-      "created": "2026-12-23T07:14:45.576180+00:00",
-      "modified": "2026-12-23T07:14:45.576180+00:00",
+      "id": "attack-pattern--2c0cae72-a708-4fb2-8739-30dee1de9d40",
+      "created": "2026-12-23T14:56:59.734782+00:00",
+      "modified": "2026-12-23T14:56:59.734782+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
