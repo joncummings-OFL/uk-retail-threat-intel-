@@ -1,6 +1,33 @@
 [
   {
-    "id": "scraped-13",
+    "id": "scraped-11",
+    "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "date": "25 Dec 2026",
+    "_timestamp": 1798190138.0,
+    "is_new": true,
+    "is_flash": false,
+    "is_peak_trading": false,
+    "severity": "HIGH",
+    "subsector": "ecom",
+    "actor": null,
+    "cves": [],
+    "tags": [
+      "Next"
+    ],
+    "mitre": "T1190 (Exploit Public-Facing Application)",
+    "mitre_id": "T1190",
+    "mitre_tactic": "Initial Access",
+    "mitre_name": "Exploit Public-Facing Application",
+    "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a...",
+    "indicators": [
+      "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+    ],
+    "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
+  },
+  {
+    "id": "scraped-12",
     "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
@@ -28,7 +55,7 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
-    "id": "scraped-14",
+    "id": "scraped-13",
     "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
@@ -55,7 +82,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-9",
+    "id": "scraped-7",
     "title": "ICO failed to halt child benefit fiasco despite known failures",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/news/366656119/ICO-failed-to-halt-child-benefit-fiasco-despite-known-failures",
@@ -83,7 +110,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-20",
+    "id": "scraped-17",
     "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
@@ -111,7 +138,7 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
-    "id": "scraped-15",
+    "id": "scraped-14",
     "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
@@ -141,13 +168,13 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately.",
     "epss": {
       "cve": "CVE-2026-107101",
-      "score": "0.7%",
-      "raw_score": 0.00699,
-      "percentile": "55.0%"
+      "score": "0.8%",
+      "raw_score": 0.00808,
+      "percentile": "58.8%"
     }
   },
   {
-    "id": "scraped-21",
+    "id": "scraped-18",
     "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
@@ -175,7 +202,7 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
-    "id": "scraped-10",
+    "id": "scraped-8",
     "title": "Top 10 cyber security stories of 2026",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/news/366655858/Top-10-cyber-security-stories-of-2026",
@@ -202,7 +229,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-22",
+    "id": "scraped-19",
     "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
@@ -230,7 +257,7 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
-    "id": "scraped-16",
+    "id": "scraped-15",
     "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
     "source": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
@@ -254,34 +281,6 @@
     "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way back in. The company matched key IDs recorded in la...",
     "indicators": [
       "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
-    ],
-    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
-  },
-  {
-    "id": "scraped-23",
-    "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-    "source": "SecurityWeek",
-    "url": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-    "date": "23 Dec 2026",
-    "_timestamp": 1798008442.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "CRITICAL",
-    "subsector": "enterprise",
-    "actor": null,
-    "cves": [],
-    "tags": [
-      "Global 0-Day",
-      "Enterprise"
-    ],
-    "mitre": "T1190 (Exploit Public-Facing Application)",
-    "mitre_id": "T1190",
-    "mitre_tactic": "Initial Access",
-    "mitre_name": "Exploit Public-Facing Application",
-    "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
-    "indicators": [
-      "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
     ],
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
@@ -317,9 +316,9 @@
     "advisory": "Mandatory remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Check retail perimeter and server inventory for CatDV.",
     "epss": {
       "cve": "CVE-2026-156442",
-      "score": "0.9%",
-      "raw_score": 0.00868,
-      "percentile": "60.7%"
+      "score": "1.1%",
+      "raw_score": 0.01143,
+      "percentile": "68.5%"
     }
   },
   {
@@ -354,9 +353,9 @@
     "advisory": "Mandatory remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Check retail perimeter and server inventory for CatDV.",
     "epss": {
       "cve": "CVE-2026-156441",
-      "score": "1.4%",
-      "raw_score": 0.01404,
-      "percentile": "74.2%"
+      "score": "1.6%",
+      "raw_score": 0.01624,
+      "percentile": "77.6%"
     }
   },
   {
@@ -391,9 +390,9 @@
     "advisory": "Mandatory remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Check retail perimeter and server inventory for Movable Type.",
     "epss": {
       "cve": "CVE-2026-125615",
-      "score": "74.6%",
-      "raw_score": 0.74634,
-      "percentile": "99.5%"
+      "score": "82.5%",
+      "raw_score": 0.8246,
+      "percentile": "99.7%"
     }
   },
   {
@@ -428,13 +427,13 @@
     "advisory": "Mandatory remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Check retail perimeter and server inventory for Movable Type.",
     "epss": {
       "cve": "CVE-2026-144980",
-      "score": "1.2%",
-      "raw_score": 0.01172,
-      "percentile": "69.3%"
+      "score": "1.3%",
+      "raw_score": 0.01298,
+      "percentile": "72.1%"
     }
   },
   {
-    "id": "scraped-19",
+    "id": "scraped-16",
     "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
     "source": "Dark Reading",
     "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
@@ -462,117 +461,7 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
-    "id": "scraped-17",
-    "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
-    "date": "22 Dec 2026",
-    "_timestamp": 1797960680.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "HIGH",
-    "subsector": "ecom",
-    "actor": null,
-    "cves": [],
-    "tags": [
-      "Account takeover"
-    ],
-    "mitre": "T1110 (Brute Force / Credential Stuffing)",
-    "mitre_id": "T1110",
-    "mitre_tactic": "Credential Access",
-    "mitre_name": "Brute Force / Credential Stuffing",
-    "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026...",
-    "indicators": [
-      "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
-    ],
-    "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
-  },
-  {
-    "id": "scraped-18",
-    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-    "date": "22 Dec 2026",
-    "_timestamp": 1797951218.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "HIGH",
-    "subsector": "ecom",
-    "actor": null,
-    "cves": [],
-    "tags": [
-      "Supply chain"
-    ],
-    "mitre": "T1190 (Exploit Public-Facing Application)",
-    "mitre_id": "T1190",
-    "mitre_tactic": "Initial Access",
-    "mitre_name": "Exploit Public-Facing Application",
-    "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential ste...",
-    "indicators": [
-      "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
-    ],
-    "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
-  },
-  {
-    "id": "scraped-7",
-    "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
-    "source": "The Register Security (UK)",
-    "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
-    "date": "22 Dec 2026",
-    "_timestamp": 1797941888.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "CRITICAL",
-    "subsector": "enterprise",
-    "actor": null,
-    "cves": [],
-    "tags": [
-      "Global 0-Day",
-      "Enterprise"
-    ],
-    "mitre": "T1190 (Exploit Public-Facing Application)",
-    "mitre_id": "T1190",
-    "mitre_tactic": "Initial Access",
-    "mitre_name": "Exploit Public-Facing Application",
-    "summary": "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape",
-    "indicators": [
-      "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
-    ],
-    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
-  },
-  {
-    "id": "scraped-8",
-    "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
-    "source": "The Register Security (UK)",
-    "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
-    "date": "22 Dec 2026",
-    "_timestamp": 1797938760.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "CRITICAL",
-    "subsector": "enterprise",
-    "actor": null,
-    "cves": [],
-    "tags": [
-      "Global 0-Day",
-      "Enterprise"
-    ],
-    "mitre": "T1190 (Exploit Public-Facing Application)",
-    "mitre_id": "T1190",
-    "mitre_tactic": "Initial Access",
-    "mitre_name": "Exploit Public-Facing Application",
-    "summary": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
-    "indicators": [
-      "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108"
-    ],
-    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
-  },
-  {
-    "id": "scraped-11",
+    "id": "scraped-9",
     "title": "Top 10 cyber crime stories of 2026",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/news/366655726/Top-10-cyber-crime-stories-of-2026",
@@ -632,9 +521,9 @@
     "advisory": "Mandatory remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Check retail perimeter and server inventory for ServiceNow AI Platform.",
     "epss": {
       "cve": "CVE-2026-138442",
-      "score": "2.8%",
-      "raw_score": 0.02836,
-      "percentile": "87.5%"
+      "score": "3.1%",
+      "raw_score": 0.03128,
+      "percentile": "88.6%"
     }
   },
   {
@@ -669,13 +558,13 @@
     "advisory": "Mandatory remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines. Check retail perimeter and server inventory for iOS and iPadOS.",
     "epss": {
       "cve": "CVE-2026-145459",
-      "score": "0.6%",
-      "raw_score": 0.00574,
-      "percentile": "49.0%"
+      "score": "1.8%",
+      "raw_score": 0.01835,
+      "percentile": "80.2%"
     }
   },
   {
-    "id": "scraped-12",
+    "id": "scraped-10",
     "title": "Eurostar warns customers after cyber attack",
     "source": "Computer Weekly Security (UK)",
     "url": "https://www.computerweekly.com/news/366656132/Eurostar-warns-customers-after-cyber-attack",
@@ -689,8 +578,8 @@
     "actor": null,
     "cves": [],
     "tags": [
-      "Sainsbury",
       "Retailer",
+      "Sainsbury",
       "Retailers"
     ],
     "mitre": "T1110 (Brute Force / Credential Stuffing)",
