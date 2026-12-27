@@ -6,7 +6,7 @@
     "url": "https://www.computerweekly.com/opinion/AI-is-brilliant-at-spotting-patterns-Thats-why-I-trust-the-locks-that-have-none",
     "date": "27 Dec 2026",
     "_timestamp": 1798376340.0,
-    "is_new": true,
+    "is_new": false,
     "is_flash": false,
     "is_peak_trading": false,
     "severity": "HIGH",
@@ -14,8 +14,8 @@
     "actor": null,
     "cves": [],
     "tags": [
-      "Retailer",
-      "Next"
+      "Next",
+      "Retailer"
     ],
     "mitre": "T1110 (Brute Force / Credential Stuffing)",
     "mitre_id": "T1110",
@@ -42,8 +42,8 @@
     "actor": null,
     "cves": [],
     "tags": [
-      "Checkout",
-      "Retailer"
+      "Retailer",
+      "Checkout"
     ],
     "mitre": "T1056.004 (Web Skimming (Magecart))",
     "mitre_id": "T1056.004",
@@ -152,8 +152,8 @@
     "actor": null,
     "cves": [],
     "tags": [
-      "Ico",
-      "Information commissioner"
+      "Information commissioner",
+      "Ico"
     ],
     "mitre": "T1110 (Brute Force / Credential Stuffing)",
     "mitre_id": "T1110",
@@ -166,7 +166,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-14",
+    "id": "scraped-13",
     "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
@@ -230,7 +230,7 @@
     }
   },
   {
-    "id": "scraped-15",
+    "id": "scraped-14",
     "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
@@ -285,7 +285,7 @@
     "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
   },
   {
-    "id": "scraped-16",
+    "id": "scraped-15",
     "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
@@ -459,33 +459,5 @@
       "raw_score": 0.01298,
       "percentile": "72.1%"
     }
-  },
-  {
-    "id": "scraped-13",
-    "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-    "source": "Dark Reading",
-    "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-    "date": "22 Dec 2026",
-    "_timestamp": 1797967326.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "CRITICAL",
-    "subsector": "enterprise",
-    "actor": null,
-    "cves": [],
-    "tags": [
-      "Global 0-Day",
-      "Enterprise"
-    ],
-    "mitre": "T1190 (Exploit Public-Facing Application)",
-    "mitre_id": "T1190",
-    "mitre_tactic": "Initial Access",
-    "mitre_name": "Exploit Public-Facing Application",
-    "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
-    "indicators": [
-      "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages"
-    ],
-    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   }
 ]
