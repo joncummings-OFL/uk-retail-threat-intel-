@@ -6,8 +6,8 @@
     "url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
     "date": "28 Dec 2026",
     "_timestamp": 1798477239.0,
-    "is_new": true,
-    "is_flash": true,
+    "is_new": false,
+    "is_flash": false,
     "is_peak_trading": false,
     "severity": "CRITICAL",
     "subsector": "enterprise",
@@ -28,13 +28,41 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
+    "id": "scraped-8",
+    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+    "source": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+    "date": "28 Dec 2026",
+    "_timestamp": 1798431380.0,
+    "is_new": false,
+    "is_flash": false,
+    "is_peak_trading": false,
+    "severity": "CRITICAL",
+    "subsector": "enterprise",
+    "actor": null,
+    "cves": [],
+    "tags": [
+      "Global 0-Day",
+      "Enterprise"
+    ],
+    "mitre": "T1190 (Exploit Public-Facing Application)",
+    "mitre_id": "T1190",
+    "mitre_tactic": "Initial Access",
+    "mitre_name": "Exploit Public-Facing Application",
+    "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider pa...",
+    "indicators": [
+      "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+    ],
+    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
+  },
+  {
     "id": "cisa-kev-cve_2026_152654",
     "title": "CISA KEV Alert: CVE-2026-152654 in SonicWall SMA1000 Appliances Under Active Exploitation",
     "source": "CISA KEV Catalog",
     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152654",
     "date": "28 Dec 2026",
     "_timestamp": 1798416000.0,
-    "is_new": true,
+    "is_new": false,
     "is_flash": false,
     "is_peak_trading": false,
     "severity": "CRITICAL",
@@ -71,7 +99,7 @@
     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139968",
     "date": "28 Dec 2026",
     "_timestamp": 1798416000.0,
-    "is_new": true,
+    "is_new": false,
     "is_flash": false,
     "is_peak_trading": false,
     "severity": "CRITICAL",
@@ -108,7 +136,7 @@
     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155261",
     "date": "28 Dec 2026",
     "_timestamp": 1798416000.0,
-    "is_new": true,
+    "is_new": false,
     "is_flash": false,
     "is_peak_trading": false,
     "severity": "CRITICAL",
@@ -137,34 +165,6 @@
       "raw_score": 0.00584,
       "percentile": "49.3%"
     }
-  },
-  {
-    "id": "scraped-8",
-    "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-    "date": "28 Dec 2026",
-    "_timestamp": 1798431380.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "CRITICAL",
-    "subsector": "enterprise",
-    "actor": null,
-    "cves": [],
-    "tags": [
-      "Global 0-Day",
-      "Enterprise"
-    ],
-    "mitre": "T1190 (Exploit Public-Facing Application)",
-    "mitre_id": "T1190",
-    "mitre_tactic": "Initial Access",
-    "mitre_name": "Exploit Public-Facing Application",
-    "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider pa...",
-    "indicators": [
-      "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
-    ],
-    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
     "id": "scraped-4",
@@ -209,8 +209,8 @@
     "actor": null,
     "cves": [],
     "tags": [
-      "Checkout",
-      "Retailer"
+      "Retailer",
+      "Checkout"
     ],
     "mitre": "T1056.004 (Web Skimming (Magecart))",
     "mitre_id": "T1056.004",

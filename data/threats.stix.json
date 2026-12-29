@@ -1,13 +1,13 @@
 {
   "type": "bundle",
-  "id": "bundle--dee4423d-37e3-4f85-8f45-bd1a79408552",
+  "id": "bundle--2ca999f1-b867-4629-aa0b-67d6bd93db96",
   "objects": [
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--f9168d77-1456-4124-93a5-a95dc3f3c688",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "indicator--feb695ab-3d8e-4c76-8895-f7cc77be3c68",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "\u26a1 Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
       "description": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on softwa...",
       "indicator_types": [
@@ -15,7 +15,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-28T20:58:44.864407+00:00",
+      "valid_from": "2026-12-29T03:34:16.234252+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -31,9 +31,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--b08bb9bc-9a2b-4567-b3c9-7055e8e2e24e",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "attack-pattern--fe7b4e5c-d7b0-4d34-b834-184cdd2dc2eb",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -45,9 +45,49 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--36959e5e-77b7-4240-b0d8-6423f4d6d614",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "indicator--b0d1cf12-d62d-4590-a94c-39b67f7dd7b6",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
+      "name": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "description": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider pa...",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[url:value = 'https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-29T03:34:16.234252+00:00",
+      "confidence": 90,
+      "labels": [
+        "Global 0-Day",
+        "Enterprise"
+      ],
+      "external_references": [
+        {
+          "source_name": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--57875838-8107-4d75-8c73-b5cca9fe100f",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
+      "name": "Exploit Public-Facing Application",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b4cdd2f0-a8a7-42ff-8531-ae23203522ad",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "CISA KEV Alert: CVE-2026-152654 in SonicWall SMA1000 Appliances Under Active Exploitation",
       "description": "SonicWall SMA1000 Appliances is affected by CVE-2026-152654. SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settin...",
       "indicator_types": [
@@ -55,7 +95,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152654']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-28T20:58:44.864407+00:00",
+      "valid_from": "2026-12-29T03:34:16.234252+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -72,9 +112,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--013f5594-7059-400e-a5cf-4218098ee5d2",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "attack-pattern--5b6c538d-914c-4730-811a-86358de40d61",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -86,9 +126,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--b2794536-c149-42bb-add4-d7af408ef3ec",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "indicator--3d816702-82b3-4915-90c5-ba4469a2a7d4",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "CISA KEV Alert: CVE-2026-139968 in Six Apart Movable Type Under Active Exploitation",
       "description": "Six Apart Movable Type is affected by CVE-2026-139968. Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code. Required Remediation: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates...",
       "indicator_types": [
@@ -96,7 +136,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139968']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-28T20:58:44.864407+00:00",
+      "valid_from": "2026-12-29T03:34:16.234252+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -113,9 +153,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--c08cde63-a37d-493c-909d-2b6245afc750",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "attack-pattern--de46eb8b-9c4f-4ada-9204-b1b655b19579",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -127,9 +167,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--f0595f47-ceb3-4706-9e6d-9b7864aabdb4",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "indicator--aeafde60-63c6-4e22-8ad2-43fb5990df31",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "CISA KEV Alert: CVE-2026-155261 in Rocket Software Rocket Terminal Emulator Under Active Exploitation",
       "description": "Rocket Software Rocket Terminal Emulator is affected by CVE-2026-155261. Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to a...",
       "indicator_types": [
@@ -137,7 +177,7 @@
       ],
       "pattern": "[url:value = 'https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155261']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-28T20:58:44.864407+00:00",
+      "valid_from": "2026-12-29T03:34:16.234252+00:00",
       "confidence": 90,
       "labels": [
         "CISA KEV",
@@ -154,9 +194,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--9ce80330-ee59-46db-be08-3fa8d9417c1a",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "attack-pattern--3da9aa2b-1ab9-425b-a724-535f00ae6ab3",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -168,49 +208,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--70b94c3d-30ee-49c1-9211-88d2854f3e8d",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
-      "name": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "description": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider pa...",
-      "indicator_types": [
-        "malicious-activity"
-      ],
-      "pattern": "[url:value = 'https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html']",
-      "pattern_type": "stix",
-      "valid_from": "2026-12-28T20:58:44.864407+00:00",
-      "confidence": 90,
-      "labels": [
-        "Global 0-Day",
-        "Enterprise"
-      ],
-      "external_references": [
-        {
-          "source_name": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html"
-        }
-      ]
-    },
-    {
-      "type": "attack-pattern",
-      "spec_version": "2.1",
-      "id": "attack-pattern--864cc225-1ddf-4d1e-8d0a-d10137713c85",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
-      "name": "Exploit Public-Facing Application",
-      "external_references": [
-        {
-          "source_name": "mitre-attack",
-          "external_id": "T1190"
-        }
-      ]
-    },
-    {
-      "type": "indicator",
-      "spec_version": "2.1",
-      "id": "indicator--5347ee2b-f684-4f11-85ca-9bc4314e822b",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "indicator--05bab8c6-51a1-4439-8005-c16a8769520f",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "AI is brilliant at spotting patterns. That's why I trust the locks that have none",
       "description": "AI found a crack in the encryption in December 2026 that the world is adopting to protect itself from quantum computers. The crack is theoretical. To exploit it would require a machine vastly bigger than anything we can currently build. But it is, nonetheless, a crack. And even the suggestion that an Anthropic algorithm could pose some kind of a th...",
       "indicator_types": [
@@ -218,7 +218,7 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/opinion/AI-is-brilliant-at-spotting-patterns-Thats-why-I-trust-the-locks-that-have-none']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-28T20:58:44.864407+00:00",
+      "valid_from": "2026-12-29T03:34:16.234252+00:00",
       "confidence": 75,
       "labels": [
         "Next",
@@ -234,9 +234,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--753012a7-c617-46ac-9c53-9c9d20d4487d",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "attack-pattern--9671a05a-d179-4546-a45d-41c38deb9f73",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -248,9 +248,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--27c1a0f8-33cf-432d-97e2-b3c5ba7caf44",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "indicator--4125416c-1861-4f71-aff0-e2b01deac33f",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "WebRTC Skimmer May Have Stolen 32,000+ Supr\u00e9 Customers\u2019 Credit Card Data",
       "description": "Australian fashion retailer Supr\u00e9 has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared wi...",
       "indicator_types": [
@@ -258,11 +258,11 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-28T20:58:44.864407+00:00",
+      "valid_from": "2026-12-29T03:34:16.234252+00:00",
       "confidence": 90,
       "labels": [
-        "Checkout",
-        "Retailer"
+        "Retailer",
+        "Checkout"
       ],
       "external_references": [
         {
@@ -274,9 +274,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--36d32c6a-07d1-442c-a13b-fb37a2ae2fb6",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "attack-pattern--ba6f2e4b-c19b-4795-a8ee-cf1fe6055891",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "Web Skimming (Magecart)",
       "external_references": [
         {
@@ -288,9 +288,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--529193b6-9235-4a2d-bc42-ad5d32b213a1",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "indicator--ff163064-fe0f-4fe3-8f4d-b6e0f6b18b1b",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
       "description": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get past client certificate authentication in wolfSSL, a...",
       "indicator_types": [
@@ -298,7 +298,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-28T20:58:44.864407+00:00",
+      "valid_from": "2026-12-29T03:34:16.234252+00:00",
       "confidence": 75,
       "labels": [
         "Next"
@@ -313,9 +313,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--d1123086-3080-4a05-821c-4c66eb114c95",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "attack-pattern--c51c0c2a-3a80-4925-8a2d-a646663747a7",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -327,9 +327,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--a8344bb8-9802-4354-acf8-6f02236fd2c4",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "indicator--2b9c94bb-3cdd-4db6-9180-14222788a54a",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "description": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said it has received confidential briefings from security intelligence grou...",
       "indicator_types": [
@@ -337,7 +337,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-28T20:58:44.864407+00:00",
+      "valid_from": "2026-12-29T03:34:16.234252+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -353,9 +353,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--8299a994-19fd-4d50-8a81-73f4e6c65120",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "attack-pattern--a194140d-795d-4c36-9043-eed21b760463",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -367,9 +367,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--91558fb7-933b-4da5-a70a-6b86f72d0579",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "indicator--4d7285b7-1113-4fce-9300-63b1db23d4d4",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
       "description": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associa...",
       "indicator_types": [
@@ -377,7 +377,7 @@
       ],
       "pattern": "[url:value = 'https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-28T20:58:44.864407+00:00",
+      "valid_from": "2026-12-29T03:34:16.234252+00:00",
       "confidence": 75,
       "labels": [
         "Checkout"
@@ -392,9 +392,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--1b9ea7fc-dd53-4cae-ac3f-f2c484889341",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "attack-pattern--c7ffdeb4-7067-4abf-821b-3052d053c7c0",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "Web Skimming (Magecart)",
       "external_references": [
         {
@@ -406,9 +406,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--64c9a0d0-67fa-4c8a-a15d-ac2eef2c47f9",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "indicator--92fdce4b-25cb-423c-b04e-21974ccf9088",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "ICO failed to halt child benefit fiasco despite known failures",
       "description": "The UK\u2019s data protection watchdog, the Information Commission\u2019s Office (ICO), failed to put the breaks on government data sharing that led to 15,000 innocent families being stripped of child benefit. Representatives of the ICO attended the government review board that gave the green light to the HMRC anti-fraud programme which led to thousands of f...",
       "indicator_types": [
@@ -416,7 +416,7 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/news/366656119/ICO-failed-to-halt-child-benefit-fiasco-despite-known-failures']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-28T20:58:44.864407+00:00",
+      "valid_from": "2026-12-29T03:34:16.234252+00:00",
       "confidence": 90,
       "labels": [
         "Information commissioner",
@@ -432,9 +432,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--62921646-d351-41b8-9414-12ec62b73530",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "attack-pattern--cc38adbc-409e-43a2-9db8-ffab0909f0a6",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "Brute Force / Credential Stuffing",
       "external_references": [
         {
@@ -446,9 +446,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--8fa98c16-8096-474a-86ae-3184b66d4f79",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "indicator--334dc83c-9c35-4303-9995-26f1f5acf429",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
       "description": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB\u2019s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
       "indicator_types": [
@@ -456,7 +456,7 @@
       ],
       "pattern": "[url:value = 'https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-28T20:58:44.864407+00:00",
+      "valid_from": "2026-12-29T03:34:16.234252+00:00",
       "confidence": 90,
       "labels": [
         "Global 0-Day",
@@ -472,9 +472,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--b8e748c2-59d1-4234-a5e2-c6d2c5af44c8",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "attack-pattern--4a130048-f859-40c8-aee6-71fb5d5ebb40",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "Exploit Public-Facing Application",
       "external_references": [
         {
@@ -486,9 +486,9 @@
     {
       "type": "indicator",
       "spec_version": "2.1",
-      "id": "indicator--e9c22e49-bdc6-4ed8-abed-1068c0fe5a8a",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "indicator--20f6fd58-06c0-44e2-8770-b0061e007c1a",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "Top 10 cyber security stories of 2026",
       "description": "At the start of 2026, Computer Weekly forecast that artificial intelligence (AI) was set to transform the cyber security sector , and 12 months on, that assessment has been borne out. In January, we said it was difficult to \u201cquantify the precise extent to which AI is driving real-world cyber attacks\u201d. In December, we can certainly say we are starti...",
       "indicator_types": [
@@ -496,7 +496,7 @@
       ],
       "pattern": "[url:value = 'https://www.computerweekly.com/news/366655858/Top-10-cyber-security-stories-of-2026']",
       "pattern_type": "stix",
-      "valid_from": "2026-12-28T20:58:44.864407+00:00",
+      "valid_from": "2026-12-29T03:34:16.234252+00:00",
       "confidence": 90,
       "labels": [
         "Retail"
@@ -511,9 +511,9 @@
     {
       "type": "attack-pattern",
       "spec_version": "2.1",
-      "id": "attack-pattern--23defc07-20c0-4cdd-af29-96ab56032b31",
-      "created": "2026-12-28T20:58:44.864407+00:00",
-      "modified": "2026-12-28T20:58:44.864407+00:00",
+      "id": "attack-pattern--3b930d3e-13f5-4f43-97ec-b40ad878964b",
+      "created": "2026-12-29T03:34:16.234252+00:00",
+      "modified": "2026-12-29T03:34:16.234252+00:00",
       "name": "Data Encrypted for Impact",
       "external_references": [
         {
