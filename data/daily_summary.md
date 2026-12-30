@@ -1,5 +1,5 @@
-*TL;DR:* Threat posture is elevated due to active zero-day exploitation targeting enterprise perimeter defenses. Newly observed vulnerabilities demand immediate defensive action.
+*TL;DR:* CISA has confirmed active in-the-wild exploitation targeting enterprise perimeter and facility systems, including IT service management software and building automation supervisors. Threat actors are aggressively weaponising these edge-access flaws.
 
-*Key Alert:* Critical Trellix HX appliance flaws are linked to active zero-day attacks, presenting severe initial access risks to our enterprise network perimeter.
+*Key Alert:* Critical exploitation of CAREL supervisors and GLPI instances (featuring CVE-2020-15175 with a 69.9% EPSS score) directly threatens retail refrigeration, BMS, and corporate enterprise perimeters.
 
-*Priority Action:* Instruct SecOps to immediately apply Trellix security patches and audit edge-device telemetry for unauthorized access indicators.
+*Priority Action:* Immediately scan external perimeters for exposed CAREL BMS and GLPI assets, isolate them from core corporate networks, and apply vendor security patches.
