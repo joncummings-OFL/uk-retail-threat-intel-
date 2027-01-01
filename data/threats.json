@@ -28,7 +28,7 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
-    "id": "scraped-32",
+    "id": "scraped-28",
     "title": "U.S. CISA adds Trellix, PaperCut, and VMware vCenter flaws to its Known Exploited Vulnerabilities catalog",
     "source": "Security Affairs",
     "url": "https://securityaffairs.com/206961/security/u-s-cisa-adds-trellix-papercut-and-vmware-vcenter-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
@@ -42,8 +42,8 @@
     "actor": null,
     "cves": [
       "CVE-2026-107101",
-      "CVE-2026-94182",
-      "CVE-2026-13403"
+      "CVE-2026-13403",
+      "CVE-2026-94182"
     ],
     "tags": [
       "Global 0-Day",
@@ -66,7 +66,7 @@
     }
   },
   {
-    "id": "scraped-29",
+    "id": "scraped-25",
     "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
@@ -94,7 +94,7 @@
     "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
-    "id": "scraped-30",
+    "id": "scraped-26",
     "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
@@ -166,7 +166,7 @@
     }
   },
   {
-    "id": "scraped-31",
+    "id": "scraped-27",
     "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
     "source": "SecurityWeek",
     "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
@@ -677,125 +677,6 @@
       "raw_score": 0.03891,
       "percentile": "90.9%"
     }
-  },
-  {
-    "id": "scraped-25",
-    "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-    "date": "29 Dec 2026",
-    "_timestamp": 1798547475.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "CRITICAL",
-    "subsector": "enterprise",
-    "actor": null,
-    "cves": [],
-    "tags": [
-      "Global 0-Day",
-      "Enterprise"
-    ],
-    "mitre": "T1190 (Exploit Public-Facing Application)",
-    "mitre_id": "T1190",
-    "mitre_tactic": "Initial Access",
-    "mitre_name": "Exploit Public-Facing Application",
-    "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p. It has been described as a shortcoming ar...",
-    "indicators": [
-      "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
-    ],
-    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
-  },
-  {
-    "id": "scraped-26",
-    "title": "A Defensive Framework to Mitigate Agentic Attacks",
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-    "date": "29 Dec 2026",
-    "_timestamp": 1798546511.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "HIGH",
-    "subsector": "ecom",
-    "actor": null,
-    "cves": [],
-    "tags": [
-      "Next"
-    ],
-    "mitre": "T1190 (Exploit Public-Facing Application)",
-    "mitre_id": "T1190",
-    "mitre_tactic": "Initial Access",
-    "mitre_name": "Exploit Public-Facing Application",
-    "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an or...",
-    "indicators": [
-      "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html"
-    ],
-    "advisory": "Review logs and e-commerce infrastructure for exposure to this vector."
-  },
-  {
-    "id": "scraped-27",
-    "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-    "date": "29 Dec 2026",
-    "_timestamp": 1798530625.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "CRITICAL",
-    "subsector": "enterprise",
-    "actor": null,
-    "cves": [
-      "CVE-2026-81735"
-    ],
-    "tags": [
-      "Global 0-Day",
-      "Enterprise"
-    ],
-    "mitre": "T1190 (Exploit Public-Facing Application)",
-    "mitre_id": "T1190",
-    "mitre_tactic": "Initial Access",
-    "mitre_name": "Exploit Public-Facing Application",
-    "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running...",
-    "indicators": [
-      "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
-    ],
-    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately.",
-    "epss": {
-      "cve": "CVE-2026-81735",
-      "score": "0.6%",
-      "raw_score": 0.00558,
-      "percentile": "47.8%"
-    }
-  },
-  {
-    "id": "scraped-28",
-    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
-    "source": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
-    "date": "29 Dec 2026",
-    "_timestamp": 1798517884.0,
-    "is_new": false,
-    "is_flash": false,
-    "is_peak_trading": false,
-    "severity": "CRITICAL",
-    "subsector": "enterprise",
-    "actor": null,
-    "cves": [],
-    "tags": [
-      "Global 0-Day",
-      "Enterprise"
-    ],
-    "mitre": "T1190 (Exploit Public-Facing Application)",
-    "mitre_id": "T1190",
-    "mitre_tactic": "Initial Access",
-    "mitre_name": "Exploit Public-Facing Application",
-    "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted insta...",
-    "indicators": [
-      "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
-    ],
-    "advisory": "Urgent: Patch edge devices and review perimeter telemetry immediately."
   },
   {
     "id": "cisa-kev-cve_2026_161211",
